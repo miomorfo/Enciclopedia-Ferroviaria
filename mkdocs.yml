@@ -1,0 +1,68 @@
+site_name: Enciclopedia Ferroviaria
+site_description: Enciclopedia visual y editable sobre ferrocarriles
+site_url: https://miomorfo.github.io/Enciclopedia-Ferroviaria/
+repo_url: https://github.com/miomorfo/Enciclopedia-Ferroviaria
+repo_name: Enciclopedia-Ferroviaria
+edit_uri: edit/main/
+# Las páginas viven en la raíz del repo; el workflow las copia a _docs antes de construir.
+docs_dir: _docs
+
+theme:
+  name: material
+  language: es
+  icon:
+    logo: material/train
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: green
+      accent: amber
+      toggle:
+        icon: material/weather-night
+        name: Modo oscuro
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: green
+      accent: amber
+      toggle:
+        icon: material/weather-sunny
+        name: Modo claro
+  features:
+    - navigation.sections
+    - navigation.footer
+    - navigation.top
+    - navigation.indexes
+    - search.highlight
+    - toc.follow
+    - content.action.edit
+
+extra_css:
+  - estilos/extra.css
+
+markdown_extensions:
+  - github-callouts
+  - admonition
+  - tables
+  - attr_list
+  - md_in_html
+  - toc:
+      permalink: true
+
+not_in_nav: |
+  plantilla.md
+
+nav:
+  - Inicio: README.md
+  - La vía y los rieles:
+      - 01-via/README.md
+      - La vía férrea: 01-via/la-via-ferrea.md
+      - El riel: 01-via/el-riel.md
+      - Historia del riel: 01-via/historia-del-riel.md
+      - La trocha: 01-via/trocha.md
+      - Durmientes: 01-via/durmientes.md
+      - Fijaciones: 01-via/fijaciones.md
+      - Balasto: 01-via/balasto.md
+      - Desvíos: 01-via/desvios.md
+      - Juntas y soldadura: 01-via/juntas-y-soldadura.md
+  - Glosario: glosario.md
+  - Créditos de las imágenes: creditos-imagenes.md
