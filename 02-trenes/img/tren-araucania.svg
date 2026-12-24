@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 500" width="1100" height="500" font-family="Roboto, 'Helvetica Neue', Arial, sans-serif">
+<rect x="0" y="0" width="1100" height="500" rx="18" fill="#ffffff"/>
+<text x="40" y="52" font-size="28" font-weight="700" fill="#1f2937">Tren Araucanía</text>
+<text x="40" y="80" font-size="16" fill="#5b6472">Recorrido del automotor SFD · esquema, sin escala · norte a la izquierda</text>
+<path d="M 90.0 250 L 40 250" stroke="#8a94a6" stroke-width="4" stroke-dasharray="2 7" stroke-linecap="round"/>
+<text x="30" y="280" font-size="13" fill="#5b6472">a Santiago</text>
+<path d="M 689.5 220 C 703.5 240, 685.5 262, 699.5 280" stroke="#7fb3e6" stroke-width="7" fill="none" stroke-linecap="round"/>
+<text x="721.5" y="182" font-size="12" fill="#3b7bbf" font-style="italic" text-anchor="middle">río Cautín</text>
+<line x1="90.0" y1="250" x2="939.2" y2="250" stroke="#1d4f9f" stroke-width="12" stroke-linecap="round"/>
+<line x1="939.2" y1="250" x2="1010.0" y2="250" stroke="#8a94a6" stroke-width="10" stroke-dasharray="14 9"/>
+<circle cx="90.0" cy="250" r="9" fill="#fff" stroke="#1d4f9f" stroke-width="5"/>
+<line x1="90.0" y1="238" x2="90.0" y2="220" stroke="#d0d5dd" stroke-width="1.5"/>
+<text x="90.0" y="212" font-size="16" font-weight="700" fill="#1f2937" text-anchor="middle">Victoria</text>
+<circle cx="160.7" cy="250" r="9" fill="#fff" stroke="#1d4f9f" stroke-width="5"/>
+<line x1="160.7" y1="262" x2="160.7" y2="280" stroke="#d0d5dd" stroke-width="1.5"/>
+<text x="160.7" y="300" font-size="16" font-weight="500" fill="#1f2937" text-anchor="middle">Púa</text>
+<circle cx="231.5" cy="250" r="9" fill="#fff" stroke="#1d4f9f" stroke-width="5"/>
+<line x1="231.5" y1="238" x2="231.5" y2="220" stroke="#d0d5dd" stroke-width="1.5"/>
+<text x="231.5" y="212" font-size="16" font-weight="500" fill="#1f2937" text-anchor="middle">Perquenco</text>
+<circle cx="302.3" cy="250" r="9" fill="#fff" stroke="#1d4f9f" stroke-width="5"/>
+<line x1="302.3" y1="262" x2="302.3" y2="280" stroke="#d0d5dd" stroke-width="1.5"/>
+<text x="302.3" y="300" font-size="16" font-weight="500" fill="#1f2937" text-anchor="middle">Quillem</text>
+<circle cx="373.0" cy="250" r="9" fill="#fff" stroke="#1d4f9f" stroke-width="5"/>
+<line x1="373.0" y1="238" x2="373.0" y2="220" stroke="#d0d5dd" stroke-width="1.5"/>
+<text x="373.0" y="212" font-size="16" font-weight="500" fill="#1f2937" text-anchor="middle">Lautaro</text>
+<circle cx="443.8" cy="250" r="9" fill="#fff" stroke="#1d4f9f" stroke-width="5"/>
+<line x1="443.8" y1="262" x2="443.8" y2="280" stroke="#d0d5dd" stroke-width="1.5"/>
+<text x="443.8" y="300" font-size="16" font-weight="500" fill="#1f2937" text-anchor="middle">Lautaro Centro</text>
+<circle cx="514.6" cy="250" r="9" fill="#fff" stroke="#1d4f9f" stroke-width="5"/>
+<line x1="514.6" y1="238" x2="514.6" y2="220" stroke="#d0d5dd" stroke-width="1.5"/>
+<text x="514.6" y="212" font-size="16" font-weight="500" fill="#1f2937" text-anchor="middle">Pillanlelbún</text>
+<circle cx="585.3" cy="250" r="9" fill="#fff" stroke="#1d4f9f" stroke-width="5"/>
+<line x1="585.3" y1="262" x2="585.3" y2="280" stroke="#d0d5dd" stroke-width="1.5"/>
+<text x="585.3" y="300" font-size="16" font-weight="500" fill="#1f2937" text-anchor="middle">Cajón</text>
+<rect x="639.1" y="233" width="34" height="34" rx="17" fill="#fff" stroke="#1f2937" stroke-width="5"/>
+<text x="656.1" y="214" font-size="22" font-weight="700" fill="#1f2937" text-anchor="middle">Temuco</text>
+<circle cx="726.9" cy="250" r="9" fill="#fff" stroke="#1d4f9f" stroke-width="5"/>
+<line x1="726.9" y1="262" x2="726.9" y2="280" stroke="#d0d5dd" stroke-width="1.5"/>
+<text x="726.9" y="300" font-size="16" font-weight="500" fill="#1f2937" text-anchor="middle">Padre Las Casas</text>
+<circle cx="797.6" cy="250" r="9" fill="#fff" stroke="#1d4f9f" stroke-width="3" stroke-dasharray="3 3"/>
+<line x1="797.6" y1="238" x2="797.6" y2="220" stroke="#d0d5dd" stroke-width="1.5"/>
+<text x="797.6" y="212" font-size="16" font-weight="500" fill="#1f2937" text-anchor="middle">Quepe*</text>
+<circle cx="868.4" cy="250" r="9" fill="#fff" stroke="#1d4f9f" stroke-width="5"/>
+<line x1="868.4" y1="262" x2="868.4" y2="280" stroke="#d0d5dd" stroke-width="1.5"/>
+<text x="868.4" y="300" font-size="16" font-weight="500" fill="#1f2937" text-anchor="middle">Freire</text>
+<circle cx="939.2" cy="250" r="9" fill="#fff" stroke="#1d4f9f" stroke-width="5"/>
+<line x1="939.2" y1="238" x2="939.2" y2="220" stroke="#d0d5dd" stroke-width="1.5"/>
+<text x="939.2" y="212" font-size="16" font-weight="700" fill="#1f2937" text-anchor="middle">Pitrufquén</text>
+<circle cx="1010.0" cy="250" r="9" fill="#fff" stroke="#8a94a6" stroke-width="4"/>
+<line x1="1010.0" y1="262" x2="1010.0" y2="280" stroke="#d0d5dd" stroke-width="1.5"/>
+<text x="1010.0" y="300" font-size="16" font-weight="500" fill="#5b6472" text-anchor="middle">Gorbea</text>
+<g transform="translate(656.1,138)"><rect x="-92" y="-22" width="184" height="40" rx="8" fill="#fdf3e7" stroke="#c77d2e" stroke-width="1.5"/><text x="0" y="-4" font-size="13" font-weight="700" fill="#8a4b12" text-anchor="middle">Museo Ferroviario</text><text x="0" y="12" font-size="12" fill="#8a4b12" text-anchor="middle">Pablo Neruda · locomotora 820</text></g>
+<line x1="656.1" y1="160" x2="656.1" y2="186" stroke="#c77d2e" stroke-width="1.5" stroke-dasharray="3 3"/>
+<path d="M 90.0 347 L 90.0 355 L 650.1 355 L 650.1 347" stroke="#1d4f9f" stroke-width="2" fill="none"/>
+<text x="370.0" y="379" font-size="16" font-weight="700" fill="#1d4f9f" text-anchor="middle">Victoria – Temuco · 65 km</text>
+<text x="370.0" y="399" font-size="14" fill="#5b6472" text-anchor="middle">9 paradas · con SFD desde 2021</text>
+<path d="M 662.1 347 L 662.1 355 L 939.2 355 L 939.2 347" stroke="#1d4f9f" stroke-width="2" fill="none"/>
+<text x="800.6" y="379" font-size="16" font-weight="700" fill="#1d4f9f" text-anchor="middle">Temuco – Pitrufquén · 29,6 km</text>
+<text x="800.6" y="399" font-size="14" fill="#5b6472" text-anchor="middle">desde junio de 2023</text>
+<text x="1010.0" y="320" font-size="13" fill="#5b6472" text-anchor="middle">en obras, 2027</text>
+<line x1="40" y1="452" x2="80" y2="452" stroke="#1d4f9f" stroke-width="10" stroke-linecap="round"/><text x="92" y="457" font-size="14" fill="#1f2937">En servicio</text>
+<line x1="200" y1="452" x2="240" y2="452" stroke="#8a94a6" stroke-width="8" stroke-dasharray="10 7"/><text x="252" y="457" font-size="14" fill="#1f2937">En construcción</text>
+<line x1="390" y1="452" x2="430" y2="452" stroke="#8a94a6" stroke-width="4" stroke-dasharray="2 7" stroke-linecap="round"/><text x="442" y="457" font-size="14" fill="#1f2937">Tren nocturno de temporada (para en Victoria y Lautaro)</text>
+<text x="40" y="482" font-size="13" fill="#5b6472">* Quepe: parada anunciada en 2024; confirma en el horario vigente de EFE. Dibujo: Enciclopedia Ferroviaria, dominio público (CC0).</text>
+</svg>
