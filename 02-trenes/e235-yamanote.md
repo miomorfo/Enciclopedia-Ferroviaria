@@ -58,10 +58,51 @@ La Yamanote es una línea **circular** que rodea el centro de Tokio y pasa por S
 | Color de la línea | Verde uguisu (JNR Yellow Green N.º 6) |
 | Estación más nueva | Takanawa Gateway (2020) |
 
+![Plano de la línea Yamanote con sus 30 estaciones. Las de letras blancas sobre negro son las grandes estaciones de combinación](https://commons.wikimedia.org/wiki/Special:FilePath/Yamanote_Line_%28April_2020%29.svg?width=1000)
+*Plano de la línea Yamanote con sus 30 estaciones. Las de letras blancas sobre negro son las grandes estaciones de combinación* · Imagen: Brancacube, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), vía [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Yamanote_Line_%28April_2020%29.svg).
+
+
 Los trenes circulan en los dos sentidos: el **sotomawari** (círculo exterior, a favor del reloj) y el **uchimawari** (círculo interior, en contra).
 
-![Pantalla de un tren con el mapa circular de la Yamanote](https://commons.wikimedia.org/wiki/Special:FilePath/Yamanote_Line_on-train_screen_map.JPG?width=1000)
-*Pantalla de un tren con el mapa circular de la Yamanote* · Imagen: Pencil2104, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), vía [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Yamanote_Line_on-train_screen_map.JPG).
+### Las 30 estaciones, en orden
+
+Cada estación tiene un código **JY** que aparece en los letreros. La numeración parte en Tokio y avanza en el sentido del uchimawari, hacia Ueno. Entre dos estaciones vecinas hay en promedio poco más de un kilómetro, unos 2 minutos de viaje.
+
+| Código | Estación | Dato útil |
+|---|---|---|
+| JY01 | **Tokio** | Estación central; salen los Shinkansen |
+| JY02 | Kanda | |
+| JY03 | **Akihabara** | Barrio de la electrónica y el anime |
+| JY04 | Okachimachi | |
+| JY05 | **Ueno** | Parque, zoológico y museos; salen Shinkansen al norte |
+| JY06 | Uguisudani | |
+| JY07 | **Nippori** | Tren Keisei Skyliner al aeropuerto de Narita |
+| JY08 | Nishi-Nippori | |
+| JY09 | Tabata | |
+| JY10 | Komagome | |
+| JY11 | Sugamo | |
+| JY12 | Ōtsuka | |
+| JY13 | **Ikebukuro** | Una de las estaciones con más pasajeros |
+| JY14 | Mejiro | |
+| JY15 | Takadanobaba | |
+| JY16 | Shin-Ōkubo | |
+| JY17 | **Shinjuku** | La estación con más pasajeros del mundo |
+| JY18 | Yoyogi | |
+| JY19 | **Harajuku** | Santuario Meiji |
+| JY20 | **Shibuya** | El cruce peatonal más famoso de Tokio |
+| JY21 | Ebisu | |
+| JY22 | Meguro | |
+| JY23 | Gotanda | |
+| JY24 | Ōsaki | |
+| JY25 | **Shinagawa** | Shinkansen Tōkaidō hacia Kioto y Osaka |
+| JY26 | **Takanawa Gateway** | La más nueva, de 2020 |
+| JY27 | Tamachi | |
+| JY28 | **Hamamatsuchō** | Monorriel al aeropuerto de Haneda |
+| JY29 | Shimbashi | |
+| JY30 | Yūrakuchō | |
+
+![Pantalla dentro de un tren con el mapa circular de la Yamanote](https://commons.wikimedia.org/wiki/Special:FilePath/Yamanote_Line_on-train_screen_map.JPG?width=1000)
+*Pantalla dentro de un tren con el mapa circular de la Yamanote* · Imagen: Pencil2104, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), vía [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Yamanote_Line_on-train_screen_map.JPG).
 
 
 ### Un poco de historia
@@ -70,6 +111,10 @@ Los trenes circulan en los dos sentidos: el **sotomawari** (círculo exterior, a
 - **1925**: se completa el círculo.
 - **1956**: la Yamanote se separa de la línea Keihin-Tōhoku y pasa a tener vías propias.
 - **2020**: abre **Takanawa Gateway**, la primera estación nueva desde 1971.
+
+![Cómo se fue formando el círculo de la Yamanote entre 1885 y 1932 (en verde)](https://commons.wikimedia.org/wiki/Special:FilePath/Construction_of_the_Yamanote_Line_en.svg?width=1000)
+*Cómo se fue formando el círculo de la Yamanote entre 1885 y 1932 (en verde)* · Imagen: Mixtures y Yirba, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0), vía [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Construction_of_the_Yamanote_Line_en.svg).
+
 
 ![Andén de la Yamanote en Takanawa Gateway, de noche](https://commons.wikimedia.org/wiki/Special:FilePath/Takanawa_Gateway_Station_Platform_Yamanote_Line_at_night.jpg?width=1000)
 *Andén de la Yamanote en Takanawa Gateway, de noche* · Imagen: SuFlyer, [CC0](https://creativecommons.org/publicdomain/zero/1.0/), vía [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Takanawa_Gateway_Station_Platform_Yamanote_Line_at_night.jpg).
