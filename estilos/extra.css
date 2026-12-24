@@ -1,0 +1,10 @@
+/* Títulos de los recuadros en español */
+.md-typeset .admonition>.admonition-title{color:transparent;position:relative}
+.md-typeset .admonition>.admonition-title::after{position:absolute;left:2rem;top:.625em;color:var(--md-typeset-color);font-weight:700}
+.md-typeset .admonition.note>.admonition-title::after{content:"Resumen"}
+.md-typeset .admonition.tip>.admonition-title::after{content:"Dato"}
+.md-typeset .admonition.important>.admonition-title::after{content:"Importante"}
+.md-typeset .admonition.warning>.admonition-title::after{content:"Atención"}
+.md-typeset .admonition.caution>.admonition-title::after{content:"Cuidado"}
+/* Imágenes centradas y con bordes suaves */
+.md-typeset img{display:block;margin:1rem auto .4rem;border-radius:6px;max-width:100%}
