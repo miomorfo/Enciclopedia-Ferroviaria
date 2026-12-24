@@ -11,6 +11,7 @@ Fichas de trenes reales: cómo son, qué tecnología llevan, dónde circulan y c
 | Tren | Tipo | Servicio | Desde |
 |---|---|---|---|
 | [SFD (Tren Araucanía)](sfd-tren-araucania.md) | Automotor diésel regional | Victoria – Temuco – Pitrufquén | 2021 |
+| [Locomotora 820](locomotora-820.md) | Locomotora a vapor (Tipo 80) | Viajes especiales desde Temuco | 1940 |
 
 ## Japón
 
@@ -20,7 +21,7 @@ Fichas de trenes reales: cómo son, qué tecnología llevan, dónde circulan y c
 
 ## Próximas fichas
 
-- Trenes de Chile: la locomotora a vapor 820, el bimodal Santiago–Chillán y el Biotren.
+- Trenes de Chile: el bimodal Santiago–Chillán y el Biotren.
 - Shinkansen (trenes bala) de Japón.
 
 [← Inicio](../README.md)
