@@ -240,6 +240,27 @@ Desde diciembre de 2020 hay una versión del E235 para las líneas **Yokosuka** 
 > [!TIP]
 > **Para tu viaje a Japón.** Con el pase JR o una tarjeta Suica puedes dar la vuelta completa en una hora. Para ver la vía, súbete al **primer o al último coche**: tienen ventana hacia la cabina, y la del E235 es más baja para que se vea mejor.
 
+## Piezas y detalles
+
+| Pieza | Detalle |
+|---|---|
+| **Pantógrafos** | Brazo único. Los trenes de serie llevan uno en los coches 3 y 9, y dos en el coche 6 (uno es de reserva) |
+| **Bogies** | Modelos DT80 (con motor) y TR255 / TR264 (sin motor) |
+| **Puertas** | 4 pares por lado en cada coche; los coches Green de dos pisos tienen 2 |
+| **Ancho de la caja** | 2,95 m |
+| **Asientos** | Bancos a lo largo del coche: 46 cm por persona, 1 cm más que en el E231-500 |
+| **Pantallas** | Hasta 36 monitores en el interior, entre información y publicidad |
+| **Espacio libre** | Cada coche tiene un espacio para sillas de ruedas o coches de bebé en un extremo |
+
+## Curiosidades
+
+- **Pensado para los niños.** La ventana detrás de la cabina es más baja para que los niños puedan ver al maquinista mientras conduce.
+- **Todo más bajo.** Los portaequipajes y los asideros están 5 cm más abajo que en el tren anterior, para alcanzarlos más fácil.
+- **Un coche menos frío.** En cada tren hay un coche con aire acondicionado más suave: el 4 en la Yamanote y el 8 en la subserie 1000. Sirve para quienes sienten frío con el aire normal.
+- **Elegir el coche con el celular.** El tren mide la temperatura de cada coche y calcula cuánta gente subirá en las próximas estaciones. Una aplicación muestra esos datos para que los pasajeros elijan dónde subir.
+- **Un tren negro.** En 2022, por los 150 años del primer ferrocarril de Japón, el tren 15 se pintó entero de negro.
+- **Coches nuevos y reciclados.** En la mayoría de los trenes hay un coche reconstruido a partir de uno del E231. Los trenes 4 y 5 son la excepción: todos sus coches son nuevos.
+
 ## Glosario rápido
 
 | Término | Qué es |
