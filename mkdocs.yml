@@ -28,7 +28,10 @@ theme:
         icon: material/weather-sunny
         name: Modo claro
   features:
+    - navigation.tabs
+    - navigation.tabs.sticky
     - navigation.sections
+    - navigation.prune
     - navigation.footer
     - navigation.top
     - navigation.indexes
@@ -53,16 +56,21 @@ not_in_nav: |
 
 nav:
   - Inicio: README.md
-  - La vía y los rieles:
+  - Vía y rieles:
       - 01-via/README.md
-      - La vía férrea: 01-via/la-via-ferrea.md
-      - El riel: 01-via/el-riel.md
-      - Historia del riel: 01-via/historia-del-riel.md
-      - La trocha: 01-via/trocha.md
-      - Durmientes: 01-via/durmientes.md
-      - Fijaciones: 01-via/fijaciones.md
-      - Balasto: 01-via/balasto.md
-      - Desvíos: 01-via/desvios.md
-      - Juntas y soldadura: 01-via/juntas-y-soldadura.md
-  - Glosario: glosario.md
-  - Créditos de las imágenes: creditos-imagenes.md
+      - Fundamentos:
+          - La vía férrea: 01-via/la-via-ferrea.md
+          - La trocha: 01-via/trocha.md
+      - El riel:
+          - El riel: 01-via/el-riel.md
+          - Historia del riel: 01-via/historia-del-riel.md
+          - Juntas y soldadura: 01-via/juntas-y-soldadura.md
+      - Lo que sostiene al riel:
+          - Durmientes: 01-via/durmientes.md
+          - Fijaciones: 01-via/fijaciones.md
+          - Balasto: 01-via/balasto.md
+      - Aparatos de vía:
+          - Desvíos: 01-via/desvios.md
+  - Referencia:
+      - Glosario: glosario.md
+      - Créditos de las imágenes: creditos-imagenes.md
