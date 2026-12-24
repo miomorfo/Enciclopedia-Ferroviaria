@@ -43,7 +43,12 @@ El servicio se llama **Tren Araucanía** (hasta 2021, "Regional Victoria–Temuc
 | **Victoria – Temuco** | 65 km | 2005 (con SFD desde 2021) |
 | **Temuco – Pitrufquén**, pasando por Freire | 29,6 km | Junio de 2023 |
 
-Entre Victoria y Temuco el tren se detiene en **Victoria, Púa, Perquenco, Quillem, Lautaro, Lautaro Centro, Pillanlelbún, Cajón y Temuco**. Cajón, que acerca a Vilcún, volvió a tener parada en diciembre de 2023.
+![Diagrama del recorrido del Tren Araucanía, de Victoria a Pitrufquén pasando por Temuco](img/tren-araucania.svg)
+*Diagrama esquemático del recorrido (no está a escala) · Dibujo propio de esta enciclopedia, dominio público. Si encuentras un error, edita `02-trenes/img/tren-araucania.svg`.*
+
+Entre Victoria y Temuco el tren se detiene en **Victoria, Púa, Perquenco, Quillem, Lautaro, Lautaro Centro, Pillanlelbún, Cajón y Temuco**. Cajón, que acerca a Vilcún, volvió a tener parada en diciembre de 2023. Al sur de Temuco, el tren cruza el río Cautín hacia **Padre Las Casas** y sigue por **Freire** hasta **Pitrufquén**. En 2024 EFE anunció además una parada en **Quepe**; revisa el horario vigente para confirmar dónde se detiene cada salida.
+
+El tren nocturno de temporada entre Santiago y Temuco usa la misma vía al norte de Temuco y se detiene en Lautaro y Victoria.
 
 ![Letrero en el andén de Temuco con las estaciones del recorrido](https://commons.wikimedia.org/wiki/Special:FilePath/Temuco_-_Estaci%C3%B3n_de_ferrocarriles_de_Temuco%2C_2022_%286%29.jpg?width=1000)
 *Letrero en el andén de Temuco con las estaciones del recorrido* · Imagen: LuisCG11, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), vía [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Temuco_-_Estaci%C3%B3n_de_ferrocarriles_de_Temuco%2C_2022_%286%29.jpg).
@@ -102,6 +107,25 @@ EFE está renovando los 45 km de vía entre Temuco y Gorbea: cambia los durmient
 > [!TIP]
 > **Para verlo de cerca.** El tren espera en el andén de la estación Temuco antes de cada salida, así que es fácil verlo y fotografiarlo. Para un paseo corto, el tramo Temuco–Lautaro dura poco y pasa por campo abierto.
 
+## Piezas y detalles
+
+| Pieza | Detalle |
+|---|---|
+| **Cabinas** | Una en cada extremo: el tren no necesita darse vuelta en Victoria ni en Pitrufquén, el maquinista solo se cambia de cabina |
+| **Tracción** | Dos grupos diésel por coche: no necesita catenaria ni locomotora |
+| **Ruedas** | Para trocha ancha de 1.676 mm, la misma de la locomotora 820 |
+| **Pantallas** | Anuncian la próxima estación y muestran el recorrido |
+| **Baño y accesibilidad** | Tiene baño a bordo y espacios para sillas de ruedas |
+
+## Curiosidades
+
+- **Andenes que crecieron.** Para que la puerta quede al nivel del andén, en Temuco se construyó una losa elevada sobre el andén antiguo: es el tramo amarillo que se ve junto al tren.
+- **Más del doble de pasajeros.** Un SFD lleva 438 personas; los TLD que reemplazó llevaban 190.
+- **Sus antecesores venían de España.** Los TLD eran automotores Renfe 593 de los años 80, rehabilitados para Chile.
+- **Biblioteca a bordo.** Desde 2021 el «Tren de la lectura» da acceso a más de 200 libros digitales a los pasajeros del recorrido Temuco–Victoria.
+- **Murales en las estaciones.** En 2021 se pintaron murales sobre la historia y la cultura de La Araucanía en las estaciones de Temuco, Lautaro y Victoria.
+- **De Vilcún a Temuco en 11 minutos.** Es lo que tarda el tren desde la parada Cajón, reabierta en 2023.
+
 ## Glosario rápido
 
 | Término | Qué es |
@@ -113,7 +137,7 @@ EFE está renovando los 45 km de vía entre Temuco y Gorbea: cambia los durmient
 | EFE Sur | Filial de EFE que opera los trenes del sur, antes llamada Fesur |
 
 ## Véase también
-[La trocha](../01-via/trocha.md) · [Los durmientes](../01-via/durmientes.md) · [Juntas y soldadura](../01-via/juntas-y-soldadura.md)
+[Locomotora 820](locomotora-820.md) · [La trocha](../01-via/trocha.md) · [Los durmientes](../01-via/durmientes.md) · [Juntas y soldadura](../01-via/juntas-y-soldadura.md)
 
 [← Volver a Trenes](README.md) · [Inicio](../README.md) · [Glosario](../glosario.md)
 
