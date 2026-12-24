@@ -2,9 +2,15 @@
 
 Fichas de trenes reales: cómo son, qué tecnología llevan, dónde circulan y cómo reconocerlos. Están ordenadas por país.
 
-![Un E235 de la línea Yamanote llegando a la estación de Tokio](https://commons.wikimedia.org/wiki/Special:FilePath/JRE_E235_Yamanote_Line_04_set_Tokyo_Station_2017-07-09_%2835765917051%29.jpg?width=1000)
-*Un E235 de la línea Yamanote llegando a la estación de Tokio* · Imagen: aqz-tmin, [CC0](https://creativecommons.org/publicdomain/zero/1.0/), vía [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:JRE_E235_Yamanote_Line_04_set_Tokyo_Station_2017-07-09_%2835765917051%29.jpg).
+![Automotor SFD-302 del Tren Araucanía en la estación Victoria](https://commons.wikimedia.org/wiki/Special:FilePath/CRRC_Sifang_SFD-302_en_estaci%C3%B3n_Victoria%2C_2022.jpg?width=1000)
+*Automotor SFD-302 del Tren Araucanía en la estación Victoria* · Imagen: LuisCG11, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), vía [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:CRRC_Sifang_SFD-302_en_estaci%C3%B3n_Victoria%2C_2022.jpg).
 
+
+## Chile
+
+| Tren | Tipo | Servicio | Desde |
+|---|---|---|---|
+| [SFD (Tren Araucanía)](sfd-tren-araucania.md) | Automotor diésel regional | Victoria – Temuco – Pitrufquén | 2021 |
 
 ## Japón
 
@@ -14,7 +20,7 @@ Fichas de trenes reales: cómo son, qué tecnología llevan, dónde circulan y c
 
 ## Próximas fichas
 
+- Trenes de Chile: la locomotora a vapor 820, el bimodal Santiago–Chillán y el Biotren.
 - Shinkansen (trenes bala) de Japón.
-- Trenes de Chile: el SFD del Tren Araucanía, el bimodal Santiago–Chillán, el Biotren y la locomotora 820.
 
 [← Inicio](../README.md)
