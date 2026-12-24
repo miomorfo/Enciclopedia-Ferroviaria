@@ -14,7 +14,7 @@ Una enciclopedia visual y editable sobre ferrocarriles: cómo funcionan, de qué
 | # | Capítulo | Estado |
 |---|---|---|
 | 1 | [La vía y los rieles](01-via/README.md) | Escrito |
-| 2 | [Trenes](02-trenes/README.md) | En marcha: serie E235 de Japón |
+| 2 | [Trenes](02-trenes/README.md) | En marcha: SFD del Tren Araucanía y serie E235 de Japón |
 | 3 | Material rodante: locomotoras, automotores y coches | Por escribir |
 | 4 | Señales y seguridad | Por escribir |
 | 5 | Estaciones y talleres | Por escribir |
