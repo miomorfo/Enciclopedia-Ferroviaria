@@ -78,6 +78,9 @@ nav:
           - Locomotora 820: 02-trenes/locomotora-820.md
       - Japón:
           - Serie E235 (Yamanote): 02-trenes/e235-yamanote.md
+  - Partes del tren:
+      - 03-partes/README.md
+      - Acoples: 03-partes/acoples.md
   - Referencia:
       - Glosario: glosario.md
       - Créditos de las imágenes: creditos-imagenes.md
