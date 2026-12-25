@@ -81,6 +81,7 @@ nav:
   - Partes del tren:
       - 03-partes/README.md
       - Acoples: 03-partes/acoples.md
+      - Ruedas y bogies: 03-partes/ruedas-y-bogies.md
   - Señales y seguridad:
       - 04-senales/README.md
       - Señales: 04-senales/senales.md
