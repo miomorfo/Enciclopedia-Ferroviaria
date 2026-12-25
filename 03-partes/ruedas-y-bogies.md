@@ -130,8 +130,60 @@ Algunos metros, como varias líneas del **Metro de Santiago**, ruedan sobre neum
 
 ## Cómo se cuentan las ruedas
 
-- En las **locomotoras a vapor** se usa la notación Whyte, que cuenta las ruedas: la 820 es una **4-8-2** (4 ruedas guía, 8 motrices y 2 de arrastre).
-- En las **locomotoras eléctricas y diésel** se usa la notación UIC, que cuenta los ejes con letras: **B** son 2 ejes motores y **C** son 3. Así, una locomotora **Bo'Bo'** tiene dos bogies de dos ejes, con un motor por eje, y una **Co'Co'** tiene dos bogies de tres ejes.
+Hay dos formas principales de describir las ruedas de una locomotora: la **notación Whyte**, que se usa para las locomotoras a vapor, y la **notación UIC**, que se usa en Europa, Chile y gran parte del mundo para casi todo lo demás.
+
+### Notación Whyte: contar ruedas
+
+Cuenta las **ruedas** de adelante hacia atrás, separadas por guiones: guía, motrices y de arrastre. La 820 es una **4-8-2**: 4 ruedas guía, 8 ruedas motrices y 2 ruedas de arrastre. Es fácil, pero solo dice cuántas ruedas hay, no cómo están montadas.
+
+### Notación UIC: contar ejes
+
+La notación UIC cuenta **ejes**, no ruedas (un eje son dos ruedas), y dice además qué ejes tienen tracción, si están en un bogie y si cada uno tiene su propio motor. Se lee de adelante hacia atrás, grupo por grupo, con cuatro piezas:
+
+| Símbolo | Qué significa | Ejemplo |
+|---|---|---|
+| **Letra mayúscula** | Ejes seguidos **con tracción**: A = 1, B = 2, C = 3, D = 4 | **C** = 3 ejes con tracción |
+| **Número** | Ejes seguidos **sin tracción** (libres) | **2** = 2 ejes libres |
+| **o** (minúscula, tras la letra) | Cada eje tiene **su propio motor** | **Bo** = 2 ejes, cada uno con su motor |
+| **′** (prima, tras el grupo) | Esos ejes van en un **bogie que gira** | **Bo′** = esos 2 ejes van en un bogie |
+
+Si una letra **no** lleva «o», los ejes de ese grupo van **unidos entre sí**: un mismo motor los mueve a todos, con bielas o engranajes. Si un grupo **no** lleva prima, sus ejes van **fijos al chasis** y no giran.
+
+![Cómo leer la notación UIC](img/notacion-uic.svg)
+*Dibujo propio de esta enciclopedia, dominio público.*
+
+### Leer un código paso a paso
+
+Tomemos **Bo′Bo′** y leámoslo de izquierda a derecha:
+
+1. **B** → 2 ejes con tracción.
+2. **o** → cada uno de esos ejes tiene su propio motor.
+3. **′** → esos 2 ejes van juntos en un bogie.
+4. Se repite **Bo′** → atrás hay otro bogie igual.
+
+Resultado: una locomotora con **dos bogies de dos ejes**, **4 ejes y 4 motores** en total. Es la disposición más común en las locomotoras eléctricas modernas.
+
+Ahora la 820, que en notación UIC es **2′D1′**:
+
+1. **2′** → adelante, 2 ejes libres en un bogie: las ruedas guía.
+2. **D** → 4 ejes con tracción; sin «o», porque van unidos por las bielas, y sin prima, porque van fijos al chasis.
+3. **1′** → atrás, 1 eje libre que gira: el eje de arrastre.
+
+La misma locomotora es **4-8-2** en Whyte y **2′D1′** en UIC: 4 ruedas guía son 2 ejes, 8 ruedas motrices son 4 ejes y 2 ruedas de arrastre son 1 eje.
+
+### Ejemplos comunes
+
+| Código | Cómo es | Dónde se ve |
+|---|---|---|
+| **Bo′Bo′** | 2 bogies de 2 ejes, un motor por eje | Locomotoras eléctricas y diésel de pasajeros; coches con motor de automotores |
+| **Co′Co′** | 2 bogies de 3 ejes, un motor por eje | Locomotoras pesadas de carga |
+| **B′B′** | 2 bogies de 2 ejes, un motor por bogie que mueve sus dos ejes | Locomotoras diésel hidráulicas |
+| **Bo′Bo′Bo′** | 3 bogies de 2 ejes, un motor por eje | Locomotoras largas que deben tomar curvas cerradas |
+| **(A1A)(A1A)** | 2 bogies de 3 ejes; el del medio es libre | Locomotoras antiguas: el eje libre reparte el peso sobre la vía |
+| **2′2′** | 2 bogies de 2 ejes, sin motores | Coches de pasajeros y vagones de carga |
+
+> [!TIP]
+> **Un truco para leerla rápido.** Cuenta las letras y los números para saber cuántos ejes hay (A=1, B=2, C=3, D=4). Las letras son los ejes que empujan; los números, los que solo ruedan. Cada prima es un bogie.
 
 ## El mantenimiento: tornear las ruedas
 
@@ -165,6 +217,7 @@ Con el uso, el perfil de la rueda se gasta y pierde su forma cónica. Para recup
 | Bogie | Carrito giratorio con ejes y resortes bajo el coche |
 | Bogie Jacobs | Bogie compartido entre dos coches |
 | Bissel | Carro de un eje con ruedas guía de una locomotora a vapor |
+| Notación UIC | Código que describe los ejes: letras con tracción, números libres, prima = bogie |
 | Torno de ruedas | Máquina que devuelve el perfil a las ruedas gastadas |
 
 ## Véase también
