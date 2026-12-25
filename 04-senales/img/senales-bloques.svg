@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 690" width="1000" height="690" font-family="Roboto, 'Helvetica Neue', Arial, sans-serif">
+<rect width="1000" height="690" rx="18" fill="#fff"/>
+<text x="36" y="48" font-size="26" font-weight="700" fill="#1f2937">Cómo funcionan las señales</text>
+<text x="36" y="74" font-size="15" fill="#5b6472">La vía se divide en tramos (bloques o cantones) y en cada tramo puede haber un solo tren. Esquema, sin escala.</text>
+<line x1="40" y1="270" x2="960" y2="270" stroke="#9aa1ab" stroke-width="6"/>
+<rect x="64" y="284" width="212" height="26" rx="6" fill="#f1f5f9"/>
+<text x="170.0" y="302" font-size="13" fill="#5b6472" text-anchor="middle">Bloque 1</text>
+<rect x="284" y="284" width="212" height="26" rx="6" fill="#f1f5f9"/>
+<text x="390.0" y="302" font-size="13" fill="#5b6472" text-anchor="middle">Bloque 2</text>
+<rect x="504" y="284" width="212" height="26" rx="6" fill="#f1f5f9"/>
+<text x="610.0" y="302" font-size="13" fill="#5b6472" text-anchor="middle">Bloque 3</text>
+<rect x="724" y="284" width="212" height="26" rx="6" fill="#f1f5f9"/>
+<text x="830.0" y="302" font-size="13" fill="#5b6472" text-anchor="middle">Bloque 4</text>
+<line x1="280" y1="256" x2="280" y2="284" stroke="#5b6472" stroke-width="2" stroke-dasharray="3 3"/>
+<line x1="500" y1="256" x2="500" y2="284" stroke="#5b6472" stroke-width="2" stroke-dasharray="3 3"/>
+<line x1="720" y1="256" x2="720" y2="284" stroke="#5b6472" stroke-width="2" stroke-dasharray="3 3"/>
+<line x1="264" y1="266" x2="264" y2="190" stroke="#5b6472" stroke-width="4"/>
+<rect x="251.0" y="118" width="26" height="70" rx="13.0" fill="#23262b"/>
+<circle cx="264" cy="130" r="8" fill="#3a3f46"/>
+<circle cx="264" cy="153" r="8" fill="#3a3f46"/>
+<circle cx="264" cy="176" r="8" fill="#43a047"/>
+<line x1="484" y1="266" x2="484" y2="190" stroke="#5b6472" stroke-width="4"/>
+<rect x="471.0" y="118" width="26" height="70" rx="13.0" fill="#23262b"/>
+<circle cx="484" cy="130" r="8" fill="#3a3f46"/>
+<circle cx="484" cy="153" r="8" fill="#fbc02d"/>
+<circle cx="484" cy="176" r="8" fill="#3a3f46"/>
+<line x1="704" y1="266" x2="704" y2="190" stroke="#5b6472" stroke-width="4"/>
+<rect x="691.0" y="118" width="26" height="70" rx="13.0" fill="#23262b"/>
+<circle cx="704" cy="130" r="8" fill="#e53935"/>
+<circle cx="704" cy="153" r="8" fill="#3a3f46"/>
+<circle cx="704" cy="176" r="8" fill="#3a3f46"/>
+<rect x="770" y="240" width="120" height="26" rx="8" fill="#1d4f9f"/>
+<path d="M 890 240 h 8 a 18 18 0 0 1 10 26 h -18 z" fill="#1d4f9f"/>
+<rect x="780" y="245" width="18" height="9" rx="2" fill="#dbeafe"/>
+<rect x="806" y="245" width="18" height="9" rx="2" fill="#dbeafe"/>
+<rect x="832" y="245" width="18" height="9" rx="2" fill="#dbeafe"/>
+<rect x="858" y="245" width="18" height="9" rx="2" fill="#dbeafe"/>
+<text x="834" y="230" font-size="14" font-weight="700" fill="#1d4f9f" text-anchor="middle">Tren A</text>
+<rect x="90" y="240" width="120" height="26" rx="8" fill="#c2410c"/>
+<path d="M 210 240 h 8 a 18 18 0 0 1 10 26 h -18 z" fill="#c2410c"/>
+<rect x="100" y="245" width="18" height="9" rx="2" fill="#dbeafe"/>
+<rect x="126" y="245" width="18" height="9" rx="2" fill="#dbeafe"/>
+<rect x="152" y="245" width="18" height="9" rx="2" fill="#dbeafe"/>
+<rect x="178" y="245" width="18" height="9" rx="2" fill="#dbeafe"/>
+<text x="154" y="230" font-size="14" font-weight="700" fill="#c2410c" text-anchor="middle">Tren B</text>
+<path d="M 80 190 h 60 m -10 -7 l 10 7 l -10 7" stroke="#c2410c" stroke-width="3" fill="none"/>
+<text x="150" y="195" font-size="12" fill="#c2410c">avanza</text>
+<text x="264" y="336" font-size="14" font-weight="700" fill="#43a047" text-anchor="middle">Verde: vía libre</text>
+<text x="484" y="336" font-size="14" font-weight="700" fill="#b45309" text-anchor="middle">Amarillo: precaución, la próxima está en rojo</text>
+<text x="704" y="336" font-size="14" font-weight="700" fill="#e53935" text-anchor="middle">Rojo: detención</text>
+<text x="500" y="362" font-size="13" fill="#5b6472" text-anchor="middle">Cuando el tren A avance al bloque siguiente, cada señal detrás de él cambia sola: de rojo a amarillo y de amarillo a verde.</text>
+<rect x="36" y="400" width="452" height="250" rx="14" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="56" y="432" font-size="18" font-weight="700" fill="#1f2937">Señal de brazo (semáforo)</text>
+<text x="56" y="452" font-size="12" fill="#5b6472">Se mueve con cables desde la estación. De noche usa luces de colores.</text>
+<line x1="90" y1="590" x2="90" y2="480" stroke="#5b6472" stroke-width="6"/>
+<g transform="rotate(0 90 500)"><rect x="90" y="492" width="110" height="18" rx="2" fill="#e53935"/><rect x="172" y="492" width="10" height="18" fill="#fff"/></g>
+<text x="140" y="614" font-size="14" font-weight="700" fill="#e53935" text-anchor="middle">Horizontal: detención</text>
+<line x1="300" y1="590" x2="300" y2="480" stroke="#5b6472" stroke-width="6"/>
+<g transform="rotate(40 300 500)"><rect x="300" y="492" width="110" height="18" rx="2" fill="#e53935"/><rect x="382" y="492" width="10" height="18" fill="#fff"/></g>
+<text x="350" y="614" font-size="14" font-weight="700" fill="#43a047" text-anchor="middle">Inclinado: vía libre</text>
+<text x="262" y="638" font-size="11" fill="#5b6472" text-anchor="middle">Según el país, el brazo baja o sube para indicar vía libre.</text>
+<rect x="512" y="400" width="452" height="250" rx="14" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="532" y="432" font-size="18" font-weight="700" fill="#1f2937">Señal luminosa</text>
+<text x="532" y="452" font-size="12" fill="#5b6472">Significados según el reglamento de EFE.</text>
+<rect x="573.75" y="474" width="32.5" height="87.5" rx="16.25" fill="#23262b"/>
+<circle cx="590" cy="489.0" r="10.0" fill="#e53935"/>
+<circle cx="590" cy="517.75" r="10.0" fill="#3a3f46"/>
+<circle cx="590" cy="546.5" r="10.0" fill="#3a3f46"/>
+<text x="590" y="592" font-size="15" font-weight="700" fill="#e53935" text-anchor="middle">Rojo</text>
+<text x="590" y="611" font-size="12" fill="#5b6472" text-anchor="middle">Detención</text>
+<rect x="703.75" y="474" width="32.5" height="87.5" rx="16.25" fill="#23262b"/>
+<circle cx="720" cy="489.0" r="10.0" fill="#3a3f46"/>
+<circle cx="720" cy="517.75" r="10.0" fill="#fbc02d"/>
+<circle cx="720" cy="546.5" r="10.0" fill="#3a3f46"/>
+<text x="720" y="592" font-size="15" font-weight="700" fill="#b45309" text-anchor="middle">Amarillo</text>
+<text x="720" y="611" font-size="12" fill="#5b6472" text-anchor="middle">Avanzar lento y estar</text>
+<text x="720" y="627" font-size="12" fill="#5b6472" text-anchor="middle">listo para parar</text>
+<rect x="833.75" y="474" width="32.5" height="87.5" rx="16.25" fill="#23262b"/>
+<circle cx="850" cy="489.0" r="10.0" fill="#3a3f46"/>
+<circle cx="850" cy="517.75" r="10.0" fill="#3a3f46"/>
+<circle cx="850" cy="546.5" r="10.0" fill="#43a047"/>
+<text x="850" y="592" font-size="15" font-weight="700" fill="#43a047" text-anchor="middle">Verde</text>
+<text x="850" y="611" font-size="12" fill="#5b6472" text-anchor="middle">Vía libre</text>
+<text x="36" y="678" font-size="12" fill="#5b6472">Dibujo: Enciclopedia Ferroviaria, dominio público.</text>
+</svg>
