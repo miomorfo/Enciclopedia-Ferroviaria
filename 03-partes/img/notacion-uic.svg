@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 980" width="1000" height="980" font-family="Roboto, 'Helvetica Neue', Arial, sans-serif">
+<rect width="1000" height="980" rx="18" fill="#fff"/>
+<text x="36" y="48" font-size="26" font-weight="700" fill="#1f2937">Cómo leer la notación UIC</text>
+<text x="36" y="74" font-size="15" fill="#5b6472">Cada código describe los ejes de un vehículo, de adelante hacia atrás. Esquemas, sin escala.</text>
+<circle cx="52" cy="112" r="12" fill="#d97706"/><circle cx="52" cy="112" r="5" fill="#fff7ed"/><text x="72" y="117" font-size="14" fill="#1f2937">eje con tracción (con motor)</text>
+<circle cx="292" cy="112" r="12" fill="#e5e7eb" stroke="#6b7280" stroke-width="2"/><circle cx="292" cy="112" r="4" fill="#6b7280"/><text x="312" y="117" font-size="14" fill="#1f2937">eje libre (sin motor)</text>
+<rect x="478" y="106" width="40" height="12" rx="4" fill="#4b5563"/><text x="528" y="117" font-size="14" fill="#1f2937">bogie (gira bajo el chasis)</text>
+<line x1="742" y1="112" x2="782" y2="112" stroke="#1f2937" stroke-width="5" stroke-linecap="round"/><text x="792" y="117" font-size="14" fill="#1f2937">ejes unidos entre sí</text>
+<rect x="36" y="140" width="928" height="96" rx="10" fill="#f1f5f9"/>
+<text x="60" y="164" font-size="16" font-weight="700" fill="#1d4f9f" font-family="Menlo, Consolas, monospace">A B C D</text><text x="170" y="164" font-size="14" fill="#1f2937">letra mayúscula = ejes seguidos con tracción: A=1, B=2, C=3, D=4</text>
+<text x="60" y="185" font-size="16" font-weight="700" fill="#1d4f9f" font-family="Menlo, Consolas, monospace">1 2 3</text><text x="170" y="185" font-size="14" fill="#1f2937">número = ejes seguidos sin tracción</text>
+<text x="60" y="206" font-size="16" font-weight="700" fill="#1d4f9f" font-family="Menlo, Consolas, monospace">o</text><text x="170" y="206" font-size="14" fill="#1f2937">después de una letra: cada eje tiene su propio motor (si no está, los ejes van unidos)</text>
+<text x="60" y="227" font-size="16" font-weight="700" fill="#1d4f9f" font-family="Menlo, Consolas, monospace">′  prima</text><text x="170" y="227" font-size="14" fill="#1f2937">después de un grupo: esos ejes van en un bogie que gira (sin ′, van fijos al chasis)</text>
+<text x="44" y="326" font-size="24" font-weight="700" fill="#1d4f9f" font-family="Menlo, Consolas, monospace">Bo′Bo′</text>
+<rect x="323.0" y="260" width="214.0" height="22" rx="6" fill="#cbd5e1"/>
+<line x1="303.0" y1="337" x2="557.0" y2="337" stroke="#9aa1ab" stroke-width="4"/>
+<rect x="373.0" y="280" width="12" height="14" fill="#23262b"/>
+<rect x="333.0" y="292" width="92.0" height="13" rx="4" fill="#4b5563"/>
+<circle cx="357.0" cy="318" r="17" fill="#d97706"/><circle cx="357.0" cy="318" r="5" fill="#fff7ed"/>
+<circle cx="401.0" cy="318" r="17" fill="#d97706"/><circle cx="401.0" cy="318" r="5" fill="#fff7ed"/>
+<text x="379.0" y="362" font-size="15" font-weight="700" fill="#1d4f9f" text-anchor="middle" font-family="Menlo, Consolas, monospace">Bo′</text>
+<rect x="475.0" y="280" width="12" height="14" fill="#23262b"/>
+<rect x="435.0" y="292" width="92.0" height="13" rx="4" fill="#4b5563"/>
+<circle cx="459.0" cy="318" r="17" fill="#d97706"/><circle cx="459.0" cy="318" r="5" fill="#fff7ed"/>
+<circle cx="503.0" cy="318" r="17" fill="#d97706"/><circle cx="503.0" cy="318" r="5" fill="#fff7ed"/>
+<text x="481.0" y="362" font-size="15" font-weight="700" fill="#1d4f9f" text-anchor="middle" font-family="Menlo, Consolas, monospace">Bo′</text>
+<text x="680" y="314" font-size="14" fill="#1f2937">Dos bogies de 2 ejes; cada eje con</text>
+<text x="680" y="333" font-size="14" fill="#1f2937">su motor. Lo más común en eléctricas.</text>
+<line x1="36" y1="374" x2="964" y2="374" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="44" y="442" font-size="24" font-weight="700" fill="#1d4f9f" font-family="Menlo, Consolas, monospace">Co′Co′</text>
+<rect x="279.0" y="376" width="302.0" height="22" rx="6" fill="#cbd5e1"/>
+<line x1="259.0" y1="453" x2="601.0" y2="453" stroke="#9aa1ab" stroke-width="4"/>
+<rect x="351.0" y="396" width="12" height="14" fill="#23262b"/>
+<rect x="289.0" y="408" width="136.0" height="13" rx="4" fill="#4b5563"/>
+<circle cx="313.0" cy="434" r="17" fill="#d97706"/><circle cx="313.0" cy="434" r="5" fill="#fff7ed"/>
+<circle cx="357.0" cy="434" r="17" fill="#d97706"/><circle cx="357.0" cy="434" r="5" fill="#fff7ed"/>
+<circle cx="401.0" cy="434" r="17" fill="#d97706"/><circle cx="401.0" cy="434" r="5" fill="#fff7ed"/>
+<text x="357.0" y="478" font-size="15" font-weight="700" fill="#1d4f9f" text-anchor="middle" font-family="Menlo, Consolas, monospace">Co′</text>
+<rect x="497.0" y="396" width="12" height="14" fill="#23262b"/>
+<rect x="435.0" y="408" width="136.0" height="13" rx="4" fill="#4b5563"/>
+<circle cx="459.0" cy="434" r="17" fill="#d97706"/><circle cx="459.0" cy="434" r="5" fill="#fff7ed"/>
+<circle cx="503.0" cy="434" r="17" fill="#d97706"/><circle cx="503.0" cy="434" r="5" fill="#fff7ed"/>
+<circle cx="547.0" cy="434" r="17" fill="#d97706"/><circle cx="547.0" cy="434" r="5" fill="#fff7ed"/>
+<text x="503.0" y="478" font-size="15" font-weight="700" fill="#1d4f9f" text-anchor="middle" font-family="Menlo, Consolas, monospace">Co′</text>
+<text x="680" y="430" font-size="14" fill="#1f2937">Dos bogies de 3 ejes, todos con motor.</text>
+<text x="680" y="449" font-size="14" fill="#1f2937">Para locomotoras pesadas de carga.</text>
+<line x1="36" y1="490" x2="964" y2="490" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="44" y="558" font-size="24" font-weight="700" fill="#1d4f9f" font-family="Menlo, Consolas, monospace">B′B′</text>
+<rect x="323.0" y="492" width="214.0" height="22" rx="6" fill="#cbd5e1"/>
+<line x1="303.0" y1="569" x2="557.0" y2="569" stroke="#9aa1ab" stroke-width="4"/>
+<rect x="373.0" y="512" width="12" height="14" fill="#23262b"/>
+<rect x="333.0" y="524" width="92.0" height="13" rx="4" fill="#4b5563"/>
+<circle cx="357.0" cy="550" r="17" fill="#d97706"/><circle cx="357.0" cy="550" r="5" fill="#fff7ed"/>
+<circle cx="401.0" cy="550" r="17" fill="#d97706"/><circle cx="401.0" cy="550" r="5" fill="#fff7ed"/>
+<line x1="357.0" y1="556" x2="401.0" y2="556" stroke="#1f2937" stroke-width="5" stroke-linecap="round"/>
+<text x="379.0" y="594" font-size="15" font-weight="700" fill="#1d4f9f" text-anchor="middle" font-family="Menlo, Consolas, monospace">B′</text>
+<rect x="475.0" y="512" width="12" height="14" fill="#23262b"/>
+<rect x="435.0" y="524" width="92.0" height="13" rx="4" fill="#4b5563"/>
+<circle cx="459.0" cy="550" r="17" fill="#d97706"/><circle cx="459.0" cy="550" r="5" fill="#fff7ed"/>
+<circle cx="503.0" cy="550" r="17" fill="#d97706"/><circle cx="503.0" cy="550" r="5" fill="#fff7ed"/>
+<line x1="459.0" y1="556" x2="503.0" y2="556" stroke="#1f2937" stroke-width="5" stroke-linecap="round"/>
+<text x="481.0" y="594" font-size="15" font-weight="700" fill="#1d4f9f" text-anchor="middle" font-family="Menlo, Consolas, monospace">B′</text>
+<text x="680" y="546" font-size="14" fill="#1f2937">Como Bo′Bo′, pero en cada bogie un solo</text>
+<text x="680" y="565" font-size="14" fill="#1f2937">motor mueve los 2 ejes unidos.</text>
+<line x1="36" y1="606" x2="964" y2="606" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="44" y="674" font-size="24" font-weight="700" fill="#1d4f9f" font-family="Menlo, Consolas, monospace">(A1A)(A1A)</text>
+<rect x="279.0" y="608" width="302.0" height="22" rx="6" fill="#cbd5e1"/>
+<line x1="259.0" y1="685" x2="601.0" y2="685" stroke="#9aa1ab" stroke-width="4"/>
+<rect x="351.0" y="628" width="12" height="14" fill="#23262b"/>
+<rect x="289.0" y="640" width="136.0" height="13" rx="4" fill="#4b5563"/>
+<circle cx="313.0" cy="666" r="17" fill="#d97706"/><circle cx="313.0" cy="666" r="5" fill="#fff7ed"/>
+<circle cx="357.0" cy="666" r="17" fill="#e5e7eb" stroke="#6b7280" stroke-width="2"/><circle cx="357.0" cy="666" r="4" fill="#6b7280"/>
+<circle cx="401.0" cy="666" r="17" fill="#d97706"/><circle cx="401.0" cy="666" r="5" fill="#fff7ed"/>
+<text x="357.0" y="710" font-size="15" font-weight="700" fill="#1d4f9f" text-anchor="middle" font-family="Menlo, Consolas, monospace">(A1A)</text>
+<rect x="497.0" y="628" width="12" height="14" fill="#23262b"/>
+<rect x="435.0" y="640" width="136.0" height="13" rx="4" fill="#4b5563"/>
+<circle cx="459.0" cy="666" r="17" fill="#d97706"/><circle cx="459.0" cy="666" r="5" fill="#fff7ed"/>
+<circle cx="503.0" cy="666" r="17" fill="#e5e7eb" stroke="#6b7280" stroke-width="2"/><circle cx="503.0" cy="666" r="4" fill="#6b7280"/>
+<circle cx="547.0" cy="666" r="17" fill="#d97706"/><circle cx="547.0" cy="666" r="5" fill="#fff7ed"/>
+<text x="503.0" y="710" font-size="15" font-weight="700" fill="#1d4f9f" text-anchor="middle" font-family="Menlo, Consolas, monospace">(A1A)</text>
+<text x="680" y="662" font-size="14" fill="#1f2937">Bogies de 3 ejes: el del medio es libre</text>
+<text x="680" y="681" font-size="14" fill="#1f2937">y solo ayuda a repartir el peso.</text>
+<line x1="36" y1="722" x2="964" y2="722" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="44" y="790" font-size="24" font-weight="700" fill="#1d4f9f" font-family="Menlo, Consolas, monospace">2′D1′</text>
+<rect x="250.0" y="724" width="360.0" height="22" rx="6" fill="#cbd5e1"/>
+<line x1="230.0" y1="801" x2="630.0" y2="801" stroke="#9aa1ab" stroke-width="4"/>
+<rect x="300.0" y="744" width="12" height="14" fill="#23262b"/>
+<rect x="260.0" y="756" width="92.0" height="13" rx="4" fill="#4b5563"/>
+<circle cx="284.0" cy="782" r="17" fill="#e5e7eb" stroke="#6b7280" stroke-width="2"/><circle cx="284.0" cy="782" r="4" fill="#6b7280"/>
+<circle cx="328.0" cy="782" r="17" fill="#e5e7eb" stroke="#6b7280" stroke-width="2"/><circle cx="328.0" cy="782" r="4" fill="#6b7280"/>
+<text x="306.0" y="826" font-size="15" font-weight="700" fill="#1d4f9f" text-anchor="middle" font-family="Menlo, Consolas, monospace">2′</text>
+<rect x="383.0" y="744" width="6" height="22" fill="#4b5563"/>
+<rect x="427.0" y="744" width="6" height="22" fill="#4b5563"/>
+<rect x="471.0" y="744" width="6" height="22" fill="#4b5563"/>
+<rect x="515.0" y="744" width="6" height="22" fill="#4b5563"/>
+<circle cx="386.0" cy="782" r="17" fill="#d97706"/><circle cx="386.0" cy="782" r="5" fill="#fff7ed"/>
+<circle cx="430.0" cy="782" r="17" fill="#d97706"/><circle cx="430.0" cy="782" r="5" fill="#fff7ed"/>
+<circle cx="474.0" cy="782" r="17" fill="#d97706"/><circle cx="474.0" cy="782" r="5" fill="#fff7ed"/>
+<circle cx="518.0" cy="782" r="17" fill="#d97706"/><circle cx="518.0" cy="782" r="5" fill="#fff7ed"/>
+<line x1="386.0" y1="788" x2="518.0" y2="788" stroke="#1f2937" stroke-width="5" stroke-linecap="round"/>
+<text x="452.0" y="826" font-size="15" font-weight="700" fill="#1d4f9f" text-anchor="middle" font-family="Menlo, Consolas, monospace">D</text>
+<rect x="570.0" y="744" width="12" height="14" fill="#23262b"/>
+<rect x="552.0" y="756" width="48.0" height="13" rx="4" fill="#4b5563"/>
+<circle cx="576.0" cy="782" r="17" fill="#e5e7eb" stroke="#6b7280" stroke-width="2"/><circle cx="576.0" cy="782" r="4" fill="#6b7280"/>
+<text x="576.0" y="826" font-size="15" font-weight="700" fill="#1d4f9f" text-anchor="middle" font-family="Menlo, Consolas, monospace">1′</text>
+<text x="680" y="778" font-size="14" fill="#1f2937">Locomotora a vapor como la 820: 2 ejes</text>
+<text x="680" y="797" font-size="14" fill="#1f2937">guía, 4 motrices unidos por bielas y 1 atrás.</text>
+<line x1="36" y1="838" x2="964" y2="838" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="44" y="906" font-size="24" font-weight="700" fill="#1d4f9f" font-family="Menlo, Consolas, monospace">2′2′</text>
+<rect x="323.0" y="840" width="214.0" height="22" rx="6" fill="#cbd5e1"/>
+<line x1="303.0" y1="917" x2="557.0" y2="917" stroke="#9aa1ab" stroke-width="4"/>
+<rect x="373.0" y="860" width="12" height="14" fill="#23262b"/>
+<rect x="333.0" y="872" width="92.0" height="13" rx="4" fill="#4b5563"/>
+<circle cx="357.0" cy="898" r="17" fill="#e5e7eb" stroke="#6b7280" stroke-width="2"/><circle cx="357.0" cy="898" r="4" fill="#6b7280"/>
+<circle cx="401.0" cy="898" r="17" fill="#e5e7eb" stroke="#6b7280" stroke-width="2"/><circle cx="401.0" cy="898" r="4" fill="#6b7280"/>
+<text x="379.0" y="942" font-size="15" font-weight="700" fill="#1d4f9f" text-anchor="middle" font-family="Menlo, Consolas, monospace">2′</text>
+<rect x="475.0" y="860" width="12" height="14" fill="#23262b"/>
+<rect x="435.0" y="872" width="92.0" height="13" rx="4" fill="#4b5563"/>
+<circle cx="459.0" cy="898" r="17" fill="#e5e7eb" stroke="#6b7280" stroke-width="2"/><circle cx="459.0" cy="898" r="4" fill="#6b7280"/>
+<circle cx="503.0" cy="898" r="17" fill="#e5e7eb" stroke="#6b7280" stroke-width="2"/><circle cx="503.0" cy="898" r="4" fill="#6b7280"/>
+<text x="481.0" y="942" font-size="15" font-weight="700" fill="#1d4f9f" text-anchor="middle" font-family="Menlo, Consolas, monospace">2′</text>
+<text x="680" y="894" font-size="14" fill="#1f2937">Coche o vagón sin motor: dos bogies</text>
+<text x="680" y="913" font-size="14" fill="#1f2937">de 2 ejes libres.</text>
+<text x="36" y="964" font-size="12" fill="#5b6472">Dibujo: Enciclopedia Ferroviaria, dominio público.</text>
+</svg>
