@@ -67,5 +67,16 @@ Todas las imágenes vienen de [Wikimedia Commons](https://commons.wikimedia.org)
 | [Caballito de metal - November 2016.jpg](https://commons.wikimedia.org/wiki/File:Caballito_de_metal_-_November_2016.jpg) | Sebastián Betancourt | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [02-trenes/locomotora-820.md](02-trenes/locomotora-820.md) |
 | [Locomotoras a vapor en el museo ferroviario Pablo Neruda.jpg](https://commons.wikimedia.org/wiki/File:Locomotoras_a_vapor_en_el_museo_ferroviario_Pablo_Neruda.jpg) | Dario Alpern | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [02-trenes/locomotora-820.md](02-trenes/locomotora-820.md) |
 | [J24 788 Parque Quinta normal, 80 846.jpg](https://commons.wikimedia.org/wiki/File:J24_788_Parque_Quinta_normal%2C_80_846.jpg) | Falk2 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [02-trenes/locomotora-820.md](02-trenes/locomotora-820.md) |
+| [Link and Pin.jpg](https://commons.wikimedia.org/wiki/File:Link_and_Pin.jpg) | Ben Franske | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [03-partes/acoples.md](03-partes/acoples.md) |
+| [Mh eisenbahn schraubenkupplung.jpeg](https://commons.wikimedia.org/wiki/File:Mh_eisenbahn_schraubenkupplung.jpeg) | LosHawlos | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [03-partes/acoples.md](03-partes/acoples.md) |
+| [Eisenbahn Schraubenkupplung 1.jpeg](https://commons.wikimedia.org/wiki/File:Eisenbahn_Schraubenkupplung_1.jpeg) | LosHawlos | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [03-partes/acoples.md](03-partes/acoples.md) |
+| [Janney coupler drawing.png](https://commons.wikimedia.org/wiki/File:Janney_coupler_drawing.png) | Eli H. Janney | Dominio público | [03-partes/acoples.md](03-partes/acoples.md) |
+| [AAR Type E couplers.jpg](https://commons.wikimedia.org/wiki/File:AAR_Type_E_couplers.jpg) | Col André Kritzinger | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [03-partes/README.md](03-partes/README.md), [03-partes/acoples.md](03-partes/acoples.md) |
+| [AutSA3 coup1.jpg](https://commons.wikimedia.org/wiki/File:AutSA3_coup1.jpg) | Zoltán Bogoly | Dominio público | [03-partes/acoples.md](03-partes/acoples.md) |
+| [ICECoupler.jpg](https://commons.wikimedia.org/wiki/File:ICECoupler.jpg) | Photnart | Dominio público | [03-partes/acoples.md](03-partes/acoples.md) |
+| [Schaku on a GT670DN.jpg](https://commons.wikimedia.org/wiki/File:Schaku_on_a_GT670DN.jpg) | 1612elphi | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | [03-partes/acoples.md](03-partes/acoples.md) |
+| [Michaku.jpg](https://commons.wikimedia.org/wiki/File:Michaku.jpg) | Tamikiku | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [03-partes/acoples.md](03-partes/acoples.md) |
+| [E4-Shinkansen-Coupler.jpg](https://commons.wikimedia.org/wiki/File:E4-Shinkansen-Coupler.jpg) | Tamikiku | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [03-partes/acoples.md](03-partes/acoples.md) |
+| [Voith DAK (2).jpg](https://commons.wikimedia.org/wiki/File:Voith_DAK_%282%29.jpg) | Peatala36 | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | [03-partes/acoples.md](03-partes/acoples.md) |
 
 [← Inicio](README.md)
