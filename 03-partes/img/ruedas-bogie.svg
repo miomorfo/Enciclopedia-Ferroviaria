@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 800" width="1000" height="800" font-family="Roboto, 'Helvetica Neue', Arial, sans-serif">
+<rect width="1000" height="800" rx="18" fill="#fff"/>
+<text x="36" y="48" font-size="26" font-weight="700" fill="#1f2937">Ruedas y bogies</text>
+<text x="36" y="74" font-size="15" fill="#5b6472">Arriba: por qué un tren dobla solo. Abajo: las partes de un bogie. Esquemas, sin escala; la forma cónica está exagerada.</text>
+<path d="M 94 290 h 32 l -6 10 v 26 h 14 v 10 h -48 v -10 h 14 v -26 z" fill="#6b7280"/><path d="M 394 290 h 32 l -6 10 v 26 h 14 v 10 h -48 v -10 h 14 v -26 z" fill="#6b7280"/><rect x="110" y="244" width="300" height="12" rx="4" fill="#4b5563"/><polygon points="132,188 88,200 88,300 132,312" fill="#23262b"/><rect x="132" y="178" width="10" height="144" rx="3" fill="#23262b"/><polygon points="388,188 432,200 432,300 388,312" fill="#23262b"/><rect x="378" y="178" width="10" height="144" rx="3" fill="#23262b"/><text x="260" y="138" font-size="17" font-weight="700" fill="#1f2937" text-anchor="middle">En recta</text><text x="260" y="156" font-size="13" fill="#5b6472" text-anchor="middle">el eje va centrado; las dos ruedas giran igual</text>
+<path d="M 574 290 h 32 l -6 10 v 26 h 14 v 10 h -48 v -10 h 14 v -26 z" fill="#6b7280"/><path d="M 874 290 h 32 l -6 10 v 26 h 14 v 10 h -48 v -10 h 14 v -26 z" fill="#6b7280"/><rect x="604" y="244" width="300" height="12" rx="4" fill="#4b5563"/><polygon points="626,188 582,200 582,300 626,312" fill="#23262b"/><rect x="626" y="178" width="10" height="144" rx="3" fill="#23262b"/><polygon points="882,188 926,200 926,300 882,312" fill="#23262b"/><rect x="872" y="178" width="10" height="144" rx="3" fill="#23262b"/><text x="740" y="138" font-size="17" font-weight="700" fill="#1f2937" text-anchor="middle">En curva (hacia la izquierda)</text><text x="740" y="156" font-size="13" fill="#5b6472" text-anchor="middle">el eje se corre hacia afuera</text>
+<path d="M 905 306 l 0 44" stroke="#d97706" stroke-width="2"/><text x="960" y="366" font-size="13" font-weight="700" fill="#d97706" text-anchor="end">Rueda exterior: gira sobre</text><text x="960" y="382" font-size="13" fill="#d97706" text-anchor="end">un diámetro mayor y avanza más</text>
+<path d="M 605 302 l 0 48" stroke="#1d4f9f" stroke-width="2"/><text x="605" y="366" font-size="13" font-weight="700" fill="#1d4f9f" text-anchor="middle">Rueda interior: diámetro</text><text x="605" y="382" font-size="13" fill="#1d4f9f" text-anchor="middle">menor, avanza menos</text>
+<path d="M 132 310 l 0 40" stroke="#6b7280" stroke-width="1.5"/><text x="132" y="366" font-size="13" font-weight="700" fill="#1f2937" text-anchor="middle">Pestaña</text><text x="132" y="382" font-size="12" fill="#5b6472" text-anchor="middle">un seguro que casi no toca</text>
+<text x="390" y="374" font-size="13" fill="#5b6472" text-anchor="middle">Las ruedas son conos:</text><text x="390" y="390" font-size="13" fill="#5b6472" text-anchor="middle">más anchas junto a la pestaña</text>
+<line x1="36" y1="410" x2="964" y2="410" stroke="#e2e8f0" stroke-width="2"/>
+<rect x="60" y="716" width="880" height="8" fill="#6b7280"/>
+<rect x="250" y="438" width="500" height="44" rx="8" fill="#cbd5e1"/><text x="500" y="466" font-size="15" fill="#1f2937" text-anchor="middle">caja del coche</text>
+<circle cx="330" cy="660" r="56" fill="#23262b"/>
+<circle cx="330" cy="660" r="40" fill="none" stroke="#9aa1ab" stroke-width="4" stroke-dasharray="6 5"/>
+<rect x="310" y="640" width="40" height="40" rx="6" fill="#d97706"/>
+<path d="M 312 630 h 36" stroke="#b45309" stroke-width="5" stroke-linecap="round"/>
+<path d="M 312 621 h 36" stroke="#b45309" stroke-width="5" stroke-linecap="round"/>
+<path d="M 312 612 h 36" stroke="#b45309" stroke-width="5" stroke-linecap="round"/>
+<path d="M 312 603 h 36" stroke="#b45309" stroke-width="5" stroke-linecap="round"/>
+<circle cx="670" cy="660" r="56" fill="#23262b"/>
+<circle cx="670" cy="660" r="40" fill="none" stroke="#9aa1ab" stroke-width="4" stroke-dasharray="6 5"/>
+<rect x="650" y="640" width="40" height="40" rx="6" fill="#d97706"/>
+<path d="M 652 630 h 36" stroke="#b45309" stroke-width="5" stroke-linecap="round"/>
+<path d="M 652 621 h 36" stroke="#b45309" stroke-width="5" stroke-linecap="round"/>
+<path d="M 652 612 h 36" stroke="#b45309" stroke-width="5" stroke-linecap="round"/>
+<path d="M 652 603 h 36" stroke="#b45309" stroke-width="5" stroke-linecap="round"/>
+<rect x="270" y="570" width="460" height="30" rx="8" fill="#4b5563"/>
+<rect x="440" y="542" width="120" height="26" rx="6" fill="#23262b"/>
+<rect x="494" y="542" width="12" height="26" fill="#e5e7eb"/>
+<rect x="462" y="488" width="76" height="50" rx="20" fill="#1d4f9f"/>
+<line x1="500" y1="555" x2="232" y2="555" stroke="#6b7280" stroke-width="1.5"/>
+<circle cx="500" cy="555" r="4" fill="#f59e0b" stroke="#fff" stroke-width="1.5"/>
+<text x="230" y="560" font-size="14" font-weight="700" fill="#1f2937" text-anchor="end">Traviesa y pivote</text>
+<text x="230" y="576" font-size="11" fill="#5b6472" text-anchor="end">el bogie gira bajo el coche</text>
+<line x1="330" y1="616" x2="232" y2="613" stroke="#6b7280" stroke-width="1.5"/>
+<circle cx="330" cy="616" r="4" fill="#f59e0b" stroke="#fff" stroke-width="1.5"/>
+<text x="230" y="618" font-size="14" font-weight="700" fill="#1f2937" text-anchor="end">Suspensión primaria</text>
+<text x="230" y="634" font-size="11" fill="#5b6472" text-anchor="end">resortes sobre las cajas de grasa</text>
+<line x1="300" y1="690" x2="232" y2="685" stroke="#6b7280" stroke-width="1.5"/>
+<circle cx="300" cy="690" r="4" fill="#f59e0b" stroke="#fff" stroke-width="1.5"/>
+<text x="230" y="690" font-size="14" font-weight="700" fill="#1f2937" text-anchor="end">Rueda y eje</text>
+<text x="230" y="706" font-size="11" fill="#5b6472" text-anchor="end">van unidos y giran juntos</text>
+<line x1="538" y1="510" x2="788" y2="495" stroke="#6b7280" stroke-width="1.5"/>
+<circle cx="538" cy="510" r="4" fill="#f59e0b" stroke="#fff" stroke-width="1.5"/>
+<text x="790" y="500" font-size="14" font-weight="700" fill="#1f2937" text-anchor="start">Suspensión secundaria</text>
+<text x="790" y="516" font-size="11" fill="#5b6472" text-anchor="start">resorte de aire: más comodidad</text>
+<line x1="725" y1="585" x2="788" y2="563" stroke="#6b7280" stroke-width="1.5"/>
+<circle cx="725" cy="585" r="4" fill="#f59e0b" stroke="#fff" stroke-width="1.5"/>
+<text x="790" y="568" font-size="14" font-weight="700" fill="#1f2937" text-anchor="start">Bastidor</text>
+<text x="790" y="584" font-size="11" fill="#5b6472" text-anchor="start">el marco del bogie</text>
+<line x1="690" y1="660" x2="788" y2="627" stroke="#6b7280" stroke-width="1.5"/>
+<circle cx="690" cy="660" r="4" fill="#f59e0b" stroke="#fff" stroke-width="1.5"/>
+<text x="790" y="632" font-size="14" font-weight="700" fill="#1f2937" text-anchor="start">Caja de grasa</text>
+<text x="790" y="648" font-size="11" fill="#5b6472" text-anchor="start">guarda el rodamiento del eje</text>
+<line x1="705" y1="682" x2="788" y2="685" stroke="#6b7280" stroke-width="1.5"/>
+<circle cx="705" cy="682" r="4" fill="#f59e0b" stroke="#fff" stroke-width="1.5"/>
+<text x="790" y="690" font-size="14" font-weight="700" fill="#1f2937" text-anchor="start">Disco de freno</text>
+<text x="790" y="706" font-size="11" fill="#5b6472" text-anchor="start">en muchos trenes modernos</text>
+<text x="36" y="786" font-size="12" fill="#5b6472">Dibujo: Enciclopedia Ferroviaria, dominio público.</text>
+</svg>
