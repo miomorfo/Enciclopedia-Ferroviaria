@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 900" width="1000" height="900" font-family="Roboto, 'Helvetica Neue', Arial, sans-serif">
+<rect width="1000" height="900" rx="18" fill="#fff"/>
+<text x="36" y="48" font-size="26" font-weight="700" fill="#1f2937" text-anchor="start">Paso a nivel: por qué el tren siempre pasa primero</text>
+<text x="36" y="74" font-size="15" font-weight="400" fill="#5b6472" text-anchor="start">Arriba, cuánto necesita cada vehículo para detenerse; abajo, las partes de un paso a nivel. Valores aproximados.</text>
+<text x="218" y="136" font-size="13.5" font-weight="700" fill="#1f2937" text-anchor="end">Auto a 90 km/h</text>
+<rect x="230" y="120" width="21.0" height="22" rx="4" fill="#60a5fa"/>
+<text x="259.0" y="136" font-size="13" font-weight="400" fill="#1f2937" text-anchor="start">unos 60 m</text>
+<text x="218" y="176" font-size="13.5" font-weight="700" fill="#1f2937" text-anchor="end">Camión a 90 km/h</text>
+<rect x="230" y="160" width="28.0" height="22" rx="4" fill="#3b82f6"/>
+<text x="266.0" y="176" font-size="13" font-weight="400" fill="#1f2937" text-anchor="start">unos 80 m</text>
+<text x="218" y="216" font-size="13.5" font-weight="700" fill="#1f2937" text-anchor="end">Tren a 90 km/h</text>
+<rect x="230" y="200" width="280.0" height="22" rx="4" fill="#f59e0b"/>
+<text x="518.0" y="216" font-size="13" font-weight="400" fill="#1f2937" text-anchor="start">unos 800 m</text>
+<text x="218" y="256" font-size="13.5" font-weight="700" fill="#1f2937" text-anchor="end">Tren de carga largo a 90 km/h</text>
+<rect x="230" y="240" width="612.5" height="22" rx="4" fill="#b45309"/>
+<rect x="755.0" y="240" width="175.0" height="22" rx="4" fill="#b45309" opacity="0.45"/>
+<text x="924.0" y="256" font-size="13" font-weight="400" fill="#fff" text-anchor="end">1.500 a 2.000 m</text>
+<line x1="230.0" y1="112" x2="230.0" y2="280" stroke="#e5e7eb" stroke-width="1"/><text x="230.0" y="296" font-size="11" font-weight="400" fill="#6b7280" text-anchor="middle">0 m</text>
+<line x1="405.0" y1="112" x2="405.0" y2="280" stroke="#e5e7eb" stroke-width="1"/><text x="405.0" y="296" font-size="11" font-weight="400" fill="#6b7280" text-anchor="middle">500 m</text>
+<line x1="580.0" y1="112" x2="580.0" y2="280" stroke="#e5e7eb" stroke-width="1"/><text x="580.0" y="296" font-size="11" font-weight="400" fill="#6b7280" text-anchor="middle">1.000 m</text>
+<line x1="755.0" y1="112" x2="755.0" y2="280" stroke="#e5e7eb" stroke-width="1"/><text x="755.0" y="296" font-size="11" font-weight="400" fill="#6b7280" text-anchor="middle">1.500 m</text>
+<line x1="930.0" y1="112" x2="930.0" y2="280" stroke="#e5e7eb" stroke-width="1"/><text x="930.0" y="296" font-size="11" font-weight="400" fill="#6b7280" text-anchor="middle">2.000 m</text>
+<text x="36" y="326" font-size="13" font-weight="400" fill="#374151" text-anchor="start">Un tren pesa cientos o miles de toneladas y sus ruedas de acero se agarran poco al riel. Cuando el maquinista ve un auto en la vía,</text>
+<text x="36" y="344" font-size="13" font-weight="400" fill="#374151" text-anchor="start">ya no alcanza a frenar. Tampoco puede esquivarlo: el tren va donde van los rieles.</text>
+<line x1="36" y1="366" x2="964" y2="366" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="36" y="406" font-size="16" font-weight="700" fill="#1f2937" text-anchor="start">Las partes de un paso a nivel (vista desde arriba)</text>
+<rect x="410" y="436" width="120" height="404" fill="#d1d5db"/>
+<line x1="470" y1="436" x2="470" y2="840" stroke="#fff" stroke-width="3" stroke-dasharray="16 12"/>
+<line x1="40" y1="622" x2="960" y2="622" stroke="#6b7280" stroke-width="4"/>
+<line x1="40" y1="654" x2="960" y2="654" stroke="#6b7280" stroke-width="4"/>
+<rect x="46" y="614" width="8" height="48" fill="#a8a29e"/>
+<rect x="68" y="614" width="8" height="48" fill="#a8a29e"/>
+<rect x="90" y="614" width="8" height="48" fill="#a8a29e"/>
+<rect x="112" y="614" width="8" height="48" fill="#a8a29e"/>
+<rect x="134" y="614" width="8" height="48" fill="#a8a29e"/>
+<rect x="156" y="614" width="8" height="48" fill="#a8a29e"/>
+<rect x="178" y="614" width="8" height="48" fill="#a8a29e"/>
+<rect x="200" y="614" width="8" height="48" fill="#a8a29e"/>
+<rect x="222" y="614" width="8" height="48" fill="#a8a29e"/>
+<rect x="244" y="614" width="8" height="48" fill="#a8a29e"/>
+<rect x="266" y="614" width="8" height="48" fill="#a8a29e"/>
+<rect x="288" y="614" width="8" height="48" fill="#a8a29e"/>
+<rect x="310" y="614" width="8" height="48" fill="#a8a29e"/>
+<rect x="332" y="614" width="8" height="48" fill="#a8a29e"/>
+<rect x="354" y="614" width="8" height="48" fill="#a8a29e"/>
+<rect x="376" y="614" width="8" height="48" fill="#a8a29e"/>
+<rect x="398" y="614" width="8" height="48" fill="#a8a29e"/>
+<rect x="530" y="614" width="8" height="48" fill="#a8a29e"/>
+<rect x="552" y="614" width="8" height="48" fill="#a8a29e"/>
+<rect x="574" y="614" width="8" height="48" fill="#a8a29e"/>
+<rect x="596" y="614" width="8" height="48" fill="#a8a29e"/>
+<rect x="618" y="614" width="8" height="48" fill="#a8a29e"/>
+<rect x="640" y="614" width="8" height="48" fill="#a8a29e"/>
+<rect x="662" y="614" width="8" height="48" fill="#a8a29e"/>
+<rect x="684" y="614" width="8" height="48" fill="#a8a29e"/>
+<rect x="706" y="614" width="8" height="48" fill="#a8a29e"/>
+<rect x="728" y="614" width="8" height="48" fill="#a8a29e"/>
+<rect x="750" y="614" width="8" height="48" fill="#a8a29e"/>
+<rect x="772" y="614" width="8" height="48" fill="#a8a29e"/>
+<rect x="794" y="614" width="8" height="48" fill="#a8a29e"/>
+<rect x="816" y="614" width="8" height="48" fill="#a8a29e"/>
+<rect x="838" y="614" width="8" height="48" fill="#a8a29e"/>
+<rect x="860" y="614" width="8" height="48" fill="#a8a29e"/>
+<rect x="882" y="614" width="8" height="48" fill="#a8a29e"/>
+<rect x="904" y="614" width="8" height="48" fill="#a8a29e"/>
+<rect x="926" y="614" width="8" height="48" fill="#a8a29e"/>
+<rect x="948" y="614" width="8" height="48" fill="#a8a29e"/>
+<rect x="410" y="614" width="120" height="48" fill="#9ca3af" opacity="0.7"/>
+<line x1="410" y1="622" x2="530" y2="622" stroke="#4b5563" stroke-width="4"/>
+<line x1="410" y1="654" x2="530" y2="654" stroke="#4b5563" stroke-width="4"/>
+<rect x="410" y="573" width="120" height="6" fill="#fff"/>
+<rect x="410" y="697" width="120" height="6" fill="#fff"/>
+<rect x="530" y="588" width="10" height="10" fill="#1f2937"/><rect x="470" y="591" width="62" height="5" fill="#ef4444"/><rect x="484" y="591" width="12" height="5" fill="#fff"/><rect x="508" y="591" width="12" height="5" fill="#fff"/>
+<rect x="400" y="678" width="10" height="10" fill="#1f2937"/><rect x="408" y="680" width="62" height="5" fill="#ef4444"/><rect x="420" y="680" width="12" height="5" fill="#fff"/><rect x="444" y="680" width="12" height="5" fill="#fff"/>
+<circle cx="560" cy="710" r="6" fill="#1f2937"/><g transform="translate(584 710)"><rect x="-17" y="-4" width="34" height="8" rx="2" fill="#fff" stroke="#b91c1c" stroke-width="1.5" transform="rotate(35)"/><rect x="-17" y="-4" width="34" height="8" rx="2" fill="#fff" stroke="#b91c1c" stroke-width="1.5" transform="rotate(-35)"/></g><circle cx="560" cy="728" r="6" fill="#ef4444"/><circle cx="574" cy="728" r="6" fill="#7f1d1d"/>
+<circle cx="380" cy="566" r="6" fill="#1f2937"/><g transform="translate(356 566)"><rect x="-17" y="-4" width="34" height="8" rx="2" fill="#fff" stroke="#b91c1c" stroke-width="1.5" transform="rotate(35)"/><rect x="-17" y="-4" width="34" height="8" rx="2" fill="#fff" stroke="#b91c1c" stroke-width="1.5" transform="rotate(-35)"/></g><circle cx="380" cy="548" r="6" fill="#ef4444"/><circle cx="366" cy="548" r="6" fill="#7f1d1d"/>
+<rect x="548" y="800" width="28" height="28" fill="#facc15" stroke="#1f2937" stroke-width="1.5" transform="rotate(45 562 814)"/><path d="M 554 808 L 570 820 M 570 808 L 554 820" stroke="#1f2937" stroke-width="2.5"/>
+<rect x="364" y="448" width="28" height="28" fill="#facc15" stroke="#1f2937" stroke-width="1.5" transform="rotate(45 378 462)"/><path d="M 370 456 L 386 468 M 386 456 L 370 468" stroke="#1f2937" stroke-width="2.5"/>
+<rect x="482" y="720" width="34" height="58" rx="8" fill="#60a5fa" stroke="#1e40af" stroke-width="1.5"/><rect x="487" y="728" width="24" height="12" rx="3" fill="#dbeafe"/>
+<rect x="90" y="618" width="230" height="40" rx="10" fill="#fde68a" stroke="#92400e" stroke-width="1.5"/>
+<path d="M 320 618 q 22 20 0 40" fill="#fde68a" stroke="#92400e" stroke-width="1.5"/>
+<text x="200" y="643" font-size="13" font-weight="700" fill="#92400e" text-anchor="middle">tren</text>
+<line x1="576" y1="814" x2="700" y2="810" stroke="#6b7280" stroke-width="1.2"/><text x="705" y="814" font-size="13" font-weight="700" fill="#1f2937" text-anchor="start">Señal preventiva</text><text x="705" y="829" font-size="11.5" font-weight="400" fill="#5b6472" text-anchor="start">avisa que viene un cruce</text>
+<line x1="586" y1="710" x2="700" y2="700" stroke="#6b7280" stroke-width="1.2"/><text x="705" y="704" font-size="13" font-weight="700" fill="#1f2937" text-anchor="start">Cruz de San Andrés y señal PARE</text><text x="705" y="719" font-size="11.5" font-weight="400" fill="#5b6472" text-anchor="start">en el mismo poste, junto a la vía</text>
+<line x1="560" y1="728" x2="700" y2="750" stroke="#6b7280" stroke-width="1.2"/><text x="705" y="754" font-size="13" font-weight="700" fill="#1f2937" text-anchor="start">Luces rojas que parpadean</text><text x="705" y="769" font-size="11.5" font-weight="400" fill="#5b6472" text-anchor="start">y campana: se encienden cuando viene un tren</text>
+<line x1="532" y1="594" x2="700" y2="578" stroke="#6b7280" stroke-width="1.2"/><text x="705" y="582" font-size="13" font-weight="700" fill="#1f2937" text-anchor="start">Barrera</text><text x="705" y="597" font-size="11.5" font-weight="400" fill="#5b6472" text-anchor="start">baja sola cuando se acerca el tren</text>
+<line x1="410" y1="700" x2="340" y2="738" stroke="#6b7280" stroke-width="1.2"/><text x="335" y="742" font-size="13" font-weight="700" fill="#1f2937" text-anchor="end">Línea de detención</text><text x="335" y="757" font-size="11.5" font-weight="400" fill="#5b6472" text-anchor="end">el auto espera detrás de ella</text>
+<line x1="450" y1="543" x2="340" y2="513" stroke="#6b7280" stroke-width="1.2"/><text x="335" y="517" font-size="13" font-weight="700" fill="#1f2937" text-anchor="end">Nunca entrar si no hay espacio</text><text x="335" y="532" font-size="11.5" font-weight="400" fill="#5b6472" text-anchor="end">libre al otro lado de la vía</text>
+<text x="36" y="884" font-size="12" fill="#5b6472">Dibujo: Enciclopedia Ferroviaria, dominio público. Distancias: AMF (México) y campaña IRU-SNCF; varían según peso, pendiente y estado de la vía.</text>
+</svg>
