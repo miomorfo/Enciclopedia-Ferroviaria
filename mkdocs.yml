@@ -90,6 +90,9 @@ nav:
       - 04-senales/README.md
       - Señales: 04-senales/senales.md
       - Pasos a nivel: 04-senales/pasos-a-nivel.md
+  - Ferrocarriles de Chile:
+      - 06-chile/README.md
+      - Políticas ferroviarias: 06-chile/politicas-ferroviarias.md
   - Referencia:
       - Glosario: glosario.md
       - Créditos de las imágenes: creditos-imagenes.md
