@@ -79,13 +79,17 @@ nav:
           - Locomotora 820: 02-trenes/locomotora-820.md
       - Japón:
           - Serie E235 (Yamanote): 02-trenes/e235-yamanote.md
+          - Shinkansen: 02-trenes/shinkansen.md
   - Partes del tren:
       - 03-partes/README.md
       - Acoples: 03-partes/acoples.md
       - Ruedas y bogies: 03-partes/ruedas-y-bogies.md
+      - Frenos: 03-partes/frenos.md
+      - Catenaria y pantógrafo: 03-partes/catenaria-y-pantografo.md
   - Señales y seguridad:
       - 04-senales/README.md
       - Señales: 04-senales/senales.md
+      - Pasos a nivel: 04-senales/pasos-a-nivel.md
   - Referencia:
       - Glosario: glosario.md
       - Créditos de las imágenes: creditos-imagenes.md
