@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 990" width="1000" height="990">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker></defs>
+<rect width="1000" height="990" fill="#ffffff"/>
+<text x="40" y="38" font-family="Helvetica, Arial, sans-serif" font-size="24" font-weight="bold" fill="#0f172a" text-anchor="start">Las locomotoras a vapor del Museo Ferroviario de Temuco</text>
+<text x="40" y="62" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#475569" text-anchor="start">Cuatro familias, dibujadas a la misma escala. Las ruedas rojas son las motrices (las que empujan).</text>
+<text x="40" y="104" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#0f172a" text-anchor="start">Tipo 54 · 0-6-0T · «La Choca»</text>
+<text x="40" y="124" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#334155" text-anchor="start">En el museo: 463 · Alemania, 1908</text>
+<text x="40" y="142" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#475569" text-anchor="start">33,6 t · 40 km/h · locomotora de maniobras, lleva el agua y el carbón encima</text>
+<line x1="30" y1="278" x2="970" y2="278" stroke="#64748b" stroke-width="3"/>
+<rect x="40" y="240" width="253.5" height="10" fill="#1e293b"/>
+<rect x="52" y="203.9" width="169.3" height="36.1" rx="18.1" fill="#334155"/>
+<rect x="48" y="201.9" width="25.3" height="40.1" rx="6" fill="#1e293b"/>
+<rect x="49.0" y="181.9" width="14" height="24" fill="#1e293b"/>
+<rect x="139.7" y="189.9" width="26" height="16" rx="8" fill="#1e293b"/>
+<rect x="221.3" y="169.9" width="72.2" height="70.1" fill="#0f172a"/>
+<rect x="229.3" y="179.9" width="56.2" height="18" fill="#cbd5e1"/>
+<rect x="34" y="238" width="10" height="14" fill="#b91c1c"/>
+<circle cx="100.8" cy="256.0" r="22.0" fill="#b91c1c" stroke="#0f172a" stroke-width="2"/>
+<circle cx="100.8" cy="256.0" r="5.5" fill="#0f172a"/>
+<circle cx="150.2" cy="256.0" r="22.0" fill="#b91c1c" stroke="#0f172a" stroke-width="2"/>
+<circle cx="150.2" cy="256.0" r="5.5" fill="#0f172a"/>
+<circle cx="199.6" cy="256.0" r="22.0" fill="#b91c1c" stroke="#0f172a" stroke-width="2"/>
+<circle cx="199.6" cy="256.0" r="5.5" fill="#0f172a"/>
+<line x1="100.8" y1="261.5" x2="199.6" y2="261.5" stroke="#e2e8f0" stroke-width="4"/>
+<line x1="40" y1="294" x2="293.5" y2="294" stroke="#94a3b8" stroke-width="1.5" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="303.46000000000004" y="298" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#475569" text-anchor="start">6,7 m</text>
+<text x="40" y="319" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#0f172a" text-anchor="start">Tipo 57 · 2-6-0 · «Mogul»</text>
+<text x="40" y="339" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#334155" text-anchor="start">En el museo: 429 · 532 · 576 · Escocia, Alemania y Chile, 1908-1913</text>
+<text x="40" y="357" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#475569" text-anchor="start">84,2 t · 60 km/h · 686 HP · la familia más numerosa de EFE</text>
+<line x1="30" y1="493" x2="970" y2="493" stroke="#64748b" stroke-width="3"/>
+<rect x="40" y="455" width="349.6" height="10" fill="#1e293b"/>
+<rect x="52" y="415.1" width="261.6" height="39.9" rx="19.9" fill="#334155"/>
+<rect x="48" y="413.1" width="27.9" height="43.9" rx="6" fill="#1e293b"/>
+<rect x="50.0" y="393.1" width="14" height="24" fill="#1e293b"/>
+<rect x="190.5" y="401.1" width="26" height="16" rx="8" fill="#1e293b"/>
+<rect x="313.6" y="381.1" width="76.0" height="73.9" fill="#0f172a"/>
+<rect x="321.6" y="391.1" width="60.0" height="18" fill="#cbd5e1"/>
+<rect x="34" y="453" width="10" height="14" fill="#b91c1c"/>
+<circle cx="85.6" cy="480.0" r="13.0" fill="#475569" stroke="#0f172a" stroke-width="2"/>
+<circle cx="85.6" cy="480.0" r="3.2" fill="#0f172a"/>
+<circle cx="161.6" cy="466.0" r="27.0" fill="#b91c1c" stroke="#0f172a" stroke-width="2"/>
+<circle cx="161.6" cy="466.0" r="6.8" fill="#0f172a"/>
+<circle cx="226.2" cy="466.0" r="27.0" fill="#b91c1c" stroke="#0f172a" stroke-width="2"/>
+<circle cx="226.2" cy="466.0" r="6.8" fill="#0f172a"/>
+<circle cx="290.8" cy="466.0" r="27.0" fill="#b91c1c" stroke="#0f172a" stroke-width="2"/>
+<circle cx="290.8" cy="466.0" r="6.8" fill="#0f172a"/>
+<line x1="161.6" y1="472.8" x2="290.8" y2="472.8" stroke="#e2e8f0" stroke-width="4"/>
+<rect x="397.6" y="411.1" width="209.0" height="43.9" rx="4" fill="#334155"/>
+<rect x="397.6" y="455" width="209.0" height="10" fill="#1e293b"/>
+<circle cx="428.9" cy="480.0" r="13.0" fill="#475569" stroke="#0f172a" stroke-width="2"/>
+<circle cx="428.9" cy="480.0" r="3.2" fill="#0f172a"/>
+<circle cx="460.3" cy="480.0" r="13.0" fill="#475569" stroke="#0f172a" stroke-width="2"/>
+<circle cx="460.3" cy="480.0" r="3.2" fill="#0f172a"/>
+<circle cx="543.9" cy="480.0" r="13.0" fill="#475569" stroke="#0f172a" stroke-width="2"/>
+<circle cx="543.9" cy="480.0" r="3.2" fill="#0f172a"/>
+<circle cx="575.2" cy="480.0" r="13.0" fill="#475569" stroke="#0f172a" stroke-width="2"/>
+<circle cx="575.2" cy="480.0" r="3.2" fill="#0f172a"/>
+<line x1="40" y1="509" x2="606.6" y2="509" stroke="#94a3b8" stroke-width="1.5" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="616.5999999999999" y="513" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#475569" text-anchor="start">15,0 m con ténder</text>
+<text x="40" y="534" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#0f172a" text-anchor="start">Tipo 70 · 2-8-2 · «Mikado»</text>
+<text x="40" y="554" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#334155" text-anchor="start">En el museo: 718 · 729 · ALCO (Canadá), 1919-1922</text>
+<text x="40" y="572" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#475569" text-anchor="start">136 t · 70 km/h · 1.309 HP · trenes de carga y pasajeros en la Red Sur</text>
+<line x1="30" y1="708" x2="970" y2="708" stroke="#64748b" stroke-width="3"/>
+<rect x="40" y="670" width="456.0" height="10" fill="#1e293b"/>
+<rect x="52" y="624.4" width="356.6" height="45.6" rx="22.8" fill="#334155"/>
+<rect x="48" y="622.4" width="31.9" height="49.6" rx="6" fill="#1e293b"/>
+<rect x="51.4" y="602.4" width="14" height="24" fill="#1e293b"/>
+<rect x="242.7" y="610.4" width="26" height="16" rx="8" fill="#1e293b"/>
+<rect x="408.6" y="590.4" width="87.4" height="79.6" fill="#0f172a"/>
+<rect x="416.6" y="600.4" width="71.4" height="18" fill="#cbd5e1"/>
+<rect x="34" y="668" width="10" height="14" fill="#b91c1c"/>
+<circle cx="85.6" cy="695.0" r="13.0" fill="#475569" stroke="#0f172a" stroke-width="2"/>
+<circle cx="85.6" cy="695.0" r="3.2" fill="#0f172a"/>
+<circle cx="154.0" cy="682.0" r="26.0" fill="#b91c1c" stroke="#0f172a" stroke-width="2"/>
+<circle cx="154.0" cy="682.0" r="6.5" fill="#0f172a"/>
+<circle cx="214.8" cy="682.0" r="26.0" fill="#b91c1c" stroke="#0f172a" stroke-width="2"/>
+<circle cx="214.8" cy="682.0" r="6.5" fill="#0f172a"/>
+<circle cx="275.6" cy="682.0" r="26.0" fill="#b91c1c" stroke="#0f172a" stroke-width="2"/>
+<circle cx="275.6" cy="682.0" r="6.5" fill="#0f172a"/>
+<circle cx="336.4" cy="682.0" r="26.0" fill="#b91c1c" stroke="#0f172a" stroke-width="2"/>
+<circle cx="336.4" cy="682.0" r="6.5" fill="#0f172a"/>
+<circle cx="412.4" cy="693.0" r="15.0" fill="#475569" stroke="#0f172a" stroke-width="2"/>
+<circle cx="412.4" cy="693.0" r="3.8" fill="#0f172a"/>
+<line x1="154.0" y1="688.5" x2="336.4" y2="688.5" stroke="#e2e8f0" stroke-width="4"/>
+<rect x="504.0" y="620.4" width="319.2" height="49.6" rx="4" fill="#334155"/>
+<rect x="504.0" y="670" width="319.2" height="10" fill="#1e293b"/>
+<circle cx="551.9" cy="695.0" r="13.0" fill="#475569" stroke="#0f172a" stroke-width="2"/>
+<circle cx="551.9" cy="695.0" r="3.2" fill="#0f172a"/>
+<circle cx="599.8" cy="695.0" r="13.0" fill="#475569" stroke="#0f172a" stroke-width="2"/>
+<circle cx="599.8" cy="695.0" r="3.2" fill="#0f172a"/>
+<circle cx="663.6" cy="695.0" r="13.0" fill="#475569" stroke="#0f172a" stroke-width="2"/>
+<circle cx="663.6" cy="695.0" r="3.2" fill="#0f172a"/>
+<circle cx="727.4" cy="695.0" r="13.0" fill="#475569" stroke="#0f172a" stroke-width="2"/>
+<circle cx="727.4" cy="695.0" r="3.2" fill="#0f172a"/>
+<circle cx="775.3" cy="695.0" r="13.0" fill="#475569" stroke="#0f172a" stroke-width="2"/>
+<circle cx="775.3" cy="695.0" r="3.2" fill="#0f172a"/>
+<circle cx="807.2" cy="695.0" r="13.0" fill="#475569" stroke="#0f172a" stroke-width="2"/>
+<circle cx="807.2" cy="695.0" r="3.2" fill="#0f172a"/>
+<line x1="40" y1="724" x2="823.2" y2="724" stroke="#94a3b8" stroke-width="1.5" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="833.2" y="728" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#475569" text-anchor="start">20,7 m con ténder</text>
+<text x="40" y="749" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#0f172a" text-anchor="start">Tipo 80 · 4-8-2 · «Montaña»</text>
+<text x="40" y="769" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#334155" text-anchor="start">En el museo: 803 · 820 (Baldwin, EE. UU.) · 841 · 844 · 848 · 849 · 858 · 869 (Mitsubishi, Japón)</text>
+<text x="40" y="787" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#475569" text-anchor="start">163,8 t · 105 km/h · 1.666 HP · los expresos del sur; la 820 todavía funciona</text>
+<line x1="30" y1="923" x2="970" y2="923" stroke="#64748b" stroke-width="3"/>
+<rect x="40" y="885" width="490.2" height="10" fill="#1e293b"/>
+<rect x="52" y="837.5" width="390.8" height="47.5" rx="23.8" fill="#334155"/>
+<rect x="48" y="835.5" width="33.2" height="51.5" rx="6" fill="#1e293b"/>
+<rect x="51.9" y="815.5" width="14" height="24" fill="#1e293b"/>
+<rect x="261.5" y="823.5" width="26" height="16" rx="8" fill="#1e293b"/>
+<rect x="442.8" y="803.5" width="87.4" height="81.5" fill="#0f172a"/>
+<rect x="450.8" y="813.5" width="71.4" height="18" fill="#cbd5e1"/>
+<rect x="34" y="883" width="10" height="14" fill="#b91c1c"/>
+<circle cx="74.2" cy="910.0" r="13.0" fill="#475569" stroke="#0f172a" stroke-width="2"/>
+<circle cx="74.2" cy="910.0" r="3.2" fill="#0f172a"/>
+<circle cx="123.6" cy="910.0" r="13.0" fill="#475569" stroke="#0f172a" stroke-width="2"/>
+<circle cx="123.6" cy="910.0" r="3.2" fill="#0f172a"/>
+<circle cx="188.2" cy="895.0" r="28.0" fill="#b91c1c" stroke="#0f172a" stroke-width="2"/>
+<circle cx="188.2" cy="895.0" r="7.0" fill="#0f172a"/>
+<circle cx="252.8" cy="895.0" r="28.0" fill="#b91c1c" stroke="#0f172a" stroke-width="2"/>
+<circle cx="252.8" cy="895.0" r="7.0" fill="#0f172a"/>
+<circle cx="317.4" cy="895.0" r="28.0" fill="#b91c1c" stroke="#0f172a" stroke-width="2"/>
+<circle cx="317.4" cy="895.0" r="7.0" fill="#0f172a"/>
+<circle cx="382.0" cy="895.0" r="28.0" fill="#b91c1c" stroke="#0f172a" stroke-width="2"/>
+<circle cx="382.0" cy="895.0" r="7.0" fill="#0f172a"/>
+<circle cx="454.2" cy="908.0" r="15.0" fill="#475569" stroke="#0f172a" stroke-width="2"/>
+<circle cx="454.2" cy="908.0" r="3.8" fill="#0f172a"/>
+<line x1="188.2" y1="902.0" x2="382.0" y2="902.0" stroke="#e2e8f0" stroke-width="4"/>
+<rect x="538.2" y="833.5" width="326.8" height="51.5" rx="4" fill="#334155"/>
+<rect x="538.2" y="885" width="326.8" height="10" fill="#1e293b"/>
+<circle cx="587.2" cy="910.0" r="13.0" fill="#475569" stroke="#0f172a" stroke-width="2"/>
+<circle cx="587.2" cy="910.0" r="3.2" fill="#0f172a"/>
+<circle cx="636.2" cy="910.0" r="13.0" fill="#475569" stroke="#0f172a" stroke-width="2"/>
+<circle cx="636.2" cy="910.0" r="3.2" fill="#0f172a"/>
+<circle cx="701.6" cy="910.0" r="13.0" fill="#475569" stroke="#0f172a" stroke-width="2"/>
+<circle cx="701.6" cy="910.0" r="3.2" fill="#0f172a"/>
+<circle cx="767.0" cy="910.0" r="13.0" fill="#475569" stroke="#0f172a" stroke-width="2"/>
+<circle cx="767.0" cy="910.0" r="3.2" fill="#0f172a"/>
+<circle cx="816.0" cy="910.0" r="13.0" fill="#475569" stroke="#0f172a" stroke-width="2"/>
+<circle cx="816.0" cy="910.0" r="3.2" fill="#0f172a"/>
+<circle cx="848.7" cy="910.0" r="13.0" fill="#475569" stroke="#0f172a" stroke-width="2"/>
+<circle cx="848.7" cy="910.0" r="3.2" fill="#0f172a"/>
+<line x1="40" y1="939" x2="865.0" y2="939" stroke="#94a3b8" stroke-width="1.5" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="875.0" y="943" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#475569" text-anchor="start">21,9 m con ténder</text>
+<text x="40" y="976" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#64748b" text-anchor="start">Datos: fichas de la ACCPF (Asociación Chilena de Conservación del Patrimonio Ferroviario). Dibujo propio de la Enciclopedia Ferroviaria, dominio público.</text>
+</svg>
