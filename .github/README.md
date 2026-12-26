@@ -6,6 +6,7 @@
   <a href="https://miomorfo.github.io/Enciclopedia-Ferroviaria/"><img alt="Leer en línea" src="https://img.shields.io/badge/leer_en_l%C3%ADnea-miomorfo.github.io-e8a33d?style=for-the-badge&logo=readthedocs&logoColor=white"></a>
   <a href="https://github.com/miomorfo/Enciclopedia-Ferroviaria/actions/workflows/pages.yml"><img alt="Publicación del sitio" src="https://img.shields.io/github/actions/workflow/status/miomorfo/Enciclopedia-Ferroviaria/pages.yml?branch=main&style=for-the-badge&label=sitio"></a>
   <img alt="Idioma: español" src="https://img.shields.io/badge/idioma-espa%C3%B1ol-0f1b2d?style=for-the-badge">
+  <a href="../LICENSE"><img alt="Licencia CC BY-SA 4.0" src="https://img.shields.io/badge/licencia-CC_BY--SA_4.0-lightgrey?style=for-the-badge&logo=creativecommons&logoColor=white"></a>
 </p>
 
 <p align="center">
@@ -135,6 +136,17 @@ Enciclopedia-Ferroviaria/
 - **Imágenes libres siempre.** Solo fotos de dominio público o con licencias Creative Commons, con autor y licencia al pie de cada una y en los [créditos](../creditos-imagenes.md).
 - **Datos con fuente.** Cada artículo termina con sus fuentes. Si dos fuentes no coinciden, se dice.
 - **Fácil de leer.** Cada página empieza con un resumen corto y explica los términos técnicos o enlaza al glosario.
+
+## Licencia
+
+Puedes copiar, adaptar y compartir los textos de esta enciclopedia, también con fines comerciales, siempre que **cites la fuente** (Enciclopedia Ferroviaria, con un enlace al sitio o al repositorio) y **compartas lo que hagas con la misma licencia**. Es la licencia [Creative Commons Atribución-CompartirIgual 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es), la misma de Wikipedia; el texto legal está en [LICENSE](../LICENSE).
+
+| Qué | Licencia |
+|---|---|
+| Textos de los artículos | CC BY-SA 4.0 |
+| Dibujos propios y banner | Dominio público: úsalos libremente |
+| Fotos | La de cada autor, indicada al pie de la foto y en los [créditos](../creditos-imagenes.md) |
+| Trazado del mapa interactivo | ODbL, © colaboradores de OpenStreetMap |
 
 ## Créditos
 
