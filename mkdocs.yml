@@ -73,6 +73,7 @@ nav:
           - Desvíos: 01-via/desvios.md
   - Trenes:
       - 02-trenes/README.md
+      - Tipos de trenes: 02-trenes/tipos-de-trenes.md
       - Chile:
           - SFD (Tren Araucanía): 02-trenes/sfd-tren-araucania.md
           - Locomotora 820: 02-trenes/locomotora-820.md
