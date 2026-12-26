@@ -34,6 +34,9 @@ En la antigua **casa de máquinas** de Temuco (avenida Barros Arana 0565), que p
 
 En eventos especiales, como la Noche de Museos, hacen paseos en un buscarril de 1970. Revisa los horarios en el sitio del museo antes de ir.
 
+> [!TIP]
+> La lista completa de lo que hay en el museo, con la ficha de cada locomotora y coche, está en el [Capítulo 7 · Museo Ferroviario Pablo Neruda](../07-museo/README.md).
+
 ## 3. Por la línea a Victoria: Cajón, Pillanlelbún y Lautaro
 
 Subirse al tren hacia Victoria es la mejor forma de ver el paisaje de campos y bosques de La Araucanía. Las paradas rurales, como **Cajón** y **Pillanlelbún**, son tranquilas y buenas para fotografiar el tren llegando entre árboles.
