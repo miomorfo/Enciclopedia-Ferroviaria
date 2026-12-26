@@ -77,6 +77,12 @@ Una enciclopedia visual y editable sobre ferrocarriles: cómo funcionan, de qué
     Historia, grandes obras, servicios de hoy y políticas ferroviarias.
 
 
+-   ![7 · Museo Ferroviario Pablo Neruda](https://commons.wikimedia.org/wiki/Special:FilePath/J24_960_Bw_Temuco%2C_Drehscheibe.jpg?width=500){ loading=lazy }
+
+    **[7 · Museo Ferroviario Pablo Neruda](07-museo/README.md)**
+
+    Las 15 locomotoras a vapor, los coches y todo lo que guarda la casa de máquinas de Temuco.
+
 </div>
 
 ## Páginas de apoyo

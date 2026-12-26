@@ -97,6 +97,11 @@ nav:
       - Mapa de los servicios: 06-chile/mapa-de-servicios.md
       - Políticas ferroviarias: 06-chile/politicas-ferroviarias.md
       - Dónde ver trenes desde Temuco: 06-chile/ver-trenes-en-temuco.md
+  - Museo Ferroviario Pablo Neruda:
+      - 07-museo/README.md
+      - Locomotoras a vapor: 07-museo/locomotoras-a-vapor.md
+      - Coches y vagones: 07-museo/coches-y-vagones.md
+      - Otros vehículos e instalaciones: 07-museo/otros-vehiculos-e-instalaciones.md
   - Referencia:
       - Glosario: glosario.md
       - Créditos de las imágenes: creditos-imagenes.md
