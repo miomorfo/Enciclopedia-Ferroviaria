@@ -18,7 +18,7 @@ Una enciclopedia visual y editable sobre ferrocarriles: cómo funcionan, de qué
 | 3 | [Partes del tren](03-partes/README.md) | En marcha: acoples, ruedas y bogies, frenos, catenaria y pantógrafo |
 | 4 | [Señales y seguridad](04-senales/README.md) | En marcha: señales y pasos a nivel |
 | 5 | Estaciones y talleres | Por escribir |
-| 6 | Ferrocarriles de Chile | Por escribir |
+| 6 | [Ferrocarriles de Chile](06-chile/README.md) | En marcha: políticas ferroviarias 2000-2026 |
 
 ## Páginas de apoyo
 
