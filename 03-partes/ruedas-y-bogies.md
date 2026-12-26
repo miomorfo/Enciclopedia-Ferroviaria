@@ -96,6 +96,25 @@ Muchos trenes modernos usan bogies **sin traviesa**: en vez de una pieza que gir
 *Bogie sin traviesa de un tren de Manila* · Imagen: LMP 2001, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), vía [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:LRT-2_Bolsterless_2024-05-26.jpg).
 
 
+### Cuello de cisne
+
+En un bogie de **cuello de cisne**, los **largueros** (las dos vigas laterales del marco) no son rectos. Pasan altos por encima de las cajas de grasa y los resortes de cada eje, y bajan en el centro, donde va la **traviesa**. Vistos de lado parecen el cuello curvo de un cisne. En alemán se llaman *Schwanenhalsdrehgestell*.
+
+La curva tenía un propósito: dejar la traviesa, y con ella el coche, **más baja**, y con espacio para colgarla de unas bielas que la dejaban **balancearse**. Así se suavizaba el viaje. Fue el bogie típico de los coches de pasajeros desde los años 1920 hasta mediados del siglo XX. Los primeros tenían el marco **remachado** y los de después, **soldado**. En los bogies modernos la **suspensión de aire** hace ese trabajo, así que el larguero puede ser casi recto.
+
+![Bogie de cuello de cisne y bogie moderno, vistos de lado](img/bogie-cuello-de-cisne.svg)
+*El mismo bogie de dos ejes en las dos épocas; en ámbar, el larguero.* · Dibujo propio de la enciclopedia, dominio público.
+
+![Bogie de cuello de cisne remachado, de un coche Linke-Hofmann de los años 20, en el museo de Temuco](https://commons.wikimedia.org/wiki/Special:FilePath/J24_980_Schwanenhalsdrehgestell_LHB.jpg?width=1000)
+*Bogie de cuello de cisne remachado, de un coche Linke-Hofmann de los años 20, en el museo de Temuco* · Imagen: Falk2, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), vía [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:J24_980_Schwanenhalsdrehgestell_LHB.jpg).
+
+
+![Bogie de cuello de cisne soldado, con rodamientos de rodillos; los cilindros de freno van por fuera del marco](https://commons.wikimedia.org/wiki/Special:FilePath/J24_969_Schwanenhalsdrehgestell.jpg?width=1000)
+*Bogie de cuello de cisne soldado, con rodamientos de rodillos; los cilindros de freno van por fuera del marco* · Imagen: Falk2, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), vía [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:J24_969_Schwanenhalsdrehgestell.jpg).
+
+
+En el [Museo Ferroviario Pablo Neruda](../07-museo/coches-y-vagones.md) se ven en el coche salón Z-10, el comedor Y-21 y los coches EC-414 y EC-416. La locomotora eléctrica E-3226 va sobre dos bogies de tres ejes de este tipo.
+
 ### Jacobs: un bogie para dos coches
 
 Un **bogie Jacobs** va justo debajo de la unión entre dos coches y sostiene a ambos. Lleva el nombre del ingeniero alemán **Wilhelm Jakobs**, que lo patentó en 1902. Un tren normal de 8 coches necesita 16 bogies; uno con bogies Jacobs necesita solo 9. Los usan los TGV franceses, muchos trenes regionales y tranvías.
