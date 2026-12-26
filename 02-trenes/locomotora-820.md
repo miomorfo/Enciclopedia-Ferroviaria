@@ -156,6 +156,8 @@ El museo funciona en la antigua **casa de máquinas** de Temuco, un edificio sem
 | Tornamesa | Plataforma giratoria para dar vuelta las locomotoras |
 
 ## Véase también
+
+- [Las demás locomotoras del Museo Ferroviario Pablo Neruda](../07-museo/locomotoras-a-vapor.md)
 [SFD · Tren Araucanía](sfd-tren-araucania.md) · [La trocha](../01-via/trocha.md)
 
 [← Volver a Trenes](README.md) · [Inicio](../README.md) · [Glosario](../glosario.md)
