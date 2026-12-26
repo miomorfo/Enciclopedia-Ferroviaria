@@ -92,8 +92,11 @@ nav:
       - Pasos a nivel: 04-senales/pasos-a-nivel.md
   - Ferrocarriles de Chile:
       - 06-chile/README.md
+      - Historia: 06-chile/historia.md
+      - Grandes obras: 06-chile/grandes-obras.md
       - Mapa de los servicios: 06-chile/mapa-de-servicios.md
       - Políticas ferroviarias: 06-chile/politicas-ferroviarias.md
+      - Dónde ver trenes desde Temuco: 06-chile/ver-trenes-en-temuco.md
   - Referencia:
       - Glosario: glosario.md
       - Créditos de las imágenes: creditos-imagenes.md
