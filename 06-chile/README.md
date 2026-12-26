@@ -8,6 +8,7 @@ La historia reciente del tren en Chile: qué se prometió, qué se construyó y 
 
 | Artículo | De qué trata | Estado |
 |---|---|---|
+| [Mapa de los servicios](mapa-de-servicios.md) | Todos los trenes de pasajeros en servicio, con sus modelos y datos curiosos | Escrito |
 | [Políticas ferroviarias, 2000-2026](politicas-ferroviarias.md) | Línea de tiempo de los planes de cada gobierno, con lo que dijeron sus defensores y sus críticos | Escrito |
 | Ramales y buscarriles | Los ramales que quedan y los que se cerraron | Por escribir |
 | EFE y la carga | Cómo se reparte la vía entre pasajeros y carga | Por escribir |
