@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 900" width="1000" height="900" font-family="Roboto, 'Helvetica Neue', Arial, sans-serif">
+<rect width="1000" height="900" rx="18" fill="#fff"/>
+<text x="36" y="48" font-size="26" font-weight="700" fill="#1f2937">Catenaria y pantógrafo</text>
+<text x="36" y="74" font-size="15" fill="#5b6472">Arriba, de costado; abajo, vista desde el cielo. Esquemas, sin escala.</text>
+<line x1="40" y1="420" x2="960" y2="420" stroke="#6b7280" stroke-width="4"/>
+<rect x="94" y="140" width="12" height="280" fill="#64748b"/>
+<line x1="100" y1="170" x2="130" y2="170" stroke="#64748b" stroke-width="5"/>
+<line x1="100" y1="304" x2="130" y2="304" stroke="#64748b" stroke-width="4"/>
+<rect x="110" y="164" width="10" height="12" rx="2" fill="#a3e635" stroke="#3f6212"/>
+<rect x="364" y="140" width="12" height="280" fill="#64748b"/>
+<line x1="370" y1="170" x2="400" y2="170" stroke="#64748b" stroke-width="5"/>
+<line x1="370" y1="304" x2="400" y2="304" stroke="#64748b" stroke-width="4"/>
+<rect x="380" y="164" width="10" height="12" rx="2" fill="#a3e635" stroke="#3f6212"/>
+<rect x="634" y="140" width="12" height="280" fill="#64748b"/>
+<line x1="640" y1="170" x2="670" y2="170" stroke="#64748b" stroke-width="5"/>
+<line x1="640" y1="304" x2="670" y2="304" stroke="#64748b" stroke-width="4"/>
+<rect x="650" y="164" width="10" height="12" rx="2" fill="#a3e635" stroke="#3f6212"/>
+<rect x="904" y="140" width="12" height="280" fill="#64748b"/>
+<line x1="910" y1="170" x2="940" y2="170" stroke="#64748b" stroke-width="5"/>
+<line x1="910" y1="304" x2="940" y2="304" stroke="#64748b" stroke-width="4"/>
+<rect x="920" y="164" width="10" height="12" rx="2" fill="#a3e635" stroke="#3f6212"/>
+<path d="M 130 170 L 136.8 176.8 L 143.5 183.3 L 150.2 189.4 L 157.0 195.2 L 163.8 200.6 L 170.5 205.7 L 177.2 210.4 L 184.0 214.8 L 190.8 218.8 L 197.5 222.5 L 204.2 225.8 L 211.0 228.8 L 217.8 231.4 L 224.5 233.7 L 231.2 235.6 L 238.0 237.2 L 244.8 238.4 L 251.5 239.3 L 258.2 239.8 L 265.0 240.0 L 271.8 239.8 L 278.5 239.3 L 285.2 238.4 L 292.0 237.2 L 298.8 235.6 L 305.5 233.7 L 312.2 231.4 L 319.0 228.8 L 325.8 225.8 L 332.5 222.5 L 339.2 218.8 L 346.0 214.8 L 352.8 210.4 L 359.5 205.7 L 366.2 200.6 L 373.0 195.2 L 379.8 189.4 L 386.5 183.3 L 393.2 176.8 L 400.0 170.0 " fill="none" stroke="#334155" stroke-width="3"/>
+<line x1="163.8" y1="200.6" x2="163.8" y2="310" stroke="#94a3b8" stroke-width="1.5"/>
+<line x1="197.5" y1="222.5" x2="197.5" y2="310" stroke="#94a3b8" stroke-width="1.5"/>
+<line x1="231.2" y1="235.6" x2="231.2" y2="310" stroke="#94a3b8" stroke-width="1.5"/>
+<line x1="265.0" y1="240.0" x2="265.0" y2="310" stroke="#94a3b8" stroke-width="1.5"/>
+<line x1="298.8" y1="235.6" x2="298.8" y2="310" stroke="#94a3b8" stroke-width="1.5"/>
+<line x1="332.5" y1="222.5" x2="332.5" y2="310" stroke="#94a3b8" stroke-width="1.5"/>
+<line x1="366.2" y1="200.6" x2="366.2" y2="310" stroke="#94a3b8" stroke-width="1.5"/>
+<path d="M 400 170 L 406.8 176.8 L 413.5 183.3 L 420.2 189.4 L 427.0 195.2 L 433.8 200.6 L 440.5 205.7 L 447.2 210.4 L 454.0 214.8 L 460.8 218.8 L 467.5 222.5 L 474.2 225.8 L 481.0 228.8 L 487.8 231.4 L 494.5 233.7 L 501.2 235.6 L 508.0 237.2 L 514.8 238.4 L 521.5 239.3 L 528.2 239.8 L 535.0 240.0 L 541.8 239.8 L 548.5 239.3 L 555.2 238.4 L 562.0 237.2 L 568.8 235.6 L 575.5 233.7 L 582.2 231.4 L 589.0 228.8 L 595.8 225.8 L 602.5 222.5 L 609.2 218.8 L 616.0 214.8 L 622.8 210.4 L 629.5 205.7 L 636.2 200.6 L 643.0 195.2 L 649.8 189.4 L 656.5 183.3 L 663.2 176.8 L 670.0 170.0 " fill="none" stroke="#334155" stroke-width="3"/>
+<line x1="433.8" y1="200.6" x2="433.8" y2="310" stroke="#94a3b8" stroke-width="1.5"/>
+<line x1="467.5" y1="222.5" x2="467.5" y2="310" stroke="#94a3b8" stroke-width="1.5"/>
+<line x1="501.2" y1="235.6" x2="501.2" y2="310" stroke="#94a3b8" stroke-width="1.5"/>
+<line x1="535.0" y1="240.0" x2="535.0" y2="310" stroke="#94a3b8" stroke-width="1.5"/>
+<line x1="568.8" y1="235.6" x2="568.8" y2="310" stroke="#94a3b8" stroke-width="1.5"/>
+<line x1="602.5" y1="222.5" x2="602.5" y2="310" stroke="#94a3b8" stroke-width="1.5"/>
+<line x1="636.2" y1="200.6" x2="636.2" y2="310" stroke="#94a3b8" stroke-width="1.5"/>
+<path d="M 670 170 L 676.8 176.8 L 683.5 183.3 L 690.2 189.4 L 697.0 195.2 L 703.8 200.6 L 710.5 205.7 L 717.2 210.4 L 724.0 214.8 L 730.8 218.8 L 737.5 222.5 L 744.2 225.8 L 751.0 228.8 L 757.8 231.4 L 764.5 233.7 L 771.2 235.6 L 778.0 237.2 L 784.8 238.4 L 791.5 239.3 L 798.2 239.8 L 805.0 240.0 L 811.8 239.8 L 818.5 239.3 L 825.2 238.4 L 832.0 237.2 L 838.8 235.6 L 845.5 233.7 L 852.2 231.4 L 859.0 228.8 L 865.8 225.8 L 872.5 222.5 L 879.2 218.8 L 886.0 214.8 L 892.8 210.4 L 899.5 205.7 L 906.2 200.6 L 913.0 195.2 L 919.8 189.4 L 926.5 183.3 L 933.2 176.8 L 940.0 170.0 " fill="none" stroke="#334155" stroke-width="3"/>
+<line x1="703.8" y1="200.6" x2="703.8" y2="310" stroke="#94a3b8" stroke-width="1.5"/>
+<line x1="737.5" y1="222.5" x2="737.5" y2="310" stroke="#94a3b8" stroke-width="1.5"/>
+<line x1="771.2" y1="235.6" x2="771.2" y2="310" stroke="#94a3b8" stroke-width="1.5"/>
+<line x1="805.0" y1="240.0" x2="805.0" y2="310" stroke="#94a3b8" stroke-width="1.5"/>
+<line x1="838.8" y1="235.6" x2="838.8" y2="310" stroke="#94a3b8" stroke-width="1.5"/>
+<line x1="872.5" y1="222.5" x2="872.5" y2="310" stroke="#94a3b8" stroke-width="1.5"/>
+<line x1="906.2" y1="200.6" x2="906.2" y2="310" stroke="#94a3b8" stroke-width="1.5"/>
+<line x1="130" y1="310" x2="940" y2="310" stroke="#b45309" stroke-width="3.5"/>
+<line x1="130" y1="310" x2="60" y2="310" stroke="#b45309" stroke-width="2" stroke-dasharray="4 3"/>
+<line x1="130" y1="170" x2="60" y2="170" stroke="#334155" stroke-width="2" stroke-dasharray="4 3"/>
+<circle cx="60" cy="182" r="10" fill="#fff" stroke="#1f2937" stroke-width="2"/>
+<line x1="50" y1="182" x2="50" y2="240" stroke="#1f2937" stroke-width="1.5"/>
+<rect x="38" y="240" width="24" height="9" rx="2" fill="#475569"/>
+<rect x="38" y="251" width="24" height="9" rx="2" fill="#475569"/>
+<rect x="38" y="262" width="24" height="9" rx="2" fill="#475569"/>
+<rect x="38" y="273" width="24" height="9" rx="2" fill="#475569"/>
+<rect x="38" y="284" width="24" height="9" rx="2" fill="#475569"/>
+<rect x="470" y="340" width="300" height="62" rx="10" fill="#dbeafe" stroke="#64748b" stroke-width="1.5"/>
+<rect x="486" y="350" width="20" height="16" rx="2" fill="#e0f2fe" stroke="#94a3b8"/>
+<rect x="517" y="350" width="20" height="16" rx="2" fill="#e0f2fe" stroke="#94a3b8"/>
+<rect x="548" y="350" width="20" height="16" rx="2" fill="#e0f2fe" stroke="#94a3b8"/>
+<rect x="579" y="350" width="20" height="16" rx="2" fill="#e0f2fe" stroke="#94a3b8"/>
+<rect x="610" y="350" width="20" height="16" rx="2" fill="#e0f2fe" stroke="#94a3b8"/>
+<rect x="641" y="350" width="20" height="16" rx="2" fill="#e0f2fe" stroke="#94a3b8"/>
+<rect x="672" y="350" width="20" height="16" rx="2" fill="#e0f2fe" stroke="#94a3b8"/>
+<rect x="703" y="350" width="20" height="16" rx="2" fill="#e0f2fe" stroke="#94a3b8"/>
+<rect x="734" y="350" width="20" height="16" rx="2" fill="#e0f2fe" stroke="#94a3b8"/>
+<circle cx="510" cy="411" r="9" fill="#9aa1ab" stroke="#23262b"/>
+<circle cx="540" cy="411" r="9" fill="#9aa1ab" stroke="#23262b"/>
+<circle cx="700" cy="411" r="9" fill="#9aa1ab" stroke="#23262b"/>
+<circle cx="730" cy="411" r="9" fill="#9aa1ab" stroke="#23262b"/>
+<path d="M 590 340 L 660 328 L 620 316" fill="none" stroke="#1f2937" stroke-width="4" stroke-linejoin="round"/>
+<rect x="596" y="310" width="48" height="6" rx="2" fill="#111827"/>
+<rect x="584" y="334" width="16" height="8" fill="#6b7280"/>
+<line x1="265" y1="240" x2="280" y2="118" stroke="#6b7280" stroke-width="1.2"/><circle cx="265" cy="240" r="3.5" fill="#f59e0b" stroke="#fff"/><text x="284" y="122" font-size="13" font-weight="700" fill="#1f2937" text-anchor="start">Sustentador</text><text x="284" y="137" font-size="11.5" font-weight="400" fill="#5b6472" text-anchor="start">cuelga en curva: la «catenaria»</text>
+<line x1="737.5" y1="266" x2="760" y2="118" stroke="#6b7280" stroke-width="1.2"/><circle cx="737.5" cy="266" r="3.5" fill="#f59e0b" stroke="#fff"/><text x="764" y="122" font-size="13" font-weight="700" fill="#1f2937" text-anchor="start">Péndolas</text><text x="764" y="137" font-size="11.5" font-weight="400" fill="#5b6472" text-anchor="start">sostienen el hilo de contacto</text>
+<line x1="240" y1="310" x2="200" y2="372" stroke="#6b7280" stroke-width="1.2"/><circle cx="240" cy="310" r="3.5" fill="#f59e0b" stroke="#fff"/><text x="204" y="376" font-size="13" font-weight="700" fill="#1f2937" text-anchor="start">Hilo de contacto</text><text x="204" y="391" font-size="11.5" font-weight="400" fill="#5b6472" text-anchor="start">de cobre, recto y horizontal</text>
+<line x1="620" y1="313" x2="600" y2="440" stroke="#6b7280" stroke-width="1.2"/><circle cx="620" cy="313" r="3.5" fill="#f59e0b" stroke="#fff"/><text x="604" y="444" font-size="13" font-weight="700" fill="#1f2937" text-anchor="start">Pantógrafo: lo empuja un resorte hacia arriba</text>
+<line x1="115" y1="170" x2="140" y2="128" stroke="#6b7280" stroke-width="1.2"/><circle cx="115" cy="170" r="3.5" fill="#f59e0b" stroke="#fff"/><text x="144" y="132" font-size="13" font-weight="700" fill="#1f2937" text-anchor="start">Aislador</text>
+<line x1="50" y1="262" x2="40" y2="440" stroke="#6b7280" stroke-width="1.2"/><circle cx="50" cy="262" r="3.5" fill="#f59e0b" stroke="#fff"/><text x="44" y="444" font-size="13" font-weight="700" fill="#1f2937" text-anchor="start">Pesas tensoras: mantienen los cables tirantes</text>
+<line x1="36" y1="470" x2="964" y2="470" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="36" y="505" font-size="16" font-weight="700" fill="#1f2937" text-anchor="start">Vista desde arriba: el hilo hace zigzag</text>
+<text x="36" y="526" font-size="13" font-weight="400" fill="#374151" text-anchor="start">Si fuera recto, rozaría siempre el mismo punto del pantógrafo y le abriría un surco. El zigzag reparte el desgaste.</text>
+<line x1="40" y1="620" x2="960" y2="620" stroke="#9ca3af" stroke-width="3"/><line x1="40" y1="700" x2="960" y2="700" stroke="#9ca3af" stroke-width="3"/>
+<text x="950" y="612" font-size="11" font-weight="400" fill="#6b7280" text-anchor="end">riel</text>
+<circle cx="80" cy="560" r="7" fill="#64748b"/><line x1="80" y1="567" x2="80" y2="634" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="3 3"/>
+<circle cx="300" cy="560" r="7" fill="#64748b"/><line x1="300" y1="567" x2="300" y2="686" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="3 3"/>
+<circle cx="520" cy="560" r="7" fill="#64748b"/><line x1="520" y1="567" x2="520" y2="634" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="3 3"/>
+<circle cx="740" cy="560" r="7" fill="#64748b"/><line x1="740" y1="567" x2="740" y2="686" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="3 3"/>
+<text x="80" y="548" font-size="11" font-weight="400" fill="#6b7280" text-anchor="middle">poste</text>
+<path d="M 80 634 L 300 686 L 520 634 L 740 686 L 960 634" fill="none" stroke="#b45309" stroke-width="3.5"/>
+<rect x="400" y="602" width="22" height="116" rx="5" fill="#111827" opacity="0.85"/>
+<rect x="405" y="608" width="12" height="104" rx="3" fill="#57534e"/>
+<path d="M 445 620 q 40 -30 70 -36" fill="none" stroke="#6b7280" stroke-width="1.2"/>
+<text x="520" y="586" font-size="12.5" font-weight="700" fill="#1f2937" text-anchor="start">frotador del pantógrafo (carbón)</text>
+<text x="36" y="782" font-size="13" font-weight="400" fill="#374151" text-anchor="start">A medida que el tren avanza, el punto de contacto se mueve de un lado al otro del frotador.</text>
+<text x="36" y="802" font-size="13" font-weight="400" fill="#374151" text-anchor="start">Por eso el frotador es ancho y de carbón: se gasta parejo y no daña el hilo de cobre.</text>
+<text x="36" y="884" font-size="12" fill="#5b6472">Dibujo: Enciclopedia Ferroviaria, dominio público.</text>
+</svg>
