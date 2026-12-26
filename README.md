@@ -14,9 +14,9 @@ Una enciclopedia visual y editable sobre ferrocarriles: cómo funcionan, de qué
 | # | Capítulo | Estado |
 |---|---|---|
 | 1 | [La vía y los rieles](01-via/README.md) | Escrito |
-| 2 | [Trenes](02-trenes/README.md) | En marcha: SFD del Tren Araucanía, locomotora 820 y serie E235 de Japón |
-| 3 | [Partes del tren](03-partes/README.md) | En marcha: acoples, ruedas y bogies |
-| 4 | [Señales y seguridad](04-senales/README.md) | En marcha: señales |
+| 2 | [Trenes](02-trenes/README.md) | En marcha: tipos de trenes, SFD del Tren Araucanía, locomotora 820, serie E235 y Shinkansen |
+| 3 | [Partes del tren](03-partes/README.md) | En marcha: acoples, ruedas y bogies, frenos, catenaria y pantógrafo |
+| 4 | [Señales y seguridad](04-senales/README.md) | En marcha: señales y pasos a nivel |
 | 5 | Estaciones y talleres | Por escribir |
 | 6 | Ferrocarriles de Chile | Por escribir |
 
