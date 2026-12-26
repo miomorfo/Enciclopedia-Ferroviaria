@@ -34,12 +34,12 @@ Cada página es un **archivo Markdown** que se lee en el sitio, en GitHub o en O
 <table>
   <tr>
     <td width="33%" valign="top">
-      <a href="https://miomorfo.github.io/Enciclopedia-Ferroviaria/01-via/"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/DB_Museum_rail_and_concrete_sleeper_cross_section_1.jpg/640px-DB_Museum_rail_and_concrete_sleeper_cross_section_1.jpg" alt="Corte de un riel sobre un durmiente de concreto" height="150"></a>
+      <a href="https://miomorfo.github.io/Enciclopedia-Ferroviaria/01-via/"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/DB_Museum_rail_and_concrete_sleeper_cross_section_1.jpg/500px-DB_Museum_rail_and_concrete_sleeper_cross_section_1.jpg" alt="Corte de un riel sobre un durmiente de concreto" height="150"></a>
       <h4>1 · La vía y los rieles</h4>
       El riel, los durmientes, el balasto, las fijaciones, los desvíos y la trocha.<br><sub>9 artículos</sub>
     </td>
     <td width="33%" valign="top">
-      <a href="https://miomorfo.github.io/Enciclopedia-Ferroviaria/02-trenes/"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/CRRC_Sifang_SFD-302_en_estaci%C3%B3n_Victoria%2C_2022.jpg/640px-CRRC_Sifang_SFD-302_en_estaci%C3%B3n_Victoria%2C_2022.jpg" alt="Automotor SFD del Tren Araucanía en Victoria" height="150"></a>
+      <a href="https://miomorfo.github.io/Enciclopedia-Ferroviaria/02-trenes/"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/CRRC_Sifang_SFD-302_en_estaci%C3%B3n_Victoria%2C_2022.jpg/500px-CRRC_Sifang_SFD-302_en_estaci%C3%B3n_Victoria%2C_2022.jpg" alt="Automotor SFD del Tren Araucanía en Victoria" height="150"></a>
       <h4>2 · Trenes</h4>
       Tipos de trenes, el E235 de la Yamanote, el Shinkansen, el SFD y la locomotora 820.<br><sub>5 artículos</sub>
     </td>
@@ -56,12 +56,12 @@ Cada página es un **archivo Markdown** que se lee en el sitio, en GitHub o en O
       Cómo se ordenan los trenes con señales y bloques, y cómo funcionan los pasos a nivel.<br><sub>2 artículos</sub>
     </td>
     <td width="33%" valign="top">
-      <a href="https://miomorfo.github.io/Enciclopedia-Ferroviaria/06-chile/"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Viaducto_del_Malleco_%28Puente_Ferroviario%29.jpg/640px-Viaducto_del_Malleco_%28Puente_Ferroviario%29.jpg" alt="Viaducto del Malleco" height="150"></a>
+      <a href="https://miomorfo.github.io/Enciclopedia-Ferroviaria/06-chile/"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Viaducto_del_Malleco_%28Puente_Ferroviario%29.jpg/500px-Viaducto_del_Malleco_%28Puente_Ferroviario%29.jpg" alt="Viaducto del Malleco" height="150"></a>
       <h4>6 · Ferrocarriles de Chile</h4>
       Historia, grandes obras, mapa de los servicios, políticas ferroviarias y dónde ver trenes desde Temuco.<br><sub>5 artículos</sub>
     </td>
     <td width="33%" valign="top">
-      <a href="https://miomorfo.github.io/Enciclopedia-Ferroviaria/07-museo/"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/J24_960_Bw_Temuco%2C_Drehscheibe.jpg/640px-J24_960_Bw_Temuco%2C_Drehscheibe.jpg" alt="Tornamesa de la casa de máquinas de Temuco" height="150"></a>
+      <a href="https://miomorfo.github.io/Enciclopedia-Ferroviaria/07-museo/"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/J24_960_Bw_Temuco%2C_Drehscheibe.jpg/500px-J24_960_Bw_Temuco%2C_Drehscheibe.jpg" alt="Tornamesa de la casa de máquinas de Temuco" height="150"></a>
       <h4>7 · Museo Ferroviario Pablo Neruda</h4>
       Las 15 locomotoras a vapor, los coches y todo lo que guarda la casa de máquinas de Temuco.<br><sub>3 artículos</sub>
     </td>
