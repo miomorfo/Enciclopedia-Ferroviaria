@@ -178,5 +178,7 @@ Todas las imágenes vienen de [Wikimedia Commons](https://commons.wikimedia.org)
 | [J24 915 Bw Temuco, AMZ 51.jpg](https://commons.wikimedia.org/wiki/File:J24_915_Bw_Temuco%2C_AMZ_51.jpg) | Falk2 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [07-museo/otros-vehiculos-e-instalaciones.md](07-museo/otros-vehiculos-e-instalaciones.md) |
 | [J24 957 Bw Temuco, E 3226.jpg](https://commons.wikimedia.org/wiki/File:J24_957_Bw_Temuco%2C_E_3226.jpg) | Falk2 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [07-museo/otros-vehiculos-e-instalaciones.md](07-museo/otros-vehiculos-e-instalaciones.md) |
 | [J24 971 Bw Temuco, Kesselwagen ECN 510.jpg](https://commons.wikimedia.org/wiki/File:J24_971_Bw_Temuco%2C_Kesselwagen_ECN_510.jpg) | Falk2 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [07-museo/otros-vehiculos-e-instalaciones.md](07-museo/otros-vehiculos-e-instalaciones.md) |
+| [J24 980 Schwanenhalsdrehgestell LHB.jpg](https://commons.wikimedia.org/wiki/File:J24_980_Schwanenhalsdrehgestell_LHB.jpg) | Falk2 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [03-partes/ruedas-y-bogies.md](03-partes/ruedas-y-bogies.md) |
+| [J24 969 Schwanenhalsdrehgestell.jpg](https://commons.wikimedia.org/wiki/File:J24_969_Schwanenhalsdrehgestell.jpg) | Falk2 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [03-partes/ruedas-y-bogies.md](03-partes/ruedas-y-bogies.md) |
 
 [← Inicio](README.md)
