@@ -12,7 +12,7 @@ Cómo están hechos los trenes por dentro y por fuera: las piezas que los unen, 
 |---|---|---|
 | [Acoples](acoples.md) | Cómo se unen los coches: cadena, garra, Scharfenberg, Shibata y más | Escrito |
 | [Ruedas y bogies](ruedas-y-bogies.md) | Por qué las ruedas son cónicas, cómo el tren dobla solo y los tipos de bogie | Escrito |
-| Frenos | El freno de aire y por qué un tren cortado frena solo | Por escribir |
-| Catenaria y pantógrafo | Cómo los trenes eléctricos toman la corriente | Por escribir |
+| [Frenos](frenos.md) | El freno de aire, zapatas, discos y por qué un tren cortado frena solo | Escrito |
+| [Catenaria y pantógrafo](catenaria-y-pantografo.md) | Cómo los trenes eléctricos toman la corriente, el zigzag y el tercer riel | Escrito |
 
 [← Inicio](../README.md)
