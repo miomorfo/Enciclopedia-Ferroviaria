@@ -6,6 +6,10 @@ Fichas de trenes reales: cómo son, qué tecnología llevan, dónde circulan y c
 *Automotor SFD-302 del Tren Araucanía en la estación Victoria* · Imagen: LuisCG11, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), vía [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:CRRC_Sifang_SFD-302_en_estaci%C3%B3n_Victoria%2C_2022.jpg).
 
 
+## Para empezar
+
+- [Tipos de trenes](tipos-de-trenes.md): locomotora, automotor, metro, tranvía, funicular y cómo distinguirlos.
+
 ## Chile
 
 | Tren | Tipo | Servicio | Desde |
