@@ -11,7 +11,7 @@ Cómo se evita que dos trenes choquen: las señales al costado de la vía, los s
 | Artículo | De qué trata | Estado |
 |---|---|---|
 | [Señales](senales.md) | Bloques, semáforos de brazo, señales luminosas, el bastón y las señales en Chile | Escrito |
-| Pasos a nivel | Las barreras, luces y campanas donde la vía cruza un camino | Por escribir |
+| [Pasos a nivel](pasos-a-nivel.md) | Las barreras, luces y campanas donde la vía cruza un camino, y por qué el tren no puede frenar | Escrito |
 | Control de tráfico | Cómo se dirige una red entera desde una sala de control (CTC) | Por escribir |
 
 [← Inicio](../README.md)
