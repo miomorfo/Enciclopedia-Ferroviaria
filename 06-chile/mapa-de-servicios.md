@@ -8,6 +8,14 @@
 ![Mapa de los servicios de pasajeros en Chile, diciembre de 2026](img/mapa-trenes-chile.svg)
 *Mapa de los servicios de pasajeros a diciembre de 2026. La línea gris punteada es vía sin servicio regular de pasajeros.* · Dibujo propio de la enciclopedia, dominio público. Contorno de países: Natural Earth.
 
+## Mapa interactivo
+
+Toca un servicio para ver su recorrido real, sus estaciones y sus trenes. También puedes [abrirlo en pantalla completa](mapa-interactivo.html).
+
+<iframe src="../mapa-interactivo.html" title="Mapa interactivo de los trenes de pasajeros de Chile" style="width:100%;height:620px;border:1px solid #e2e8f0;border-radius:10px" loading="lazy"></iframe>
+
+*Trazados y estaciones: © colaboradores de OpenStreetMap (ODbL).*
+
 ## Los servicios, uno por uno
 
 | # | Servicio | Recorrido | Trenes que lo hacen |
