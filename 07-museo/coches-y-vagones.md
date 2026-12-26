@@ -194,7 +194,7 @@ Las **casitas** iban al final de los trenes de carga, de los **lastreros** y de 
 ## Véase también
 
 - [Locomotoras a vapor del museo](locomotoras-a-vapor.md)
-- [Ruedas y bogies](../03-partes/ruedas-y-bogies.md)
+- [Ruedas y bogies](../03-partes/ruedas-y-bogies.md), con el [bogie de cuello de cisne](../03-partes/ruedas-y-bogies.md#cuello-de-cisne)
 
 ## Fuentes
 
