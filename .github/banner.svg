@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 420" width="1280" height="420">
+<rect width="1280" height="420" rx="18" fill="#0f1b2d"/>
+<line x1="620" y1="70" x2="620" y2="330" stroke="#1d2f49" stroke-width="6"/>
+<line x1="590" y1="92" x2="680" y2="92" stroke="#1d2f49" stroke-width="4"/>
+<line x1="790" y1="70" x2="790" y2="330" stroke="#1d2f49" stroke-width="6"/>
+<line x1="760" y1="92" x2="850" y2="92" stroke="#1d2f49" stroke-width="4"/>
+<line x1="960" y1="70" x2="960" y2="330" stroke="#1d2f49" stroke-width="6"/>
+<line x1="930" y1="92" x2="1020" y2="92" stroke="#1d2f49" stroke-width="4"/>
+<line x1="1130" y1="70" x2="1130" y2="330" stroke="#1d2f49" stroke-width="6"/>
+<line x1="1100" y1="92" x2="1190" y2="92" stroke="#1d2f49" stroke-width="4"/>
+<path d="M590 104 Q 675 124 760 104 T 930 104 T 1100 104 T 1270 104" fill="none" stroke="#24395a" stroke-width="2"/>
+<rect x="20" y="354" width="16" height="12" rx="2" fill="#2a3a52"/>
+<rect x="46" y="354" width="16" height="12" rx="2" fill="#2a3a52"/>
+<rect x="72" y="354" width="16" height="12" rx="2" fill="#2a3a52"/>
+<rect x="98" y="354" width="16" height="12" rx="2" fill="#2a3a52"/>
+<rect x="124" y="354" width="16" height="12" rx="2" fill="#2a3a52"/>
+<rect x="150" y="354" width="16" height="12" rx="2" fill="#2a3a52"/>
+<rect x="176" y="354" width="16" height="12" rx="2" fill="#2a3a52"/>
+<rect x="202" y="354" width="16" height="12" rx="2" fill="#2a3a52"/>
+<rect x="228" y="354" width="16" height="12" rx="2" fill="#2a3a52"/>
+<rect x="254" y="354" width="16" height="12" rx="2" fill="#2a3a52"/>
+<rect x="280" y="354" width="16" height="12" rx="2" fill="#2a3a52"/>
+<rect x="306" y="354" width="16" height="12" rx="2" fill="#2a3a52"/>
+<rect x="332" y="354" width="16" height="12" rx="2" fill="#2a3a52"/>
+<rect x="358" y="354" width="16" height="12" rx="2" fill="#2a3a52"/>
+<rect x="384" y="354" width="16" height="12" rx="2" fill="#2a3a52"/>
+<rect x="410" y="354" width="16" height="12" rx="2" fill="#2a3a52"/>
+<rect x="436" y="354" width="16" height="12" rx="2" fill="#2a3a52"/>
+<rect x="462" y="354" width="16" height="12" rx="2" fill="#2a3a52"/>
+<rect x="488" y="354" width="16" height="12" rx="2" fill="#2a3a52"/>
+<rect x="514" y="354" width="16" height="12" rx="2" fill="#2a3a52"/>
+<rect x="540" y="354" width="16" height="12" rx="2" fill="#2a3a52"/>
+<rect x="566" y="354" width="16" height="12" rx="2" fill="#2a3a52"/>
+<rect x="592" y="354" width="16" height="12" rx="2" fill="#2a3a52"/>
+<rect x="618" y="354" width="16" height="12" rx="2" fill="#2a3a52"/>
+<rect x="644" y="354" width="16" height="12" rx="2" fill="#2a3a52"/>
+<rect x="670" y="354" width="16" height="12" rx="2" fill="#2a3a52"/>
+<rect x="696" y="354" width="16" height="12" rx="2" fill="#2a3a52"/>
+<rect x="722" y="354" width="16" height="12" rx="2" fill="#2a3a52"/>
+<rect x="748" y="354" width="16" height="12" rx="2" fill="#2a3a52"/>
+<rect x="774" y="354" width="16" height="12" rx="2" fill="#2a3a52"/>
+<rect x="800" y="354" width="16" height="12" rx="2" fill="#2a3a52"/>
+<rect x="826" y="354" width="16" height="12" rx="2" fill="#2a3a52"/>
+<rect x="852" y="354" width="16" height="12" rx="2" fill="#2a3a52"/>
+<rect x="878" y="354" width="16" height="12" rx="2" fill="#2a3a52"/>
+<rect x="904" y="354" width="16" height="12" rx="2" fill="#2a3a52"/>
+<rect x="930" y="354" width="16" height="12" rx="2" fill="#2a3a52"/>
+<rect x="956" y="354" width="16" height="12" rx="2" fill="#2a3a52"/>
+<rect x="982" y="354" width="16" height="12" rx="2" fill="#2a3a52"/>
+<rect x="1008" y="354" width="16" height="12" rx="2" fill="#2a3a52"/>
+<rect x="1034" y="354" width="16" height="12" rx="2" fill="#2a3a52"/>
+<rect x="1060" y="354" width="16" height="12" rx="2" fill="#2a3a52"/>
+<rect x="1086" y="354" width="16" height="12" rx="2" fill="#2a3a52"/>
+<rect x="1112" y="354" width="16" height="12" rx="2" fill="#2a3a52"/>
+<rect x="1138" y="354" width="16" height="12" rx="2" fill="#2a3a52"/>
+<rect x="1164" y="354" width="16" height="12" rx="2" fill="#2a3a52"/>
+<rect x="1190" y="354" width="16" height="12" rx="2" fill="#2a3a52"/>
+<rect x="1216" y="354" width="16" height="12" rx="2" fill="#2a3a52"/>
+<rect x="1242" y="354" width="16" height="12" rx="2" fill="#2a3a52"/>
+<rect x="1268" y="354" width="16" height="12" rx="2" fill="#2a3a52"/>
+<rect x="0" y="348" width="1280" height="6" fill="#8796ad"/>
+<rect x="650" y="304" width="361" height="12" fill="#f4ede0"/>
+<rect x="664" y="269" width="283" height="35" rx="18" fill="none" stroke="#f4ede0" stroke-width="5"/>
+<rect x="656" y="265" width="26" height="41" rx="8" fill="#f4ede0"/>
+<rect x="658" y="239" width="16" height="30" fill="#f4ede0"/>
+<rect x="798" y="251" width="34" height="20" rx="10" fill="#f4ede0"/>
+<rect x="864" y="255" width="24" height="16" rx="8" fill="#f4ede0"/>
+<rect x="947" y="225" width="64" height="79" rx="3" fill="#f4ede0"/>
+<rect x="957" y="237" width="44" height="22" rx="2" fill="#0f1b2d"/>
+<rect x="939" y="219" width="80" height="8" rx="3" fill="#f4ede0"/>
+<polygon points="646,316 624,346 660,346" fill="none" stroke="#e8a33d" stroke-width="4"/>
+<circle cx="675.2" cy="335.0" r="13" fill="#0f1b2d" stroke="#f4ede0" stroke-width="5"/>
+<circle cx="675.2" cy="335.0" r="2.9" fill="#f4ede0"/>
+<circle cx="711.6" cy="335.0" r="13" fill="#0f1b2d" stroke="#f4ede0" stroke-width="5"/>
+<circle cx="711.6" cy="335.0" r="2.9" fill="#f4ede0"/>
+<circle cx="759.2" cy="320.0" r="28" fill="#0f1b2d" stroke="#e8a33d" stroke-width="5"/>
+<circle cx="759.2" cy="320.0" r="6.2" fill="#e8a33d"/>
+<circle cx="806.8" cy="320.0" r="28" fill="#0f1b2d" stroke="#e8a33d" stroke-width="5"/>
+<circle cx="806.8" cy="320.0" r="6.2" fill="#e8a33d"/>
+<circle cx="854.4" cy="320.0" r="28" fill="#0f1b2d" stroke="#e8a33d" stroke-width="5"/>
+<circle cx="854.4" cy="320.0" r="6.2" fill="#e8a33d"/>
+<circle cx="902.0" cy="320.0" r="28" fill="#0f1b2d" stroke="#e8a33d" stroke-width="5"/>
+<circle cx="902.0" cy="320.0" r="6.2" fill="#e8a33d"/>
+<circle cx="955.2" cy="333.0" r="15" fill="#0f1b2d" stroke="#f4ede0" stroke-width="5"/>
+<circle cx="955.2" cy="333.0" r="3.3" fill="#f4ede0"/>
+<line x1="759" y1="327" x2="902" y2="327" stroke="#f4ede0" stroke-width="5" stroke-linecap="round"/>
+<rect x="1021" y="263" width="241" height="41" rx="5" fill="none" stroke="#f4ede0" stroke-width="5"/>
+<rect x="1021" y="304" width="241" height="12" fill="#f4ede0"/>
+<circle cx="1054.9" cy="334.0" r="14" fill="#0f1b2d" stroke="#f4ede0" stroke-width="5"/>
+<circle cx="1054.9" cy="334.0" r="3.1" fill="#f4ede0"/>
+<circle cx="1093.4" cy="334.0" r="14" fill="#0f1b2d" stroke="#f4ede0" stroke-width="5"/>
+<circle cx="1093.4" cy="334.0" r="3.1" fill="#f4ede0"/>
+<circle cx="1189.8" cy="334.0" r="14" fill="#0f1b2d" stroke="#f4ede0" stroke-width="5"/>
+<circle cx="1189.8" cy="334.0" r="3.1" fill="#f4ede0"/>
+<circle cx="1228.3" cy="334.0" r="14" fill="#0f1b2d" stroke="#f4ede0" stroke-width="5"/>
+<circle cx="1228.3" cy="334.0" r="3.1" fill="#f4ede0"/>
+<circle cx="670" cy="219" r="13" fill="none" stroke="#9fb0c8" stroke-width="3" opacity="0.80"/>
+<circle cx="696" cy="195" r="17" fill="none" stroke="#9fb0c8" stroke-width="3" opacity="0.63"/>
+<circle cx="734" cy="177" r="21" fill="none" stroke="#9fb0c8" stroke-width="3" opacity="0.46"/>
+<circle cx="778" cy="167" r="25" fill="none" stroke="#9fb0c8" stroke-width="3" opacity="0.29"/>
+<text x="64" y="118" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#e8a33d" letter-spacing="3">UNA WIKI VISUAL SOBRE TRENES</text>
+<text x="60" y="190" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="68" font-weight="700" fill="#f4ede0">Enciclopedia</text>
+<text x="60" y="262" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="68" font-weight="700" fill="#f4ede0">Ferroviaria</text>
+<text x="64" y="306" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="21" fill="#9fb0c8">Cómo funcionan los trenes, de qué están hechos</text>
+<text x="64" y="334" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="21" fill="#9fb0c8">y cómo se ven en Chile.</text>
+</svg>
