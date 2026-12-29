@@ -50,7 +50,7 @@ Una enciclopedia visual y editable sobre ferrocarriles: cómo funcionan, de qué
 
     **[2 · Trenes](02-trenes/README.md)**
 
-    Tipos de trenes, el SFD, la locomotora 820, el E235 y el Shinkansen.
+    Tipos de trenes, el SFD, la locomotora 820, el E235, el Shinkansen y el Resort Yamadori.
 
 -   ![3 · Partes del tren](03-partes/img/ruedas-bogie.svg){ loading=lazy }
 
