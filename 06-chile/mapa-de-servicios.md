@@ -33,6 +33,8 @@ Toca un servicio para ver su recorrido real, sus estaciones y sus trenes. Tambi�
 > [!TIP]
 > Casi toda la flota nueva de EFE viene de un mismo fabricante, **CRRC Sifang** (China): los trenes de Rancagua, Chillán, Biotren, Corto Laja, Araucanía y los SFE-400 de Valparaíso. Los de Nos y buena parte de Valparaíso son **Alstom X'Trapolis**, armados en Barcelona. Ver [Tipos de trenes](../02-trenes/tipos-de-trenes.md) para la diferencia entre automotor eléctrico (EMU), diésel (DMU) y bimodal.
 
+¿Quieres saber qué número de tren hace cada servicio, por ejemplo dónde anda el SFD-303? Mira [Qué tren hace cada recorrido](flota-y-recorridos.md).
+
 ## Datos curiosos de cada servicio
 
 **1 · Limache–Puerto.** Es el antiguo "Merval". En 2026 superó por primera vez los 24 millones de viajes en un año. Los nuevos SFE-400 tienen 3 coches y 77 metros de largo.
