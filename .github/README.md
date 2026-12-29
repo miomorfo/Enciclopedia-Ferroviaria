@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <img alt="28 artículos" src="https://img.shields.io/badge/art%C3%ADculos-28-2b6cb0?style=flat-square">
+  <img alt="29 artículos" src="https://img.shields.io/badge/art%C3%ADculos-29-2b6cb0?style=flat-square">
   <img alt="17 dibujos propios" src="https://img.shields.io/badge/dibujos_propios-17-2f855a?style=flat-square">
   <img alt="Más de 170 imágenes libres" src="https://img.shields.io/badge/im%C3%A1genes_libres-170%2B-805ad5?style=flat-square">
   <img alt="Hecho con MkDocs Material" src="https://img.shields.io/badge/MkDocs-Material-526cfe?style=flat-square&logo=materialformkdocs&logoColor=white">
@@ -42,7 +42,7 @@ Cada página es un **archivo Markdown** que se lee en el sitio, en GitHub o en O
     <td width="33%" valign="top">
       <a href="https://miomorfo.github.io/Enciclopedia-Ferroviaria/02-trenes/"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/CRRC_Sifang_SFD-302_en_estaci%C3%B3n_Victoria%2C_2022.jpg/500px-CRRC_Sifang_SFD-302_en_estaci%C3%B3n_Victoria%2C_2022.jpg" alt="Automotor SFD del Tren Araucanía en Victoria" height="150"></a>
       <h4>2 · Trenes</h4>
-      Tipos de trenes, el E235 de la Yamanote, el Shinkansen, el SFD y la locomotora 820.<br><sub>5 artículos</sub>
+      Tipos de trenes, el E235 de la Yamanote, el Shinkansen, el Resort Yamadori, el SFD y la locomotora 820.<br><sub>6 artículos</sub>
     </td>
     <td width="33%" valign="top">
       <a href="https://miomorfo.github.io/Enciclopedia-Ferroviaria/03-partes/"><img src="../03-partes/img/ruedas-bogie.svg" alt="Dibujo de ruedas y bogie" height="150"></a>
