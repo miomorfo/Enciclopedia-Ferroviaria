@@ -20,7 +20,7 @@
 | **Capacidad** | 438 pasajeros sentados y de pie (los TLD llevaban 190) |
 | **Velocidad máxima** | 120 km/h (la vía actual permite mucho menos) |
 | **Trocha** | 1.676 mm, la trocha ancha de la red sur de Chile |
-| **Flota en La Araucanía** | 3 trenes |
+| **Flota en La Araucanía** | 3 trenes: SFD-301, 302 y 303. Se turnan en todas las salidas (ver [Qué tren hace cada recorrido](../06-chile/flota-y-recorridos.md)) |
 | **En servicio** | Desde el 22 de septiembre de 2021 |
 
 > [!TIP]
