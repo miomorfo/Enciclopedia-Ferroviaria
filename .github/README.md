@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <img alt="29 artículos" src="https://img.shields.io/badge/art%C3%ADculos-29-2b6cb0?style=flat-square">
+  <img alt="30 artículos" src="https://img.shields.io/badge/art%C3%ADculos-30-2b6cb0?style=flat-square">
   <img alt="17 dibujos propios" src="https://img.shields.io/badge/dibujos_propios-17-2f855a?style=flat-square">
   <img alt="Más de 170 imágenes libres" src="https://img.shields.io/badge/im%C3%A1genes_libres-170%2B-805ad5?style=flat-square">
   <img alt="Hecho con MkDocs Material" src="https://img.shields.io/badge/MkDocs-Material-526cfe?style=flat-square&logo=materialformkdocs&logoColor=white">
@@ -59,7 +59,7 @@ Cada página es un **archivo Markdown** que se lee en el sitio, en GitHub o en O
     <td width="33%" valign="top">
       <a href="https://miomorfo.github.io/Enciclopedia-Ferroviaria/06-chile/"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Viaducto_del_Malleco_%28Puente_Ferroviario%29.jpg/500px-Viaducto_del_Malleco_%28Puente_Ferroviario%29.jpg" alt="Viaducto del Malleco" height="150"></a>
       <h4>6 · Ferrocarriles de Chile</h4>
-      Historia, grandes obras, mapa de los servicios, políticas ferroviarias y dónde ver trenes desde Temuco.<br><sub>5 artículos</sub>
+      Historia, grandes obras, mapa de los servicios, qué tren hace cada recorrido, políticas ferroviarias y dónde ver trenes desde Temuco.<br><sub>6 artículos</sub>
     </td>
     <td width="33%" valign="top">
       <a href="https://miomorfo.github.io/Enciclopedia-Ferroviaria/07-museo/"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/J24_960_Bw_Temuco%2C_Drehscheibe.jpg/500px-J24_960_Bw_Temuco%2C_Drehscheibe.jpg" alt="Tornamesa de la casa de máquinas de Temuco" height="150"></a>
