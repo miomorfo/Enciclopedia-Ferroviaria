@@ -22,7 +22,7 @@ En los Sifang, **la centena dice el servicio para el que se compró**: los 100 s
 | Servicio | Modelo | Unidades | Dónde verlos |
 |---|---|---|---|
 | **Tren Araucanía** (Victoria – Temuco – Pitrufquén) | CRRC Sifang SFD, diésel, 2 coches | **SFD-301, 302 y 303** | Estación Temuco, Victoria, Lautaro y todo el recorrido |
-| **Llanquihue – Puerto Montt** | TLD (ex Renfe 593) y, desde el 21 de diciembre de 2026, dos SFD nuevos | **TLD-502 y TLD-503**, más 2 SFD | Llanquihue, Puerto Varas, Alerce y La Paloma (Puerto Montt) |
+| **Llanquihue – Puerto Montt** | TLD (ex Renfe 593) y, desde el 21 de diciembre de 2026, dos SFD nuevos | **TLD-502 y TLD-503**, más **SFD-304** y un segundo SFD (probablemente el 306) | Llanquihue, Puerto Varas, Alerce y La Paloma (Puerto Montt) |
 | **Biotren** (Concepción) | CRRC Sifang SFE, eléctrico, 3 coches | **SFE-101 a 113** | Estación Concepción y las dos líneas |
 | **Corto Laja** (Laja – Talcahuano) | CRRC Sifang SFE, eléctrico, 3 coches, con baño | **SFE-201, 202 y 203** | Talcahuano, Concepción, San Rosendo y Laja |
 | **Rancagua – Estación Central** | CRRC Sifang SFE-400, eléctrico | **SFE-401 en adelante** | Estación Central, San Bernardo, Rancagua |
@@ -48,10 +48,10 @@ Los TLD que corrían antes en La Araucanía no se jubilaron: se mudaron al sur. 
 *El TLD-503 en 2008, cuando todavía corría en La Araucanía con los colores de Fesur* · Imagen: Williamarturo, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), vía [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:TLD-593-503.jpg).
 
 
-El **21 de diciembre de 2026** se sumaron **dos SFD nuevos de fábrica**, del mismo modelo que los de Temuco y con 426 pasajeros cada uno. Con ellos el servicio volvió a correr los sábados. EFE no ha publicado sus números.
+El **21 de diciembre de 2026** se sumaron **dos SFD nuevos de fábrica**, del mismo modelo que los de Temuco y con 426 pasajeros cada uno. Con ellos el servicio volvió a correr los sábados. EFE no publicó sus números, pero se leen en las fotos de la presentación: uno es el **SFD-304**, y el otro, en fotos de baja resolución, parece el **SFD-306**.
 
 > [!NOTE]
-> **Atención, Temuco.** En septiembre de 2026 EFE presentó **cuatro SFD nuevos** para el sur. Dos ya corren en Puerto Montt. EFE espera que todos estén en servicio el **primer trimestre de 2027**, pero no ha dicho oficialmente dónde irán los otros dos. Lo más probable es La Araucanía, que necesita más trenes para llegar a Gorbea. Si ves un SFD con un número mayor que 303, anótalo.
+> **Atención, Temuco.** En septiembre de 2026 EFE presentó **cuatro SFD nuevos** para el sur. Dos ya corren en Puerto Montt. EFE espera que todos estén en servicio el **primer trimestre de 2027**, pero no ha dicho oficialmente dónde irán los otros dos. Lo más probable es La Araucanía, que necesita más trenes para llegar a Gorbea. Si en Temuco ves un SFD con un número mayor que 303 (seguramente el 305 o el 307), anótalo.
 
 ## Biobío: Biotren y Corto Laja
 
