@@ -8,16 +8,35 @@ hide:
 
 # Enciclopedia Ferroviaria
 
-<p class="lema">Cómo funcionan los trenes, de qué están hechos y qué trenes recorren Chile y el mundo. Artículos ilustrados con fotos libres, dibujos propios y mapas.</p>
+<p class="lema">Cómo funcionan los trenes, de qué están hechos y qué trenes recorren <strong>Chile y Japón</strong>. Artículos ilustrados con fotos libres, dibujos propios y mapas.</p>
 
 [Empezar por la vía](01-via/README.md){ .md-button .md-button--primary }
-[Mapa de los trenes de Chile](06-chile/mapa-de-servicios.md){ .md-button }
+[Trenes de Chile](06-chile/README.md){ .md-button }
+[Trenes de Japón](02-trenes/japon.md){ .md-button }
 
 <div class="cifras">
 <span><b>30</b> artículos</span>
 <span><b>6</b> capítulos</span>
 <span><b>+190</b> imágenes</span>
 </div>
+
+</div>
+
+## Dos países, dos maneras de andar en tren
+
+<div class="grid cards" markdown>
+
+-   ![Tren de EFE en Victoria](https://commons.wikimedia.org/wiki/Special:FilePath/CRRC_Sifang_SFD-302_en_estaci%C3%B3n_Victoria%2C_2022.jpg?width=600){ loading=lazy }
+
+    **[Chile](06-chile/README.md)**
+
+    Su historia desde 1851, las grandes obras como el Viaducto del Malleco, los nueve servicios de pasajeros de hoy, qué tren hace cada recorrido y el museo de Temuco.
+
+-   ![Shinkansen frente al monte Fuji](https://commons.wikimedia.org/wiki/Special:FilePath/Shinkansen_N700S_series_photographed_at_Higashi-Tagonoura_with_Mount_Fuji_in_the_background,_10_April_2023.jpg?width=600){ loading=lazy }
+
+    **[Japón](02-trenes/japon.md)**
+
+    El Shinkansen y sus generaciones, el E235 de la línea Yamanote en Tokio y el tren de paseo Resort Yamadori.
 
 </div>
 

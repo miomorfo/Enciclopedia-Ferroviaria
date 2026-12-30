@@ -1,5 +1,5 @@
 site_name: Enciclopedia Ferroviaria
-site_description: "Enciclopedia ilustrada sobre ferrocarriles: la vía, los trenes, sus partes y los trenes de Chile y el mundo"
+site_description: "Enciclopedia ilustrada sobre ferrocarriles: cómo funcionan los trenes y los trenes de Chile y Japón"
 site_url: https://miomorfo.github.io/Enciclopedia-Ferroviaria/
 repo_url: https://github.com/miomorfo/Enciclopedia-Ferroviaria
 repo_name: Enciclopedia-Ferroviaria
@@ -76,6 +76,7 @@ nav:
           - SFD (Tren Araucanía): 02-trenes/sfd-tren-araucania.md
           - Locomotora 820: 02-trenes/locomotora-820.md
       - Japón:
+          - Trenes de Japón: 02-trenes/japon.md
           - Serie E235 (Yamanote): 02-trenes/e235-yamanote.md
           - Shinkansen: 02-trenes/shinkansen.md
           - Resort Yamadori: 02-trenes/resort-yamadori.md
