@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 430" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="24" y="38" font-size="22" font-weight="800" fill="#1f2937">El tren V2 del 500 TYPE EVA (2015–2018)</text>
+<text x="24" y="62" font-size="14" fill="#5b6472">Ocho coches. El coche 1 iba hacia Hakata y el 8 hacia Shin-Osaka.</text>
+<path d="M147,150 L85,150 C48,152 30,180 24,196 L147,196 Z" fill="#7c3aed" stroke="#374151" stroke-width="1.5"/>
+<text x="102.5" y="180" text-anchor="middle" font-size="18" font-weight="800" fill="#fff">1</text>
+<circle cx="59.25" cy="202" r="6" fill="#374151"/>
+<circle cx="117.75" cy="202" r="6" fill="#374151"/>
+<line x1="88.5" y1="210" x2="88.5" y2="216" stroke="#9ca3af"/>
+<text x="88.5" y="230" text-anchor="middle" font-size="12" font-weight="700" fill="#1f2937">521-7002</text>
+<text x="88.5" y="246" text-anchor="middle" font-size="11.5" fill="#4b5563">Sala de exhibición</text>
+<text x="88.5" y="260" text-anchor="middle" font-size="11.5" fill="#4b5563">y cabina a escala</text>
+<text x="88.5" y="274" text-anchor="middle" font-size="11.5" fill="#4b5563">real</text>
+<rect x="148" y="150" width="117" height="46" rx="6" fill="#a78bfa" stroke="#374151" stroke-width="1.5"/>
+<text x="206.5" y="180" text-anchor="middle" font-size="18" font-weight="800" fill="#1f2937">2</text>
+<circle cx="177.25" cy="202" r="6" fill="#374151"/>
+<circle cx="235.75" cy="202" r="6" fill="#374151"/>
+<path d="M192.5,150 L206.5,124 L220.5,124" fill="none" stroke="#111827" stroke-width="2.5"/><line x1="202.5" y1="124" x2="230.5" y2="124" stroke="#111827" stroke-width="3"/>
+<line x1="206.5" y1="210" x2="206.5" y2="278" stroke="#9ca3af"/>
+<text x="206.5" y="292" text-anchor="middle" font-size="12" font-weight="700" fill="#1f2937">526-7004</text>
+<text x="206.5" y="308" text-anchor="middle" font-size="11.5" fill="#4b5563">Interior especial</text>
+<text x="206.5" y="322" text-anchor="middle" font-size="11.5" fill="#4b5563">EVA (no reservado)</text>
+<text x="206.5" y="336" text-anchor="middle" font-size="11.5" fill="#4b5563">· pantógrafo</text>
+<rect x="266" y="150" width="117" height="46" rx="6" fill="#e5e7eb" stroke="#374151" stroke-width="1.5"/>
+<text x="324.5" y="180" text-anchor="middle" font-size="18" font-weight="800" fill="#1f2937">3</text>
+<circle cx="295.25" cy="202" r="6" fill="#374151"/>
+<circle cx="353.75" cy="202" r="6" fill="#374151"/>
+<line x1="324.5" y1="210" x2="324.5" y2="216" stroke="#9ca3af"/>
+<text x="324.5" y="230" text-anchor="middle" font-size="12" font-weight="700" fill="#1f2937">527-7003</text>
+<text x="324.5" y="246" text-anchor="middle" font-size="11.5" fill="#4b5563">Asientos 3+2</text>
+<rect x="384" y="150" width="117" height="46" rx="6" fill="#e5e7eb" stroke="#374151" stroke-width="1.5"/>
+<text x="442.5" y="180" text-anchor="middle" font-size="18" font-weight="800" fill="#1f2937">4</text>
+<circle cx="413.25" cy="202" r="6" fill="#374151"/>
+<circle cx="471.75" cy="202" r="6" fill="#374151"/>
+<line x1="442.5" y1="210" x2="442.5" y2="278" stroke="#9ca3af"/>
+<text x="442.5" y="292" text-anchor="middle" font-size="12" font-weight="700" fill="#1f2937">528-7002</text>
+<text x="442.5" y="308" text-anchor="middle" font-size="11.5" fill="#4b5563">Asientos 2+2</text>
+<rect x="502" y="150" width="117" height="46" rx="6" fill="#e5e7eb" stroke="#374151" stroke-width="1.5"/>
+<text x="560.5" y="180" text-anchor="middle" font-size="18" font-weight="800" fill="#1f2937">5</text>
+<circle cx="531.25" cy="202" r="6" fill="#374151"/>
+<circle cx="589.75" cy="202" r="6" fill="#374151"/>
+<line x1="560.5" y1="210" x2="560.5" y2="216" stroke="#9ca3af"/>
+<text x="560.5" y="230" text-anchor="middle" font-size="12" font-weight="700" fill="#1f2937">525-7004</text>
+<text x="560.5" y="246" text-anchor="middle" font-size="11.5" fill="#4b5563">Asientos 2+2</text>
+<rect x="620" y="150" width="117" height="46" rx="6" fill="#e5e7eb" stroke="#374151" stroke-width="1.5"/>
+<text x="678.5" y="180" text-anchor="middle" font-size="18" font-weight="800" fill="#1f2937">6</text>
+<circle cx="649.25" cy="202" r="6" fill="#374151"/>
+<circle cx="707.75" cy="202" r="6" fill="#374151"/>
+<line x1="678.5" y1="210" x2="678.5" y2="278" stroke="#9ca3af"/>
+<text x="678.5" y="292" text-anchor="middle" font-size="12" font-weight="700" fill="#1f2937">526-7202</text>
+<text x="678.5" y="308" text-anchor="middle" font-size="11.5" fill="#4b5563">Asientos 2+2 (ex</text>
+<text x="678.5" y="322" text-anchor="middle" font-size="11.5" fill="#4b5563">primera clase)</text>
+<rect x="738" y="150" width="117" height="46" rx="6" fill="#e5e7eb" stroke="#374151" stroke-width="1.5"/>
+<text x="796.5" y="180" text-anchor="middle" font-size="18" font-weight="800" fill="#1f2937">7</text>
+<circle cx="767.25" cy="202" r="6" fill="#374151"/>
+<circle cx="825.75" cy="202" r="6" fill="#374151"/>
+<path d="M782.5,150 L796.5,124 L810.5,124" fill="none" stroke="#111827" stroke-width="2.5"/><line x1="792.5" y1="124" x2="820.5" y2="124" stroke="#111827" stroke-width="3"/>
+<line x1="796.5" y1="210" x2="796.5" y2="216" stroke="#9ca3af"/>
+<text x="796.5" y="230" text-anchor="middle" font-size="12" font-weight="700" fill="#1f2937">527-7702</text>
+<text x="796.5" y="246" text-anchor="middle" font-size="11.5" fill="#4b5563">Asientos 3+2 ·</text>
+<text x="796.5" y="260" text-anchor="middle" font-size="11.5" fill="#4b5563">pantógrafo</text>
+<path d="M856,150 L918,150 C955,152 973,180 979,196 L856,196 Z" fill="#e5e7eb" stroke="#374151" stroke-width="1.5"/>
+<text x="900.5" y="180" text-anchor="middle" font-size="18" font-weight="800" fill="#1f2937">8</text>
+<circle cx="885.25" cy="202" r="6" fill="#374151"/>
+<circle cx="943.75" cy="202" r="6" fill="#374151"/>
+<line x1="914.5" y1="210" x2="914.5" y2="278" stroke="#9ca3af"/>
+<text x="914.5" y="292" text-anchor="middle" font-size="12" font-weight="700" fill="#1f2937">522-7002</text>
+<text x="914.5" y="308" text-anchor="middle" font-size="11.5" fill="#4b5563">Asientos 3+2 ·</text>
+<text x="914.5" y="322" text-anchor="middle" font-size="11.5" fill="#4b5563">cabina de juguete</text>
+<text x="914.5" y="336" text-anchor="middle" font-size="11.5" fill="#4b5563">para niños</text>
+<text x="30" y="110" font-size="13" font-weight="700" fill="#374151">← Hakata</text><text x="974" y="110" text-anchor="end" font-size="13" font-weight="700" fill="#374151">Shin-Osaka →</text>
+<text x="984" y="418" text-anchor="end" font-size="12" fill="#6b7280">Dibujo propio · esquema, no está a escala · los colores solo marcan los coches especiales</text>
+</svg>
