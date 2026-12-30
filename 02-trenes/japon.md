@@ -23,6 +23,12 @@
 
     El tren verde que da vueltas al centro de Tokio, con sus partes y detalles curiosos.
 
+-   ![500 TYPE EVA](https://commons.wikimedia.org/wiki/Special:FilePath/500_series_V2_500_TYPE_EVA_Hakata_20151119.jpg?width=500){ loading=lazy }
+
+    **[Serie 500-7000 · El Shinkansen de Evangelion](500-type-eva.md)**
+
+    El 500 pintado como la Unidad 01, con su sala de exhibición y su cabina a escala real (2015–2018).
+
 -   ![Resort Yamadori](https://commons.wikimedia.org/wiki/Special:FilePath/JRE-Series485-Yamadori.jpg?width=500){ loading=lazy }
 
     **[Resort Yamadori](resort-yamadori.md)**
