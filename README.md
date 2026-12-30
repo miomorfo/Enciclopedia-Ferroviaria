@@ -15,7 +15,7 @@ hide:
 [Trenes de Japón](02-trenes/japon.md){ .md-button }
 
 <div class="cifras">
-<span><b>32</b> artículos</span>
+<span><b>33</b> artículos</span>
 <span><b>6</b> capítulos</span>
 <span><b>+190</b> imágenes</span>
 </div>

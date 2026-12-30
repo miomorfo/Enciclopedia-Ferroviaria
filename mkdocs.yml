@@ -72,6 +72,7 @@ nav:
   - Trenes:
       - 02-trenes/README.md
       - Tipos de trenes: 02-trenes/tipos-de-trenes.md
+      - Series, formaciones y números: 02-trenes/series-y-formaciones.md
       - Chile:
           - SFD (Tren Araucanía): 02-trenes/sfd-tren-araucania.md
           - Locomotora 820: 02-trenes/locomotora-820.md
