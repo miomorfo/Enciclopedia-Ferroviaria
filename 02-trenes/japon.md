@@ -1,0 +1,39 @@
+# Trenes de Japón
+
+> [!NOTE]
+> **En pocas palabras.** Japón tiene una de las redes ferroviarias más densas y puntuales del mundo. Ahí nació la alta velocidad en 1964 y ahí los trenes son parte de la vida diaria: el de cercanías de Tokio, el tren bala entre ciudades y los trenes turísticos de paseo. Esta sección reúne los artículos dedicados a Japón.
+
+![Dos E235 de la línea Yamanote se cruzan entre Ebisu y Shibuya, en Tokio](https://commons.wikimedia.org/wiki/Special:FilePath/Yamanote-Line-E235.jpg?width=1000)
+*Dos E235 de la línea Yamanote se cruzan entre Ebisu y Shibuya, en Tokio* · Imagen: MaedaAkihiko, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), vía [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Yamanote-Line-E235.jpg).
+
+
+## Artículos
+
+<div class="grid cards" markdown>
+
+-   ![Shinkansen frente al monte Fuji](https://commons.wikimedia.org/wiki/Special:FilePath/Shinkansen_N700S_series_photographed_at_Higashi-Tagonoura_with_Mount_Fuji_in_the_background,_10_April_2023.jpg?width=500){ loading=lazy }
+
+    **[Shinkansen](shinkansen.md)**
+
+    La red de alta velocidad: sus generaciones, la regla de los números pares e impares y qué serie corre por cada línea.
+
+-   ![Serie E235 en Tokio](https://commons.wikimedia.org/wiki/Special:FilePath/Yamanote-Line-E235.jpg?width=500){ loading=lazy }
+
+    **[Serie E235 · Línea Yamanote](e235-yamanote.md)**
+
+    El tren verde que da vueltas al centro de Tokio, con sus partes y detalles curiosos.
+
+-   ![Resort Yamadori](https://commons.wikimedia.org/wiki/Special:FilePath/JRE-Series485-Yamadori.jpg?width=500){ loading=lazy }
+
+    **[Resort Yamadori](resort-yamadori.md)**
+
+    Tren de paseo con mirador y sala de tatami, el último de la histórica serie 485.
+
+</div>
+
+## Japón en otros artículos
+
+- [Tipos de trenes](tipos-de-trenes.md): el E235 como ejemplo de tren eléctrico y qué hace a un tren de alta velocidad.
+- [Catenaria y pantógrafo](../03-partes/catenaria-y-pantografo.md): cómo toman la corriente los trenes eléctricos.
+
+[← Volver a Trenes](README.md) · [Inicio](../README.md) · [Glosario](../glosario.md)

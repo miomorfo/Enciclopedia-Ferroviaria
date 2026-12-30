@@ -19,6 +19,8 @@ Fichas de trenes reales: cómo son, qué tecnología llevan, dónde circulan y c
 
 ## Japón
 
+Portada de la sección: [Trenes de Japón](japon.md).
+
 | Tren | Tipo | Línea | Desde |
 |---|---|---|---|
 | [Serie E235](e235-yamanote.md) | Automotor eléctrico de cercanías | Yamanote (Tokio) y Yokosuka/Sōbu | 2015 |
