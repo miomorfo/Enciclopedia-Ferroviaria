@@ -1,9 +1,8 @@
 site_name: Enciclopedia Ferroviaria
-site_description: Enciclopedia visual y editable sobre ferrocarriles
+site_description: "Enciclopedia ilustrada sobre ferrocarriles: la vía, los trenes, sus partes y los trenes de Chile y el mundo"
 site_url: https://miomorfo.github.io/Enciclopedia-Ferroviaria/
 repo_url: https://github.com/miomorfo/Enciclopedia-Ferroviaria
 repo_name: Enciclopedia-Ferroviaria
-edit_uri: edit/main/
 # Las páginas viven en la raíz del repo; el workflow las copia a _docs antes de construir.
 docs_dir: _docs
 
@@ -37,7 +36,6 @@ theme:
     - navigation.indexes
     - search.highlight
     - toc.follow
-    - content.action.edit
 
 extra_css:
   - estilos/extra.css
