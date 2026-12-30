@@ -15,6 +15,8 @@ El número va pintado en el frente y en los costados. Tiene dos partes: unas **l
 | **XM** / **XT** | Alstom X'Trapolis (Modular / 100) | XM-15 |
 | **TLD** | *Tren Ligero Diésel*, ex Renfe 593 de España | TLD-503 |
 
+Para comparar con los trenes japoneses, ver [Series, formaciones y números](../02-trenes/series-y-formaciones.md).
+
 En los Sifang, **la centena dice el servicio para el que se compró**: los 100 son del Biotren, los 200 del Corto Laja, los 300 de La Araucanía y los 400 de Rancagua. Los SFB-500 van a Chillán.
 
 ## La tabla completa
