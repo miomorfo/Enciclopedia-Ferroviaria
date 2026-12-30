@@ -106,4 +106,4 @@ Es la flota más grande: **27 X'Trapolis 100** de 2005, **8 X'Trapolis Modular**
 *Fuentes: EFE (efe.cl), comunicados del 20 de mayo de 2026 (Biotren) y de diciembre de 2026 (Llanquihue – Puerto Montt); Wikipedia en español: «Serie SFE/SFD», «Tren Victoria-Temuco», «Tren Limache-Puerto», «Tren Nos-Estación Central» y «Tren Rancagua-Estación Central»; Diario Concepción (2024); El Llanquihue (2024 y 2025); Meganoticias (2025 y 2026); The Clinic (septiembre de 2026); BioBioChile; Mundo Marítimo (2015). Consultadas el 29 de diciembre de 2026.*
 
 > [!WARNING]
-> Las flotas cambian: llegan trenes nuevos y otros se mueven de servicio. Si ves un tren distinto al de la tabla, puede que la enciclopedia esté desactualizada. Avisa o edita esta página.
+> Las flotas cambian: llegan trenes nuevos y otros se mueven de servicio. Si ves un tren distinto al de la tabla, puede que esta tabla aún no lo refleje.
