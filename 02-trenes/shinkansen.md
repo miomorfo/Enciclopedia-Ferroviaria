@@ -37,7 +37,7 @@ Después vino la privatización de 1987 y cada compañía siguió a su manera:
 | **Variantes de otras compañías** | Cuando otra compañía compra un tren casi igual, le cambia la letra | **H5** (JR Hokkaido, gemelo del E5), **W7** (JR West, gemelo del E7) |
 
 > [!TIP]
-> **El número después del guion.** A veces una serie tiene «subseries» (*bandai*), que se reconocen por un número de miles: el **700-7000** es la versión «Rail Star» de JR West y el **N700S-8000** es la versión para Nagasaki de JR Kyushu. Es el mismo modelo con ajustes para otra línea.
+> **El número después del guion.** A veces una serie tiene «subseries» (*bandai*), que se reconocen por un número de miles: el **700-7000** es la versión «Rail Star» de JR West y el **N700S-8000** es la versión para Nagasaki de JR Kyushu. Es el mismo modelo con ajustes para otra línea. Más en [Series, formaciones y números](series-y-formaciones.md).
 
 ![Línea de tiempo de las series del Shinkansen, separadas en impares (oeste) y pares (este)](img/shinkansen-series.svg)
 *Dibujo propio de esta enciclopedia, dominio público.*

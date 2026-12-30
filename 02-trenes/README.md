@@ -19,7 +19,7 @@ Fichas de trenes reales: cómo son, qué tecnología llevan, dónde circulan y c
 
 ## Japón
 
-Portada de la sección: [Trenes de Japón](japon.md).
+Portada de la sección: [Trenes de Japón](japon.md). Para entender sus códigos, ver [Series, formaciones y números](series-y-formaciones.md).
 
 | Tren | Tipo | Línea | Desde |
 |---|---|---|---|

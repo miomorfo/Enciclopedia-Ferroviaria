@@ -11,7 +11,7 @@
 
 | Dato | Valor |
 |---|---|
-| **Tren** | Serie 500, subserie 7000, formación **V2** (8 coches) |
+| **Tren** | Serie 500, subserie 7000, formación **V2** (8 coches; ver [Series, formaciones y números](series-y-formaciones.md)) |
 | **Compañía** | JR West |
 | **Recorrido** | Shin-Osaka – Hakata (línea San'yō), un viaje de ida y vuelta al día, como tren Kodama (para en todas las estaciones) |
 | **En servicio con esta pintura** | 7 de noviembre de 2015 – 13 de mayo de 2018 |
@@ -83,7 +83,7 @@ El mismo tren de 8 coches, el **V2**, tuvo varias decoraciones especiales, una t
 
 | Período | Decoración |
 |---|---|
-| 2014 – 2015 | **Plarail Car**: el coche 1 era una sala de juegos con una gran maqueta de trenes de juguete |
+| 2014 – 2015 | **Plarail Car**: el coche 1 era una sala de juegos con una gran maqueta de **Plarail**, la famosa línea japonesa de trenes de juguete de Takara Tomy |
 | Nov. 2015 – 13 may. 2018 | **500 TYPE EVA** |
 | 30 jun. 2018 – 17 may. 2026 | **Hello Kitty Shinkansen**, en rosado y blanco; llevó cerca de un millón de pasajeros |
 
@@ -118,11 +118,11 @@ La serie 500 está terminando su vida útil:
 |---|---|
 | Kodama | Servicio del Shinkansen que para en todas las estaciones |
 | Nozomi | Servicio más rápido, con pocas paradas |
-| Formación V2 | El número de un tren concreto de la subserie 500-7000 |
+| Formación V2 | El código de un tren concreto de la subserie 500-7000 (ver [Series, formaciones y números](series-y-formaciones.md)) |
 | Subserie 7000 | Los 500 acortados a 8 coches para el servicio Kodama |
 
 ## Véase también
-[Shinkansen](shinkansen.md) · [Trenes de Japón](japon.md) · [Catenaria y pantógrafo](../03-partes/catenaria-y-pantografo.md) · [Serie E235](e235-yamanote.md)
+[Shinkansen](shinkansen.md) · [Series, formaciones y números](series-y-formaciones.md) · [Trenes de Japón](japon.md) · [Catenaria y pantógrafo](../03-partes/catenaria-y-pantografo.md) · [Serie E235](e235-yamanote.md)
 
 [← Volver a Trenes](README.md) · [Inicio](../README.md) · [Glosario](../glosario.md)
 
