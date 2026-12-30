@@ -120,6 +120,13 @@ Cada estación tiene un código **JY** que aparece en los letreros. La numeraci�
 *Andén de la Yamanote en Takanawa Gateway, de noche* · Imagen: SuFlyer, [CC0](https://creativecommons.org/publicdomain/zero/1.0/), vía [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Takanawa_Gateway_Station_Platform_Yamanote_Line_at_night.jpg).
 
 
+## Mapa: dónde corre el E235
+
+El E235 trabaja en dos zonas distintas. La versión verde da la vuelta al centro de Tokio por la **Yamanote**. La subserie 1000, azul y crema, hace viajes más largos por las líneas **Yokosuka** y **Sōbu rápida**: va desde **Kurihama**, en la península de Miura, pasando por Yokohama y Tokio, hasta **Chiba**, y sigue por otras líneas hasta **Kimitsu**, **Kazusa-Ichinomiya**, **Narutō**, el **aeropuerto de Narita** y **Kashima-Jingū**.
+
+![Mapa de las líneas donde corre el E235: la Yamanote en Tokio y las líneas Yokosuka y Sōbu entre Kurihama y Chiba](img/e235-recorridos.svg)
+*Dibujo propio de esta enciclopedia, dominio público. Contorno de Japón: Natural Earth (dominio público).*
+
 ## Los 11 coches
 
 En Japón, cada coche tiene un nombre en katakana que dice cómo es. Se lee así:

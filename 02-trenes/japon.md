@@ -7,6 +7,13 @@
 *Dos E235 de la línea Yamanote se cruzan entre Ebisu y Shibuya, en Tokio* · Imagen: MaedaAkihiko, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), vía [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Yamanote-Line-E235.jpg).
 
 
+## Dónde corren
+
+![Mapa de Japón con los trenes de esta enciclopedia: la red Shinkansen, el recorrido del 500 TYPE EVA, el E235 en Tokio y el Resort Yamadori en Gunma](img/japon-trenes-mapa.svg)
+*Dibujo propio de esta enciclopedia, dominio público. Contorno de Japón: Natural Earth (dominio público).*
+
+Cada artículo tiene además su propio mapa detallado: el [Shinkansen](shinkansen.md#el-mapa-que-series-corren-por-cada-linea) con todas sus líneas, el [500 TYPE EVA](500-type-eva.md#su-recorrido-y-su-horario) por la línea San'yō, el [E235](e235-yamanote.md#mapa-donde-corre-el-e235) en Tokio y el [Resort Yamadori](resort-yamadori.md#sus-viajes) en Gunma.
+
 ## Artículos
 
 <div class="grid cards" markdown>

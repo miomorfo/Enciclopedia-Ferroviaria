@@ -83,6 +83,11 @@ Por fuera iba pintado en dos colores: arriba un **morado uva** oscuro y abajo un
 | Rápidos **Tanigawadake Loop** y **Tanigawadake Mogura** | Ōmiya – Echigo-Yuzawa, por el monte Tanigawa | Veranos, hasta 2022 |
 | Variantes y especiales | *Hachiōji Yamadori*, *Shimōsa Yamadori*, trenes a festivales como la floración de glicinas de Ashikaga, viajes de grupo | 2011 – 2022 |
 
+Casi todos sus viajes partían de **Ōmiya**, en las afueras de Tokio, o de **Takasaki**, en Gunma. El recorrido más común subía por la línea Takasaki hasta **Shibukawa** y tomaba la línea **Agatsuma**, entre montañas, hasta **Naganohara-Kusatsuguchi**, la estación más cercana a las termas de Kusatsu. En el camino paraba un rato en **Nakanojō** para que los pasajeros pasearan y volvieran a subir.
+
+![Mapa de los recorridos del Resort Yamadori: Ōmiya – Naganohara-Kusatsuguchi y sus viajes a Echigo-Yuzawa, Ashikaga, Nikkō, Kuroiso y Yokokawa](img/resort-yamadori-recorridos.svg)
+*Dibujo propio de esta enciclopedia, dominio público. Contorno de Japón: Natural Earth (dominio público).*
+
 ![Saliendo del túnel Tarusawa, en la línea Agatsuma, en julio de 2011](https://commons.wikimedia.org/wiki/Special:FilePath/Tarusawa-Tunnel-Resort-Yamadori_110710.jpg?width=1000)
 *Saliendo del túnel Tarusawa, en la línea Agatsuma, en julio de 2011* · Imagen: Rsa, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0), vía [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tarusawa-Tunnel-Resort-Yamadori_110710.jpg).
 

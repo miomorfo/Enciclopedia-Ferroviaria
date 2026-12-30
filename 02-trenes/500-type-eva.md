@@ -68,7 +68,12 @@ La forma del 500 también ayudó. Su nariz larga y su cuerpo tubular encajaron c
 
 ## Su recorrido y su horario
 
-Hacía un solo viaje de ida y vuelta al día por toda la línea San'yō:
+Hacía un solo viaje de ida y vuelta al día por toda la línea San'yō, de Shin-Osaka a Hakata, parando en sus 19 estaciones:
+
+![Mapa del recorrido del 500 TYPE EVA por la línea San'yō, de Shin-Osaka a Hakata](img/500-eva-recorrido.svg)
+*Dibujo propio de esta enciclopedia, dominio público. Contorno de Japón: Natural Earth (dominio público).*
+
+El recorrido va de Osaka a Fukuoka. Pasa por las prefecturas de Hyōgo (Kobe y Himeji, con su famoso castillo), Okayama, Hiroshima y Yamaguchi, donde nació Hideaki Anno. Entre Shin-Shimonoseki y Kokura cruza por un túnel bajo el estrecho de Kanmon hacia la isla de Kyūshū, y termina en Hakata, la estación central de Fukuoka. Para ubicarlo en toda la red, ver el [mapa del Shinkansen](shinkansen.md#el-mapa-que-series-corren-por-cada-linea).
 
 | Tren | Recorrido | Horario aproximado |
 |---|---|---|
