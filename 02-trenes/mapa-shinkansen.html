@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mapa interactivo del Shinkansen</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<style>
+  :root { --tinta:#1f2937; --suave:#5b6472; --borde:#e2e8f0; --fondo:#f8fafc; }
+  * { box-sizing:border-box; }
+  html, body { margin:0; height:100%; font-family: Roboto, "Helvetica Neue", Arial, sans-serif; color:var(--tinta); }
+  #app { display:flex; height:100%; }
+  #lado { width:330px; flex:none; overflow-y:auto; border-right:1px solid var(--borde); background:#fff; }
+  #mapa { flex:1; }
+  header { padding:14px 16px 8px; }
+  header h1 { font-size:18px; margin:0 0 4px; }
+  header p { margin:0; font-size:12.5px; color:var(--suave); line-height:1.4; }
+  button.srv { display:flex; align-items:center; gap:10px; width:100%; text-align:left; border:0; background:none; padding:8px 16px; font:inherit; font-size:14px; color:inherit; cursor:pointer; }
+  button.srv:hover { background:var(--fondo); }
+  button.srv.on { background:#eef2ff; font-weight:700; }
+  .sw { width:26px; height:6px; border-radius:3px; flex:none; }
+  .sw.fut { background:repeating-linear-gradient(90deg,var(--c) 0 6px,transparent 6px 10px)!important; }
+  #ficha { margin:10px 12px 16px; padding:12px 14px; border:1px solid var(--borde); border-radius:10px; background:var(--fondo); font-size:13.5px; line-height:1.45; }
+  #ficha h2 { font-size:15.5px; margin:0 0 6px; }
+  #ficha .dato { margin:2px 0; }
+  #ficha ol { margin:8px 0 0; padding-left:22px; columns:2; column-gap:18px; font-size:12.5px; }
+  .pie { font-size:11.5px; color:var(--suave); padding:0 16px 16px; line-height:1.4; }
+  @media (max-width:760px) { #app { flex-direction:column-reverse; } #lado { width:100%; height:48%; border-right:0; border-top:1px solid var(--borde); } #ficha ol { columns:1; } }
+</style>
+</head>
+<body>
+<div id="app">
+  <aside id="lado">
+    <header><h1>Shinkansen: líneas y trenes</h1><p>Toca una línea en la lista o en el mapa para ver qué compañía la opera y qué series corren por ella.</p></header>
+    <div id="ficha">Elige una línea para ver su ficha.</div>
+    <div id="lista"></div>
+    <p class="pie">Trazado simplificado entre las estaciones principales. Datos de diciembre de 2026. Mapa base © colaboradores de OpenStreetMap.</p>
+  </aside>
+  <div id="mapa"></div>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script>
+const LINES = [{"id": "tokaido", "n": "Tōkaidō", "op": "JR Central", "year": 1964, "km": 515, "series": "N700A, N700S", "trenes": "Nozomi, Hikari, Kodama", "note": "La línea más usada del mundo: hasta 17 Nozomi por hora en cada sentido.", "future": false, "mini": false, "segs": [{"c": "#f08300", "pts": [[35.681, 139.767], [35.628, 139.74], [35.507, 139.617], [35.256, 139.155], [35.104, 139.078], [35.126, 138.911], [34.972, 138.389], [34.704, 137.735], [34.763, 137.382], [35.171, 136.881], [35.316, 136.692], [35.314, 136.29], [34.986, 135.759], [34.733, 135.5]]}], "st": [["Tokio", 35.681, 139.767], ["Shinagawa", 35.628, 139.74], ["Shin-Yokohama", 35.507, 139.617], ["Odawara", 35.256, 139.155], ["Atami", 35.104, 139.078], ["Mishima", 35.126, 138.911], ["Shizuoka", 34.972, 138.389], ["Hamamatsu", 34.704, 137.735], ["Toyohashi", 34.763, 137.382], ["Nagoya", 35.171, 136.881], ["Gifu-Hashima", 35.316, 136.692], ["Maibara", 35.314, 136.29], ["Kioto", 34.986, 135.759], ["Shin-Osaka", 34.733, 135.5]]}, {"id": "sanyo", "n": "San'yō", "op": "JR West", "year": 1972, "km": 554, "series": "N700, N700A, N700S, 700 «Rail Star», 500", "trenes": "Nozomi, Mizuho, Sakura, Hikari, Kodama", "note": "El 500 deja el servicio regular el 13 de enero de 2027.", "future": false, "mini": false, "segs": [{"c": "#1d5fbf", "pts": [[34.733, 135.5], [34.706, 135.196], [34.827, 134.691], [34.666, 133.918], [34.489, 133.362], [34.398, 132.476], [34.052, 131.806], [34.094, 131.396], [33.887, 130.882], [33.59, 130.421]]}], "st": [["Shin-Osaka", 34.733, 135.5], ["Shin-Kobe", 34.706, 135.196], ["Himeji", 34.827, 134.691], ["Okayama", 34.666, 133.918], ["Fukuyama", 34.489, 133.362], ["Hiroshima", 34.398, 132.476], ["Tokuyama", 34.052, 131.806], ["Shin-Yamaguchi", 34.094, 131.396], ["Kokura", 33.887, 130.882], ["Hakata", 33.59, 130.421]]}, {"id": "kyushu", "n": "Kyūshū", "op": "JR Kyushu", "year": 2004, "km": 257, "series": "800, N700 (7000/8000)", "trenes": "Mizuho, Sakura, Tsubame", "note": "Muchos trenes siguen directo a Osaka por la San'yō.", "future": false, "mini": false, "segs": [{"c": "#d7263d", "pts": [[33.59, 130.421], [33.32, 130.502], [32.79, 130.689], [32.226, 130.413], [31.816, 130.297], [31.584, 130.541]]}], "st": [["Hakata", 33.59, 130.421], ["Kurume", 33.32, 130.502], ["Kumamoto", 32.79, 130.689], ["Shin-Minamata", 32.226, 130.413], ["Sendai (Kagoshima)", 31.816, 130.297], ["Kagoshima-Chuo", 31.584, 130.541]]}, {"id": "nishikyushu", "n": "Nishi-Kyūshū", "op": "JR Kyushu", "year": 2022, "km": 66, "series": "N700S (8000) «Kamome»", "trenes": "Kamome", "note": "Línea aislada: de Hakata a Takeo-Onsen se va en tren expreso normal.", "future": false, "mini": false, "segs": [{"c": "#d7263d", "pts": [[33.193, 130.02], [33.101, 129.999], [32.928, 129.952], [32.842, 130.051], [32.752, 129.87]]}], "st": [["Takeo-Onsen", 33.193, 130.02], ["Ureshino-Onsen", 33.101, 129.999], ["Shin-Omura", 32.928, 129.952], ["Isahaya", 32.842, 130.051], ["Nagasaki", 32.752, 129.87]]}, {"id": "tohoku", "n": "Tōhoku", "op": "JR East", "year": 1982, "km": 675, "series": "E5, H5, E2 (pocos), E6 y E8 enganchados", "trenes": "Hayabusa, Hayate, Yamabiko, Nasuno", "note": "Hasta 320 km/h entre Utsunomiya y Morioka.", "future": false, "mini": false, "segs": [{"c": "#1f9d55", "pts": [[35.681, 139.767], [35.713, 139.777], [35.906, 139.624], [36.559, 139.899], [36.951, 140.023], [37.398, 140.389], [37.754, 140.459], [38.26, 140.882], [38.927, 141.137], [39.702, 141.137], [40.509, 141.463], [40.828, 140.693]]}], "st": [["Tokio", 35.681, 139.767], ["Ueno", 35.713, 139.777], ["Omiya", 35.906, 139.624], ["Utsunomiya", 36.559, 139.899], ["Nasushiobara", 36.951, 140.023], ["Koriyama", 37.398, 140.389], ["Fukushima", 37.754, 140.459], ["Sendai", 38.26, 140.882], ["Ichinoseki", 38.927, 141.137], ["Morioka", 39.702, 141.137], ["Hachinohe", 40.509, 141.463], ["Shin-Aomori", 40.828, 140.693]]}, {"id": "hokkaido", "n": "Hokkaidō", "op": "JR Hokkaido", "year": 2016, "km": 149, "series": "H5, E5", "trenes": "Hayabusa", "note": "Cruza bajo el mar por el túnel Seikan (53,85 km).", "future": false, "mini": false, "segs": [{"c": "#62b8a6", "pts": [[40.828, 140.693], [41.146, 140.513], [41.676, 140.437], [41.905, 140.649]]}], "st": [["Shin-Aomori", 40.828, 140.693], ["Okutsugaru-Imabetsu", 41.146, 140.513], ["Kikonai", 41.676, 140.437], ["Shin-Hakodate-Hokuto", 41.905, 140.649]]}, {"id": "sapporo", "n": "Hokkaidō (en obras, a Sapporo)", "op": "JR Hokkaido", "year": null, "km": 212, "series": "—", "trenes": "—", "note": "Atrasada: se espera para fines de la década de 2030.", "future": true, "mini": false, "segs": [{"c": "#62b8a6", "pts": [[41.905, 140.649], [42.513, 140.376], [42.902, 140.759], [43.13, 140.95], [43.069, 141.351]]}], "st": [["Shin-Hakodate-Hokuto", 41.905, 140.649], ["Oshamambe", 42.513, 140.376], ["Kutchan", 42.902, 140.759], ["Shin-Otaru", 43.13, 140.95], ["Sapporo", 43.069, 141.351]]}, {"id": "akita", "n": "Akita (mini-Shinkansen)", "op": "JR East", "year": 1997, "km": 127, "series": "E6", "trenes": "Komachi", "note": "Vía antigua ensanchada: el tren va a 130 km/h por aquí y a 320 km/h en la Tōhoku.", "future": false, "mini": true, "segs": [{"c": "#1f9d55", "pts": [[39.702, 141.137], [39.701, 140.722], [39.454, 140.478], [39.717, 140.123]]}], "st": [["Morioka", 39.702, 141.137], ["Tazawako", 39.701, 140.722], ["Omagari", 39.454, 140.478], ["Akita", 39.717, 140.123]]}, {"id": "yamagata", "n": "Yamagata (mini-Shinkansen)", "op": "JR East", "year": 1992, "km": 149, "series": "E8", "trenes": "Tsubasa", "note": "El primer mini-Shinkansen. Desde 2026 solo corren E8.", "future": false, "mini": true, "segs": [{"c": "#1f9d55", "pts": [[37.754, 140.459], [37.911, 140.13], [38.248, 140.327], [38.763, 140.304]]}], "st": [["Fukushima", 37.754, 140.459], ["Yonezawa", 37.911, 140.13], ["Yamagata", 38.248, 140.327], ["Shinjo", 38.763, 140.304]]}, {"id": "joetsu", "n": "Jōetsu", "op": "JR East", "year": 1982, "km": 270, "series": "E7", "trenes": "Toki, Tanigawa", "note": "Cruza las montañas con túneles largos; en invierno nieva mucho.", "future": false, "mini": false, "segs": [{"c": "#1f9d55", "pts": [[35.906, 139.624], [36.322, 139.012], [36.936, 138.81], [37.448, 138.851], [37.912, 139.061]]}], "st": [["Omiya", 35.906, 139.624], ["Takasaki", 36.322, 139.012], ["Echigo-Yuzawa", 36.936, 138.81], ["Nagaoka", 37.448, 138.851], ["Niigata", 37.912, 139.061]]}, {"id": "hokuriku", "n": "Hokuriku", "op": "JR East y JR West", "year": 1997, "km": 470, "series": "E7, W7", "trenes": "Kagayaki, Hakutaka, Tsurugi, Asama", "note": "JR East hasta Jōetsu-Myōkō, JR West desde ahí. Llega a Tsuruga desde marzo de 2024.", "future": false, "mini": false, "segs": [{"c": "#1f9d55", "pts": [[36.322, 139.012], [36.343, 138.636], [36.643, 138.188], [37.09, 138.249]]}, {"c": "#1d5fbf", "pts": [[37.09, 138.249], [36.701, 137.212], [36.578, 136.648], [36.062, 136.224], [35.645, 136.076]]}], "st": [["Takasaki", 36.322, 139.012], ["Karuizawa", 36.343, 138.636], ["Nagano", 36.643, 138.188], ["Joetsu-Myoko", 37.09, 138.249], ["Toyama", 36.701, 137.212], ["Kanazawa", 36.578, 136.648], ["Fukui", 36.062, 136.224], ["Tsuruga", 35.645, 136.076]]}, {"id": "chuo", "n": "Chūō Shinkansen (maglev, en obras)", "op": "JR Central", "year": null, "km": 286, "series": "L0 (levitación magnética)", "trenes": "—", "note": "Tren de levitación magnética a 500 km/h. Su apertura se atrasó a 2034 o después.", "future": true, "mini": false, "segs": [{"c": "#f08300", "pts": [[35.628, 139.74], [35.6, 138.57], [35.5, 137.85], [35.49, 137.5], [35.171, 136.881]]}], "st": [["Shinagawa", 35.628, 139.74], ["Kofu (Chuo)", 35.6, 138.57], ["Iida (Chuo)", 35.5, 137.85], ["Nakatsugawa (Chuo)", 35.49, 137.5], ["Nagoya", 35.171, 136.881]]}];
+const map = L.map('mapa', {zoomSnap:0.5}).setView([37.2, 137.5], 5.5);
+L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {maxZoom:12, attribution:'© OpenStreetMap'}).addTo(map);
+const capas = {}, botones = {};
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+LINES.forEach(l => {
+  const g = L.layerGroup();
+  l.segs.forEach(s => {
+    L.polyline(s.pts, {color:'#fff', weight:(l.mini?6:9), opacity:.9}).addTo(g);
+    L.polyline(s.pts, {color:s.c, weight:(l.mini?3.5:6), dashArray:l.future?'8 8':null}).on('click', () => elegir(l.id)).addTo(g);
+  });
+  l.st.forEach(([n, la, lo]) => L.circleMarker([la, lo], {radius:4, color:'#1f2937', weight:1.5, fillColor:'#fff', fillOpacity:1}).bindTooltip(n).addTo(g));
+  g.addTo(map); capas[l.id] = g;
+  const b = document.createElement('button'); b.className = 'srv';
+  b.innerHTML = `<span class="sw${l.future?' fut':''}" style="--c:${l.segs[0].c};background:${l.segs[0].c}"></span>${esc(l.n)}`;
+  b.onclick = () => elegir(l.id); document.getElementById('lista').appendChild(b); botones[l.id] = b;
+});
+function elegir(id) {
+  const l = LINES.find(x => x.id === id);
+  Object.values(botones).forEach(b => b.classList.remove('on')); botones[id].classList.add('on');
+  document.getElementById('ficha').innerHTML = `<h2>${esc(l.n)}</h2>
+    <div class="dato"><b>Compañía:</b> ${esc(l.op)}</div>
+    <div class="dato"><b>Abrió:</b> ${l.year ? l.year : 'en construcción'} · <b>Largo:</b> ~${l.km} km</div>
+    <div class="dato"><b>Series:</b> ${esc(l.series)}</div>
+    <div class="dato"><b>Trenes:</b> ${esc(l.trenes)}</div>
+    <div class="dato" style="margin-top:6px">${esc(l.note)}</div>
+    <ol>${l.st.map(s => '<li>' + esc(s[0]) + '</li>').join('')}</ol>`;
+  const b = L.latLngBounds(l.st.map(s => [s[1], s[2]])); map.fitBounds(b.pad(0.3));
+}
+</script>
+</body>
+</html>

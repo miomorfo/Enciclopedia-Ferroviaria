@@ -22,7 +22,7 @@ Fichas de trenes reales: cómo son, qué tecnología llevan, dónde circulan y c
 | Tren | Tipo | Línea | Desde |
 |---|---|---|---|
 | [Serie E235](e235-yamanote.md) | Automotor eléctrico de cercanías | Yamanote (Tokio) y Yokosuka/Sōbu | 2015 |
-| [Shinkansen](shinkansen.md) | Red de alta velocidad (automotores eléctricos) | De Hokkaido a Kyushu | 1964 |
+| [Shinkansen](shinkansen.md) | Red de alta velocidad: generaciones, números pares e impares y mapa de series | De Hokkaido a Kyushu | 1964 |
 | [Resort Yamadori](resort-yamadori.md) | Tren de excursión (Joyful Train), serie 485 | Tokio – Gunma | 2011–2022 |
 
 ## Próximas fichas
