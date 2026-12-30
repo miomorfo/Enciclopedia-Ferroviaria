@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 640" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="24" y="38" font-size="22" font-weight="800" fill="#1f2937">Del modelo al coche: los cuatro niveles</text>
+<text x="24" y="62" font-size="14" fill="#5b6472">Ejemplo: el tren que fue el 500 TYPE EVA</text>
+<rect x="24" y="90" width="952" height="470" rx="14" fill="#1d4ed8" fill-opacity=".06" stroke="#1d4ed8" stroke-width="2"/>
+<text x="40" y="118" font-size="13" font-weight="800" fill="#1d4ed8" letter-spacing="1">SERIE</text>
+<text x="144" y="120" font-size="24" font-weight="800" fill="#1f2937">500</text>
+<text x="234" y="119" font-size="14" fill="#374151">El modelo de tren. Todos los 500 comparten diseño.</text>
+<rect x="52" y="150" width="896" height="410" rx="14" fill="#7c3aed" fill-opacity=".06" stroke="#7c3aed" stroke-width="2"/>
+<text x="68" y="178" font-size="13" font-weight="800" fill="#7c3aed" letter-spacing="1">SUBSERIE</text>
+<text x="172" y="180" font-size="24" font-weight="800" fill="#1f2937">7000</text>
+<text x="262" y="179" font-size="14" fill="#374151">Una versión de la serie: los 500 acortados a 8 coches.</text>
+<rect x="80" y="210" width="840" height="350" rx="14" fill="#059669" fill-opacity=".06" stroke="#059669" stroke-width="2"/>
+<text x="96" y="238" font-size="13" font-weight="800" fill="#059669" letter-spacing="1">FORMACIÓN</text>
+<text x="200" y="240" font-size="24" font-weight="800" fill="#1f2937">V2</text>
+<text x="290" y="239" font-size="14" fill="#374151">Un tren completo concreto, con sus coches siempre juntos.</text>
+<path d="M218,270 L170,270 C142,272 130,294 126,308 L218,308 Z" fill="#f59e0b" stroke="#374151" stroke-width="1.4"/>
+<text x="182.0" y="295" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2937">1</text>
+<rect x="222" y="270" width="88" height="38" rx="5" fill="#e5e7eb" stroke="#374151" stroke-width="1.4"/>
+<text x="266.0" y="295" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2937">2</text>
+<rect x="314" y="270" width="88" height="38" rx="5" fill="#e5e7eb" stroke="#374151" stroke-width="1.4"/>
+<text x="358.0" y="295" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2937">3</text>
+<rect x="406" y="270" width="88" height="38" rx="5" fill="#e5e7eb" stroke="#374151" stroke-width="1.4"/>
+<text x="450.0" y="295" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2937">4</text>
+<rect x="498" y="270" width="88" height="38" rx="5" fill="#e5e7eb" stroke="#374151" stroke-width="1.4"/>
+<text x="542.0" y="295" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2937">5</text>
+<rect x="590" y="270" width="88" height="38" rx="5" fill="#e5e7eb" stroke="#374151" stroke-width="1.4"/>
+<text x="634.0" y="295" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2937">6</text>
+<rect x="682" y="270" width="88" height="38" rx="5" fill="#e5e7eb" stroke="#374151" stroke-width="1.4"/>
+<text x="726.0" y="295" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2937">7</text>
+<path d="M774,270 L822,270 C850,272 862,294 866,308 L774,308 Z" fill="#e5e7eb" stroke="#374151" stroke-width="1.4"/>
+<text x="810.0" y="295" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2937">8</text>
+<text x="130" y="330" font-size="12.5" fill="#4b5563">Coches 1 a 8: el número de coche dice en qué posición del tren va (el que ves en el andén).</text>
+<rect x="108" y="350" width="784" height="196" rx="14" fill="#f59e0b" fill-opacity=".07" stroke="#d97706" stroke-width="2"/>
+<text x="124" y="378" font-size="13" font-weight="800" fill="#b45309" letter-spacing="1">COCHE</text>
+<text x="124" y="400" font-size="14" fill="#374151">Cada coche tiene su propio número, pintado en el costado. El coche 1 del V2 es:</text>
+<rect x="326" y="416" width="40" height="54" rx="8" fill="#1d4ed8" fill-opacity=".12" stroke="#1d4ed8" stroke-width="2"/>
+<text x="346" y="458" text-anchor="middle" font-size="40" font-weight="800" fill="#1d4ed8">5</text>
+<rect x="370" y="416" width="40" height="54" rx="8" fill="#0f766e" fill-opacity=".12" stroke="#0f766e" stroke-width="2"/>
+<text x="390" y="458" text-anchor="middle" font-size="40" font-weight="800" fill="#0f766e">2</text>
+<rect x="414" y="416" width="40" height="54" rx="8" fill="#b45309" fill-opacity=".12" stroke="#b45309" stroke-width="2"/>
+<text x="434" y="458" text-anchor="middle" font-size="40" font-weight="800" fill="#b45309">1</text>
+<text x="478" y="458" text-anchor="middle" font-size="40" font-weight="800" fill="#374151">-</text>
+<rect x="484" y="416" width="40" height="54" rx="8" fill="#7c3aed" fill-opacity=".12" stroke="#7c3aed" stroke-width="2"/>
+<text x="504" y="458" text-anchor="middle" font-size="40" font-weight="800" fill="#7c3aed">7</text>
+<rect x="528" y="416" width="40" height="54" rx="8" fill="#7c3aed" fill-opacity=".12" stroke="#7c3aed" stroke-width="2"/>
+<text x="548" y="458" text-anchor="middle" font-size="40" font-weight="800" fill="#7c3aed">0</text>
+<rect x="572" y="416" width="40" height="54" rx="8" fill="#7c3aed" fill-opacity=".12" stroke="#7c3aed" stroke-width="2"/>
+<text x="592" y="458" text-anchor="middle" font-size="40" font-weight="800" fill="#7c3aed">0</text>
+<rect x="616" y="416" width="40" height="54" rx="8" fill="#be123c" fill-opacity=".12" stroke="#be123c" stroke-width="2"/>
+<text x="636" y="458" text-anchor="middle" font-size="40" font-weight="800" fill="#be123c">2</text>
+<text x="170" y="492" font-size="13.5" font-weight="800" fill="#1d4ed8">5</text>
+<text x="214" y="492" font-size="13.5" fill="#374151">→ serie 500</text>
+<text x="170" y="513" font-size="13.5" font-weight="800" fill="#0f766e">2</text>
+<text x="214" y="513" font-size="13.5" fill="#374151">→ coche normal (1 = primera clase)</text>
+<text x="170" y="534" font-size="13.5" font-weight="800" fill="#b45309">1</text>
+<text x="214" y="534" font-size="13.5" fill="#374151">→ coche con cabina y motor</text>
+<text x="530" y="492" font-size="13.5" font-weight="800" fill="#7c3aed">7000</text>
+<text x="574" y="492" font-size="13.5" fill="#374151">→ subserie 7000</text>
+<text x="530" y="513" font-size="13.5" font-weight="800" fill="#be123c">2</text>
+<text x="574" y="513" font-size="13.5" fill="#374151">→ n.º 2 de ese tipo de coche</text>
+<text x="984" y="626" text-anchor="end" font-size="12" fill="#6b7280">Dibujo propio de la Enciclopedia Ferroviaria · dominio público</text>
+</svg>
