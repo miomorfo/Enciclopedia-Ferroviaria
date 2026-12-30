@@ -15,7 +15,7 @@ hide:
 [Trenes de Japón](02-trenes/japon.md){ .md-button }
 
 <div class="cifras">
-<span><b>30</b> artículos</span>
+<span><b>32</b> artículos</span>
 <span><b>6</b> capítulos</span>
 <span><b>+190</b> imágenes</span>
 </div>
@@ -36,7 +36,7 @@ hide:
 
     **[Japón](02-trenes/japon.md)**
 
-    El Shinkansen y sus generaciones, el E235 de la línea Yamanote en Tokio y el tren de paseo Resort Yamadori.
+    El Shinkansen y sus generaciones, el 500 pintado como Evangelion, el E235 de la línea Yamanote en Tokio y el tren de paseo Resort Yamadori.
 
 </div>
 
