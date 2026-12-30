@@ -10,3 +10,16 @@
 .md-typeset img{display:block;margin:1rem auto .4rem;border-radius:6px;max-width:100%}
 /* Tarjetas de la portada */
 .md-typeset .grid.cards img{height:150px;width:100%;object-fit:cover;margin:0 0 .6rem;border-radius:6px;background:#fff}
+/* Portada */
+.md-typeset .portada{padding:2.2rem 1.8rem 1.6rem;margin:0 0 2rem;border-radius:14px;background:linear-gradient(135deg,#1b5e20 0%,#2e7d32 55%,#558b2f 100%);color:#fff}
+.md-typeset .portada h1{color:#fff;margin:0 0 .5rem;font-weight:800;font-size:2.4em}
+.md-typeset .portada .lema{font-size:1.1em;max-width:40rem;margin:0 0 1.2rem;color:#f1f8e9}
+.md-typeset .portada .md-button{color:#fff;border-color:rgba(255,255,255,.8);margin:0 .4rem .4rem 0}
+.md-typeset .portada .md-button--primary{background:#ffb300;border-color:#ffb300;color:#1f2937}
+.md-typeset .portada .cifras{display:flex;flex-wrap:wrap;gap:.4rem 1.8rem;margin-top:1rem;font-size:.95em;color:#e8f5e9}
+.md-typeset .portada .cifras b{font-size:1.35em;color:#fff;margin-right:.2rem}
+.md-typeset .destacado{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:1.4rem;align-items:center;padding:1rem;border:1px solid var(--md-default-fg-color--lightest);border-radius:12px}
+.md-typeset .destacado img{margin:0;width:100%;aspect-ratio:3/2;object-fit:cover}
+.md-typeset .destacado h3{margin-top:0}
+@media (max-width:760px){.md-typeset .destacado{grid-template-columns:1fr}}
+.md-typeset .pie-portada{margin-top:2rem;font-size:.8em;color:var(--md-default-fg-color--light)}
