@@ -44,7 +44,7 @@ El servicio se llama **Tren Araucanía** (hasta 2021, "Regional Victoria–Temuc
 | **Temuco – Pitrufquén**, pasando por Freire | 29,6 km | Junio de 2023 |
 
 ![Diagrama del recorrido del Tren Araucanía, de Victoria a Pitrufquén pasando por Temuco](img/tren-araucania.svg)
-*Diagrama esquemático del recorrido (no está a escala) · Dibujo propio de esta enciclopedia, dominio público. Si encuentras un error, edita `02-trenes/img/tren-araucania.svg`.*
+*Diagrama esquemático del recorrido (no está a escala) · Dibujo propio de esta enciclopedia, dominio público.*
 
 Entre Victoria y Temuco el tren se detiene en **Victoria, Púa, Perquenco, Quillem, Lautaro, Lautaro Centro, Pillanlelbún, Cajón y Temuco**. Cajón, que acerca a Vilcún, volvió a tener parada en diciembre de 2023. Al sur de Temuco, el tren cruza el río Cautín hacia **Padre Las Casas** y sigue por **Freire** hasta **Pitrufquén**. En 2024 EFE anunció además una parada en **Quepe**; revisa el horario vigente para confirmar dónde se detiene cada salida.
 
