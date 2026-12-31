@@ -103,6 +103,25 @@ JR East probó desde 2019 el tren experimental **ALFA-X** buscando los 360 km/h.
 *El tren experimental ALFA-X (serie E956), base técnica del futuro E10* · Imagen: Samson Ng, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), vía [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Class_E956_ALFA-X_Shinkansen_EMU.jpg).
 
 
+## Frentes y perfiles comparados
+
+Estos dibujos ponen los Shinkansen uno al lado del otro y **a la misma escala**, para comparar su forma. De perfil se ve lo más importante: la **nariz** se fue alargando con cada generación. La del Serie 0 medía unos 3,9 m y la del E5 llega a 15 m, más de la mitad de su primer coche. No se alarga solo para ir más rápido. Al entrar a un túnel, un tren a alta velocidad empuja el aire como un pistón, y en la salida puede producirse un estampido. Una nariz larga y afilada reparte ese empujón y lo suaviza.
+
+![Perfiles comparados de los Shinkansen a la misma escala, desde la Serie 0 hasta el E7](img/shinkansen-perfiles.svg)
+*Dibujo propio de esta enciclopedia, esquemático y aproximado. Dominio público.*
+
+![Frentes comparados de los Shinkansen a la misma escala](img/shinkansen-frentes.svg)
+*Dibujo propio de esta enciclopedia, esquemático y aproximado. Dominio público.*
+
+Algunas pistas para leerlos:
+
+- **Serie 0 y Serie 200** comparten la misma «bala» redonda. Cambia el color: azul en el Tōkaidō y verde en el Tōhoku.
+- **El 700, el 800 y el Doctor Yellow** tienen el «pico de pato», una nariz baja y plana que sube de golpe hacia la cabina.
+- **El N700 y el N700S** tienen el «doble ala», con el parabrisas en forma de ojos.
+- **El 500, el E5, el H5 y el E6** llevan la cabina como la de un avión de combate, una cúpula pequeña al final de una nariz muy larga.
+- **Los E1 y E4 «Max»** son más altos porque tienen dos pisos.
+- **El E6** es más angosto porque es un minishinkansen, que también corre por vías antiguas.
+
 ## El mapa: qué series corren por cada línea
 
 En el mapa, el **halo verde** marca las líneas del lado **par** (trenes 200, 400 y después los «E») y el **halo naranja** las del lado **impar** (0, 100, 300, 500, 700, 800, N700). La frontera es la **estación de Tokio**: de ahí salen las líneas hacia el oeste por un lado y hacia el norte por el otro, y **ningún tren pasa directo de una mitad a la otra**.
