@@ -45,16 +45,10 @@ Visto desde arriba, el hilo de contacto **no va justo sobre el centro de la vía
 
 ## El pantógrafo
 
-Es el brazo articulado que va en el techo del tren. Un resorte o un cilindro de aire lo empuja hacia arriba con una fuerza pareja, para que siga al hilo aunque cambie de altura. Arriba lleva el **frotador**, unas tiras de **carbón** que rozan el cobre: el carbón conduce bien la electricidad, se gasta parejo y no daña el hilo.
+Es el brazo articulado que va en el techo del tren. Un resorte o un cilindro de aire lo empuja hacia arriba con una fuerza pareja, para que siga al hilo aunque cambie de altura. Arriba lleva el **frotador**, unas tiras de carbón o metal que rozan el cobre. Hubo muchas formas: la pértiga, el arco, el rombo y el de un brazo que usan casi todos los trenes nuevos.
 
-Hay dos formas principales:
-
-- **De diamante (o de rombo):** la forma clásica, con dos brazos cruzados.
-- **De un brazo:** la forma moderna, en «Z», más liviana y más silenciosa a alta velocidad. Es la que usan casi todos los trenes nuevos.
-
-![Pantógrafo de un brazo en el techo de un tren de Tokio](https://commons.wikimedia.org/wiki/Special:FilePath/A_single_arm_pantograph_on_Keio_7000.JPG?width=1000)
-*Pantógrafo de un brazo en el techo de un tren de Tokio* · Imagen: Hahifuheho, [CC0](https://creativecommons.org/publicdomain/zero/1.0/), vía [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:A_single_arm_pantograph_on_Keio_7000.JPG).
-
+> [!TIP]
+> Los tipos de pantógrafo, sus partes y cómo el Shinkansen pasó de 8 pantógrafos a 2 están en el artículo **[Pantógrafos](pantografos.md)**.
 
 ## El tercer riel
 
@@ -101,7 +95,7 @@ Las líneas electrificadas de EFE usan **3.000 volts de corriente continua**. Ba
 | Tercer riel | Riel con corriente al costado de la vía, típico de los metros |
 
 ## Véase también
-[Frenos](frenos.md) · [Tipos de trenes](../02-trenes/tipos-de-trenes.md) · [Shinkansen](../02-trenes/shinkansen.md) · [Serie E235](../02-trenes/e235-yamanote.md)
+[Pantógrafos](pantografos.md) · [Frenos](frenos.md) · [Tipos de trenes](../02-trenes/tipos-de-trenes.md) · [Shinkansen](../02-trenes/shinkansen.md) · [Serie E235](../02-trenes/e235-yamanote.md)
 
 [← Volver a Partes del tren](README.md) · [Inicio](../README.md) · [Glosario](../glosario.md)
 

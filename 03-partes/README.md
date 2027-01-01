@@ -14,5 +14,6 @@ Cómo están hechos los trenes por dentro y por fuera: las piezas que los unen, 
 | [Ruedas y bogies](ruedas-y-bogies.md) | Por qué las ruedas son cónicas, cómo el tren dobla solo y los tipos de bogie | Escrito |
 | [Frenos](frenos.md) | El freno de aire, zapatas, discos y por qué un tren cortado frena solo | Escrito |
 | [Catenaria y pantógrafo](catenaria-y-pantografo.md) | Cómo los trenes eléctricos toman la corriente, el zigzag y el tercer riel | Escrito |
+| [Pantógrafos](pantografos.md) | De la pértiga al brazo único, y cómo el Shinkansen pasó de 8 pantógrafos a 2 | Escrito |
 
 [← Inicio](../README.md)
