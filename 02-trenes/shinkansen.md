@@ -240,7 +240,7 @@ Durante décadas, un Shinkansen **amarillo** midió a toda velocidad la vía, la
 | Maglev | Tren de levitación magnética |
 
 ## Véase también
-[500 TYPE EVA](500-type-eva.md) · [Resort Yamadori](resort-yamadori.md) · [Serie E235](e235-yamanote.md) · [Tipos de trenes](tipos-de-trenes.md) · [Catenaria y pantógrafo](../03-partes/catenaria-y-pantografo.md) · [Señales](../04-senales/senales.md) · [La trocha](../01-via/trocha.md)
+[500 TYPE EVA](500-type-eva.md) · [Resort Yamadori](resort-yamadori.md) · [Serie E235](e235-yamanote.md) · [Tipos de trenes](tipos-de-trenes.md) · [Catenaria y pantógrafo](../03-partes/catenaria-y-pantografo.md) · [Pantógrafos](../03-partes/pantografos.md) · [Señales](../04-senales/senales.md) · [La trocha](../01-via/trocha.md)
 
 [← Volver a Trenes](README.md) · [Inicio](../README.md) · [Glosario](../glosario.md)
 
