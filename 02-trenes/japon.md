@@ -9,10 +9,10 @@
 
 ## Dónde corren
 
-![Mapa de Japón con los trenes de esta enciclopedia: la red Shinkansen, el recorrido del 500 TYPE EVA, el E235 en Tokio y el Resort Yamadori en Gunma](img/japon-trenes-mapa.svg)
+![Mapa de Japón con los trenes de esta enciclopedia: la red Shinkansen, el recorrido del 500 TYPE EVA, el E235 en Tokio y el Resort Yamadori en Gunma y la línea Kishigawa en Wakayama](img/japon-trenes-mapa.svg)
 *Dibujo propio de esta enciclopedia, dominio público. Contorno de Japón: Natural Earth (dominio público).*
 
-Cada artículo tiene además su propio mapa detallado: el [Shinkansen](shinkansen.md#el-mapa-que-series-corren-por-cada-linea) con todas sus líneas, el [500 TYPE EVA](500-type-eva.md#su-recorrido-y-su-horario) por la línea San'yō, el [E235](e235-yamanote.md#mapa-donde-corre-el-e235) en Tokio y el [Resort Yamadori](resort-yamadori.md#sus-viajes) en Gunma.
+Cada artículo tiene además su propio mapa detallado: el [Shinkansen](shinkansen.md#el-mapa-que-series-corren-por-cada-linea) con todas sus líneas, el [500 TYPE EVA](500-type-eva.md#su-recorrido-y-su-horario) por la línea San'yō, el [E235](e235-yamanote.md#mapa-donde-corre-el-e235) en Tokio el [Resort Yamadori](resort-yamadori.md#sus-viajes) en Gunma y la [línea Kishigawa](kishigawa-tama.md#el-recorrido) en Wakayama.
 
 ## Artículos
 
@@ -41,6 +41,12 @@ Cada artículo tiene además su propio mapa detallado: el [Shinkansen](shinkanse
     **[Resort Yamadori](resort-yamadori.md)**
 
     Tren de paseo con mirador y sala de tatami, el último de la histórica serie 485.
+
+-   ![Tama Densha](https://commons.wikimedia.org/wiki/Special:FilePath/Wakayama_Electric_Railway_Tama_Densha_(2010).jpg?width=500){ loading=lazy }
+
+    **[Línea Kishigawa y la gata Tama](kishigawa-tama.md)**
+
+    La línea local que iba a cerrar y se salvó gracias a una gata jefa de estación, sus trenes decorados y su estación con forma de gato.
 
 </div>
 
