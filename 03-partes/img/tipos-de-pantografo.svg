@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#f6f8fb"/>
+<text x="30" y="46" font-size="28" font-weight="800" fill="#0f172a">Cómo toman la corriente: seis formas de colector</text>
+<text x="30" y="74" font-size="15" fill="#374151">Todos hacen lo mismo: apretar algo contra el cable para que pase la corriente. Cambia la forma, el peso y el ruido que hacen.</text>
+<rect x="30.0" y="100" width="190" height="500" rx="14" fill="#fff" stroke="#d6dbe1"/>
+<line x1="36.0" y1="170" x2="214.0" y2="170" stroke="#b45309" stroke-width="3"/>
+<text x="42.0" y="160" font-size="11.5" fill="#b45309">cable</text>
+<rect x="36.0" y="430" width="178" height="26" rx="6" fill="#cbd5e1"/>
+<text x="206.0" y="448" text-anchor="end" font-size="11.5" fill="#475569">techo</text>
+<line x1="70.0" y1="422" x2="180.0" y2="178" stroke="#1f2937" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<circle cx="182.0" cy="175" r="8" fill="#fff" stroke="#1f2937" stroke-width="4"/>
+<path d="M70.0,422 q-6,-4 -4,-12" stroke="#1f2937" stroke-width="3" fill="none"/><rect x="56.0" y="416" width="30" height="14" rx="3" fill="#475569"/>
+<path d="M175.0,190 C150.0,290 100.0,370 90.0,426" stroke="#64748b" stroke-width="1.5" stroke-dasharray="4 4" fill="none"/>
+<text x="125.0" y="492" text-anchor="middle" font-size="16" font-weight="800" fill="#0f172a">Pértiga</text>
+<text x="125.0" y="514" text-anchor="middle" font-size="12.5" fill="#1d4ed8" font-weight="700">fines del siglo XIX</text>
+<text x="125.0" y="536" text-anchor="middle" font-size="12.5" fill="#475569">Tranvías antiguos</text>
+<text x="125.0" y="553" text-anchor="middle" font-size="12.5" fill="#475569">y trolebuses</text>
+<rect x="220.0" y="100" width="190" height="500" rx="14" fill="#fff" stroke="#d6dbe1"/>
+<line x1="226.0" y1="170" x2="404.0" y2="170" stroke="#b45309" stroke-width="3"/>
+<text x="232.0" y="160" font-size="11.5" fill="#b45309">cable</text>
+<rect x="226.0" y="430" width="178" height="26" rx="6" fill="#cbd5e1"/>
+<text x="396.0" y="448" text-anchor="end" font-size="11.5" fill="#475569">techo</text>
+<path d="M270.0,420 L280.0,178 M360.0,420 L350.0,178 M270.0,420 L360.0,420" stroke="#1f2937" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<line x1="275.0" y1="174" x2="355.0" y2="174" stroke="#111827" stroke-width="8" stroke-linecap="round"/>
+<ellipse cx="270.0" cy="430" rx="11" ry="4" fill="#b45309" stroke="#7c2d12" stroke-width="1.2"/><ellipse cx="270.0" cy="423" rx="11" ry="4" fill="#b45309" stroke="#7c2d12" stroke-width="1.2"/><ellipse cx="270.0" cy="416" rx="11" ry="4" fill="#b45309" stroke="#7c2d12" stroke-width="1.2"/><ellipse cx="360.0" cy="430" rx="11" ry="4" fill="#b45309" stroke="#7c2d12" stroke-width="1.2"/><ellipse cx="360.0" cy="423" rx="11" ry="4" fill="#b45309" stroke="#7c2d12" stroke-width="1.2"/><ellipse cx="360.0" cy="416" rx="11" ry="4" fill="#b45309" stroke="#7c2d12" stroke-width="1.2"/>
+<text x="315.0" y="492" text-anchor="middle" font-size="16" font-weight="800" fill="#0f172a">Arco o lira</text>
+<text x="315.0" y="514" text-anchor="middle" font-size="12.5" fill="#1d4ed8" font-weight="700">desde 1889</text>
+<text x="315.0" y="536" text-anchor="middle" font-size="12.5" fill="#475569">Tranvías antiguos</text>
+<text x="315.0" y="553" text-anchor="middle" font-size="12.5" fill="#475569">de Europa y Japón</text>
+<rect x="410.0" y="100" width="190" height="500" rx="14" fill="#fff" stroke="#d6dbe1"/>
+<line x1="416.0" y1="170" x2="594.0" y2="170" stroke="#b45309" stroke-width="3"/>
+<text x="422.0" y="160" font-size="11.5" fill="#b45309">cable</text>
+<rect x="416.0" y="430" width="178" height="26" rx="6" fill="#cbd5e1"/>
+<text x="586.0" y="448" text-anchor="end" font-size="11.5" fill="#475569">techo</text>
+<path d="M505.0,406 L450.0,310 L505.0,196 L560.0,310 Z" stroke="#1f2937" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<line x1="445.0" y1="408" x2="565.0" y2="408" stroke="#1f2937" stroke-width="6"/><path d="M436.0,194 Q436.0,178 450.0,178 L560.0,178 Q574.0,178 574.0,194" stroke="#1f2937" stroke-width="4" fill="none" stroke-linecap="round"/><rect x="456.0" y="173" width="98" height="7" rx="2" fill="#111827"/><ellipse cx="450.0" cy="430" rx="11" ry="4" fill="#b45309" stroke="#7c2d12" stroke-width="1.2"/><ellipse cx="450.0" cy="423" rx="11" ry="4" fill="#b45309" stroke="#7c2d12" stroke-width="1.2"/><ellipse cx="450.0" cy="416" rx="11" ry="4" fill="#b45309" stroke="#7c2d12" stroke-width="1.2"/><ellipse cx="560.0" cy="430" rx="11" ry="4" fill="#b45309" stroke="#7c2d12" stroke-width="1.2"/><ellipse cx="560.0" cy="423" rx="11" ry="4" fill="#b45309" stroke="#7c2d12" stroke-width="1.2"/><ellipse cx="560.0" cy="416" rx="11" ry="4" fill="#b45309" stroke="#7c2d12" stroke-width="1.2"/>
+<line x1="505.0" y1="196" x2="505.0" y2="180" stroke="#1f2937" stroke-width="4"/>
+<text x="505.0" y="492" text-anchor="middle" font-size="16" font-weight="800" fill="#0f172a">Rombo (diamante)</text>
+<text x="505.0" y="514" text-anchor="middle" font-size="12.5" fill="#1d4ed8" font-weight="700">principios del siglo XX</text>
+<text x="505.0" y="536" text-anchor="middle" font-size="12.5" fill="#475569">El clásico de trenes</text>
+<text x="505.0" y="553" text-anchor="middle" font-size="12.5" fill="#475569">y locomotoras</text>
+<rect x="600.0" y="100" width="190" height="500" rx="14" fill="#fff" stroke="#d6dbe1"/>
+<line x1="606.0" y1="170" x2="784.0" y2="170" stroke="#b45309" stroke-width="3"/>
+<text x="612.0" y="160" font-size="11.5" fill="#b45309">cable</text>
+<rect x="606.0" y="430" width="178" height="26" rx="6" fill="#cbd5e1"/>
+<text x="776.0" y="448" text-anchor="end" font-size="11.5" fill="#475569">techo</text>
+<path d="M650.0,406 L735.0,305 L695.0,196 L655.0,305 L740.0,406" stroke="#1f2937" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<line x1="635.0" y1="408" x2="755.0" y2="408" stroke="#1f2937" stroke-width="6"/><path d="M626.0,194 Q626.0,178 640.0,178 L750.0,178 Q764.0,178 764.0,194" stroke="#1f2937" stroke-width="4" fill="none" stroke-linecap="round"/><rect x="646.0" y="173" width="98" height="7" rx="2" fill="#111827"/><ellipse cx="640.0" cy="430" rx="11" ry="4" fill="#b45309" stroke="#7c2d12" stroke-width="1.2"/><ellipse cx="640.0" cy="423" rx="11" ry="4" fill="#b45309" stroke="#7c2d12" stroke-width="1.2"/><ellipse cx="640.0" cy="416" rx="11" ry="4" fill="#b45309" stroke="#7c2d12" stroke-width="1.2"/><ellipse cx="750.0" cy="430" rx="11" ry="4" fill="#b45309" stroke="#7c2d12" stroke-width="1.2"/><ellipse cx="750.0" cy="423" rx="11" ry="4" fill="#b45309" stroke="#7c2d12" stroke-width="1.2"/><ellipse cx="750.0" cy="416" rx="11" ry="4" fill="#b45309" stroke="#7c2d12" stroke-width="1.2"/>
+<line x1="695.0" y1="196" x2="695.0" y2="180" stroke="#1f2937" stroke-width="4"/>
+<text x="725.0" y="390" font-size="11.5" fill="#1d4ed8">se cruzan</text>
+<text x="695.0" y="492" text-anchor="middle" font-size="16" font-weight="800" fill="#0f172a">Brazos cruzados</text>
+<text x="695.0" y="514" text-anchor="middle" font-size="12.5" fill="#1d4ed8" font-weight="700">Serie 0, 1964</text>
+<text x="695.0" y="536" text-anchor="middle" font-size="12.5" fill="#475569">Variante del rombo</text>
+<text x="695.0" y="553" text-anchor="middle" font-size="12.5" fill="#475569">hecha para el Shinkansen</text>
+<rect x="790.0" y="100" width="190" height="500" rx="14" fill="#fff" stroke="#d6dbe1"/>
+<line x1="796.0" y1="170" x2="974.0" y2="170" stroke="#b45309" stroke-width="3"/>
+<text x="802.0" y="160" font-size="11.5" fill="#b45309">cable</text>
+<rect x="796.0" y="430" width="178" height="26" rx="6" fill="#cbd5e1"/>
+<text x="966.0" y="448" text-anchor="end" font-size="11.5" fill="#475569">techo</text>
+<path d="M825.0,406 L940.0,315 L880.0,184" stroke="#1f2937" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<line x1="815.0" y1="408" x2="925.0" y2="408" stroke="#1f2937" stroke-width="6"/>
+<line x1="835.0" y1="402" x2="895.0" y2="360" stroke="#2563eb" stroke-width="7" stroke-linecap="round"/>
+<path d="M816.0,194 Q816.0,178 830.0,178 L930.0,178 Q944.0,178 944.0,194" stroke="#1f2937" stroke-width="4" fill="none" stroke-linecap="round"/><rect x="836.0" y="173" width="88" height="7" rx="2" fill="#111827"/><ellipse cx="825.0" cy="430" rx="11" ry="4" fill="#b45309" stroke="#7c2d12" stroke-width="1.2"/><ellipse cx="825.0" cy="423" rx="11" ry="4" fill="#b45309" stroke="#7c2d12" stroke-width="1.2"/><ellipse cx="825.0" cy="416" rx="11" ry="4" fill="#b45309" stroke="#7c2d12" stroke-width="1.2"/><ellipse cx="915.0" cy="430" rx="11" ry="4" fill="#b45309" stroke="#7c2d12" stroke-width="1.2"/><ellipse cx="915.0" cy="423" rx="11" ry="4" fill="#b45309" stroke="#7c2d12" stroke-width="1.2"/><ellipse cx="915.0" cy="416" rx="11" ry="4" fill="#b45309" stroke="#7c2d12" stroke-width="1.2"/>
+<text x="907.0" y="374" font-size="11.5" fill="#2563eb">resorte</text>
+<text x="885.0" y="492" text-anchor="middle" font-size="16" font-weight="800" fill="#0f172a">De un brazo</text>
+<text x="885.0" y="514" text-anchor="middle" font-size="12.5" fill="#1d4ed8" font-weight="700">desde 1955</text>
+<text x="885.0" y="536" text-anchor="middle" font-size="12.5" fill="#475569">Casi todos los</text>
+<text x="885.0" y="553" text-anchor="middle" font-size="12.5" fill="#475569">trenes nuevos</text>
+<rect x="980.0" y="100" width="190" height="500" rx="14" fill="#fff" stroke="#d6dbe1"/>
+<line x1="986.0" y1="170" x2="1164.0" y2="170" stroke="#b45309" stroke-width="3"/>
+<text x="992.0" y="160" font-size="11.5" fill="#b45309">cable</text>
+<rect x="986.0" y="430" width="178" height="26" rx="6" fill="#cbd5e1"/>
+<text x="1156.0" y="448" text-anchor="end" font-size="11.5" fill="#475569">techo</text>
+<rect x="1066.0" y="210" width="18" height="196" rx="6" fill="#1f2937"/>
+<rect x="1059.0" y="390" width="32" height="18" rx="4" fill="#475569"/>
+<path d="M1005.0,188 Q1075.0,168 1145.0,188 L1145.0,204 Q1075.0,214 1005.0,204 Z" fill="#334155"/>
+<path d="M1015.0,204 l5,8 l5,-8" fill="#334155"/>
+<path d="M1030.0,204 l5,8 l5,-8" fill="#334155"/>
+<path d="M1045.0,207 l5,8 l5,-8" fill="#334155"/>
+<path d="M1060.0,207 l5,8 l5,-8" fill="#334155"/>
+<path d="M1075.0,207 l5,8 l5,-8" fill="#334155"/>
+<path d="M1090.0,207 l5,8 l5,-8" fill="#334155"/>
+<path d="M1105.0,207 l5,8 l5,-8" fill="#334155"/>
+<path d="M1120.0,204 l5,8 l5,-8" fill="#334155"/>
+<path d="M1135.0,204 l5,8 l5,-8" fill="#334155"/>
+<rect x="1025.0" y="172" width="100" height="6" rx="2" fill="#111827"/>
+<ellipse cx="1045.0" cy="430" rx="11" ry="4" fill="#b45309" stroke="#7c2d12" stroke-width="1.2"/><ellipse cx="1045.0" cy="423" rx="11" ry="4" fill="#b45309" stroke="#7c2d12" stroke-width="1.2"/><ellipse cx="1045.0" cy="416" rx="11" ry="4" fill="#b45309" stroke="#7c2d12" stroke-width="1.2"/><ellipse cx="1105.0" cy="430" rx="11" ry="4" fill="#b45309" stroke="#7c2d12" stroke-width="1.2"/><ellipse cx="1105.0" cy="423" rx="11" ry="4" fill="#b45309" stroke="#7c2d12" stroke-width="1.2"/><ellipse cx="1105.0" cy="416" rx="11" ry="4" fill="#b45309" stroke="#7c2d12" stroke-width="1.2"/>
+<text x="1089.0" y="234" font-size="11.5" fill="#1d4ed8">dientes «de búho»</text>
+<text x="1075.0" y="492" text-anchor="middle" font-size="16" font-weight="800" fill="#0f172a">En T, de ala</text>
+<text x="1075.0" y="514" text-anchor="middle" font-size="12.5" fill="#1d4ed8" font-weight="700">1997</text>
+<text x="1075.0" y="536" text-anchor="middle" font-size="12.5" fill="#475569">Solo el Shinkansen</text>
+<text x="1075.0" y="553" text-anchor="middle" font-size="12.5" fill="#475569">Serie 500 (16 coches)</text>
+<g transform="translate(30,630)"><text font-size="11.5" fill="#6b7280">Aisladores en naranjo. Dibujo propio y esquemático · Enciclopedia Ferroviaria · dominio público</text></g>
+</svg>
