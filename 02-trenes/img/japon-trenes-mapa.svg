@@ -44,6 +44,10 @@
 <circle cx="728.9" cy="495.0" r="9" fill="#e8590c" stroke="#fff" stroke-width="2.5"/>
 <text x="620.0" y="250.0" text-anchor="end" font-size="15" font-weight="800" fill="#e8590c" stroke="#fbfaf6" stroke-width="4" paint-order="stroke">Resort Yamadori</text>
 <text x="620.0" y="268.0" text-anchor="end" font-size="12" font-weight="500" fill="#374151" stroke="#fbfaf6" stroke-width="4" paint-order="stroke">Gunma: de Ōmiya a las termas de Kusatsu</text>
+<line x1="459.4" y1="701.5" x2="660" y2="795" stroke="#c2410c" stroke-width="1.5"/>
+<circle cx="459.4" cy="701.5" r="9" fill="#c2410c" stroke="#fff" stroke-width="2.5"/>
+<text x="660.0" y="800.0" text-anchor="start" font-size="15" font-weight="800" fill="#c2410c" stroke="#fbfaf6" stroke-width="4" paint-order="stroke">Línea Kishigawa</text>
+<text x="660.0" y="818.0" text-anchor="start" font-size="12" font-weight="500" fill="#374151" stroke="#fbfaf6" stroke-width="4" paint-order="stroke">Wakayama: la línea de la gata Tama</text>
 <text x="480.0" y="760.0" text-anchor="middle" font-size="15" font-weight="800" fill="#6d28d9" stroke="#fbfaf6" stroke-width="4" paint-order="stroke">500 TYPE EVA</text>
 <text x="480.0" y="778.0" text-anchor="middle" font-size="12" font-weight="500" fill="#374151" stroke="#fbfaf6" stroke-width="4" paint-order="stroke">Línea San'yō: Shin-Osaka – Hakata</text>
 <line x1="263.7" y1="697.8" x2="470" y2="745" stroke="#6d28d9" stroke-width="1.5"/>

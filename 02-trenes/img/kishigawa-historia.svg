@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 742" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#fbfaf6"/>
+<text x="30" y="48" font-size="28" font-weight="800" fill="#0f172a">Una línea casi cerrada que salvó una gata</text>
+<text x="30" y="78" font-size="15" fill="#374151">Los hechos principales de la línea Kishigawa, de 1916 a hoy.</text>
+<line x1="150" y1="126" x2="150" y2="660" stroke="#d6d3d1" stroke-width="4"/>
+<circle cx="150" cy="140" r="9" fill="#475569" stroke="#fff" stroke-width="3"/>
+<text x="120" y="146" text-anchor="end" font-size="18" font-weight="800" fill="#475569">1916</text>
+<text x="176" y="146" font-size="15.5" fill="#1f2937">Abre el tramo hasta Sandō (hoy Idakiso), un tren liviano para llevar peregrinos a tres santuarios</text>
+<circle cx="150" cy="186" r="9" fill="#475569" stroke="#fff" stroke-width="3"/>
+<text x="120" y="192" text-anchor="end" font-size="18" font-weight="800" fill="#475569">1933</text>
+<text x="176" y="192" font-size="15.5" fill="#1f2937">La línea llega hasta Kishi</text>
+<circle cx="150" cy="232" r="9" fill="#475569" stroke="#fff" stroke-width="3"/>
+<text x="120" y="238" text-anchor="end" font-size="18" font-weight="800" fill="#475569">1943</text>
+<text x="176" y="238" font-size="15.5" fill="#1f2937">Se electrifica toda la línea</text>
+<circle cx="150" cy="278" r="9" fill="#475569" stroke="#fff" stroke-width="3"/>
+<text x="120" y="284" text-anchor="end" font-size="18" font-weight="800" fill="#475569">1974</text>
+<text x="176" y="284" font-size="15.5" fill="#1f2937">Récord: 3,61 millones de pasajeros al año</text>
+<circle cx="150" cy="324" r="9" fill="#b91c1c" stroke="#fff" stroke-width="3"/>
+<text x="120" y="330" text-anchor="end" font-size="18" font-weight="800" fill="#b91c1c">2004</text>
+<text x="176" y="330" font-size="15.5" fill="#1f2937">Nankai, que pierde unos 500 millones de yenes al año, anuncia que se retira</text>
+<circle cx="150" cy="370" r="9" fill="#c2410c" stroke="#fff" stroke-width="3"/>
+<text x="120" y="376" text-anchor="end" font-size="18" font-weight="800" fill="#c2410c">2006</text>
+<text x="176" y="376" font-size="15.5" fill="#1f2937">Abril: la toma Wakayama Electric Railway · Agosto: «Ichigo Densha»</text>
+<circle cx="150" cy="416" r="9" fill="#7c3aed" stroke="#fff" stroke-width="3"/>
+<text x="120" y="422" text-anchor="end" font-size="18" font-weight="800" fill="#7c3aed">2007</text>
+<text x="176" y="422" font-size="15.5" fill="#1f2937">5 de enero: la gata Tama, nombrada jefa de la estación Kishi · Julio: «Omocha Densha»</text>
+<circle cx="150" cy="462" r="9" fill="#c2410c" stroke="#fff" stroke-width="3"/>
+<text x="120" y="468" text-anchor="end" font-size="18" font-weight="800" fill="#c2410c">2009</text>
+<text x="176" y="468" font-size="15.5" fill="#1f2937">Marzo: empieza a correr el «Tama Densha»</text>
+<circle cx="150" cy="508" r="9" fill="#c2410c" stroke="#fff" stroke-width="3"/>
+<text x="120" y="514" text-anchor="end" font-size="18" font-weight="800" fill="#c2410c">2010</text>
+<text x="176" y="514" font-size="15.5" fill="#1f2937">Agosto: se inaugura la nueva estación Kishi, con forma de gato</text>
+<circle cx="150" cy="554" r="9" fill="#7c3aed" stroke="#fff" stroke-width="3"/>
+<text x="120" y="560" text-anchor="end" font-size="18" font-weight="800" fill="#7c3aed">2015</text>
+<text x="176" y="560" font-size="15.5" fill="#1f2937">22 de junio: muere Tama, a los 16 años · 11 de agosto: Nitama toma su puesto</text>
+<circle cx="150" cy="600" r="9" fill="#c2410c" stroke="#fff" stroke-width="3"/>
+<text x="120" y="606" text-anchor="end" font-size="18" font-weight="800" fill="#c2410c">2016</text>
+<text x="176" y="606" font-size="15.5" fill="#1f2937">Junio: «Umeboshi Densha»</text>
+<circle cx="150" cy="646" r="9" fill="#c2410c" stroke="#fff" stroke-width="3"/>
+<text x="120" y="652" text-anchor="end" font-size="18" font-weight="800" fill="#c2410c">2021</text>
+<text x="176" y="652" font-size="15.5" fill="#1f2937">4 de diciembre: «Tama Densha Museum»</text>
+<g font-size="12.5" fill="#374151"><circle cx="40" cy="718" r="6" fill="#475569"/><text x="52" y="722">Historia antigua</text><circle cx="190" cy="718" r="6" fill="#b91c1c"/><text x="202" y="722">Crisis</text><circle cx="280" cy="718" r="6" fill="#c2410c"/><text x="292" y="722">Nueva empresa y trenes de diseño</text><circle cx="530" cy="718" r="6" fill="#7c3aed"/><text x="542" y="722">Las gatas</text></g>
+<text x="1180" y="722" text-anchor="end" font-size="11.5" fill="#6b7280">Dibujo propio · dominio público</text></svg>
